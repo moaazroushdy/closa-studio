@@ -1,10 +1,10 @@
-# 03-wardrobe - what Lina wears, beat by beat
+# 03-wardrobe - what the character wears, beat by beat
 
 **Artifact:** `EP0NN-wardrobe.md`
 
 ## It must contain
 
-Per beat: the exact wardrobe (which must match `CHARACTER-BIBLE-LINA.md`), any prop she holds, her hair state, and the copy-paste character prompt block for that beat.
+Per beat: the exact wardrobe (which must match the bible of the tier the brief names), any prop she holds, her hair state, and the copy-paste character prompt block for that beat.
 
 ## What the next stage needs from it
 
