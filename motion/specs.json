@@ -103,5 +103,29 @@
       "one writer per table",
       "capacity and rollback"
     ]
+  },
+  "outbox": {
+    "variant": "outbox",
+    "duration": 5.0,
+    "poster": 0.8,
+    "eyebrow": "delivery",
+    "title": "The outbox",
+    "subtitle": "commit the row and the intent together",
+    "service": "Service",
+    "poller": "Poller",
+    "broker": "Broker",
+    "store": "DB",
+    "rows": [
+      "state",
+      "outbox"
+    ],
+    "tx_label": "one transaction",
+    "unsent": "unsent",
+    "sent": "sent",
+    "dead_label": "process dies",
+    "notes": [
+      "the row and the intent commit together",
+      "a process that dies loses nothing"
+    ]
   }
 }
