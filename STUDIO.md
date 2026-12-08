@@ -14,7 +14,7 @@ Task agents cannot message each other. Each one talks only to the director's off
 | Researcher | 00-brief | Pulls the facts, numbers and sources the brief stands on, from the sites he gave us. |
 | Writer | 01-script | Turns the brief into the narration and the on-screen lines, one beat per line. |
 | Set designer | 02-sets | Chooses every location and plate, and keeps the palette and continuity. |
-| Wardrobe / costume | 03-wardrobe | Keeps Lina identical in every beat and owns the character prompt block. |
+| Wardrobe / costume | 03-wardrobe | Keeps the character identical in every beat, at the tier the brief names. Owns the character prompt block. |
 | Camera / shots | 04-shots | Shot list, framing, camera move, and the frame picks for QA. |
 | Sound | 05-sound | Voice-over, phrase stems, bed, and levels to the loudness target. |
 | Editor | 06-edit | Decides the cut points and assembles the picture to the voice. |
