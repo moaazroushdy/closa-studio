@@ -17,8 +17,9 @@ EP013 went out as the v7 anime cut: YouTube Shorts `Gq0oYuDN3F8` at 16:43:42 Cai
 
 It shipped without a gate pass on the file that published: the verdict in `07-qa/EP013-gate.md` was recorded against an earlier picture, and the rebuild that was meant to replace it died before it was gated. That is how this episode ended, and it is the reason for the photoreal reset that follows.
 
-**v7 is the last anime episode.** The anime look is retired (`CHARACTER-BIBLE-LINA.md` v2). Nothing in this file is a template: not the beat structure, not the stills, not the bank clips, not the caption position (y=330, which crosses her eyes at the v2 framing of y=1330). Read it as history.
+**v7 is the fast tier's first episode.** Lina is the fast tier and her look is not retired: `CHARACTER-BIBLE-LINA.md` stays at v1 and stays current. The directed tier is a different character, Mariam, with her own file, so nothing here is superseded by her.
 
+What v7 does establish is the fast-tier pattern: illustrated stills, licensed stock b-roll, burned-in Arabic captions, no lip sync. Copy the pattern, not the numbers. The caption block at y=330 was set for this framing and has to be re-checked against any new beat list, and the gate findings in `07-qa/EP013-gate.md` are the list the next fast episode has to avoid rather than repeat.
 
 ## Build files (held by the video pipeline agent's workspace)
 
