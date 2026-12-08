@@ -1,0 +1,35 @@
+# Closa studio
+
+The production repo for Closa's Egyptian-Arabic sales Shorts (@ClosaEG). One folder per stage, in the order a video is made. Every stage writes its artifact here and the next stage reads it, so the whole crew works off one brief and one visual language.
+
+Task agents cannot message each other. This repo is the channel.
+
+## Where everything lives
+
+| Folder | Stage | Owner |
+|---|---|---|
+| 00-brief | what the episode is, and why | director's office + researcher |
+| 01-script | what is said, line by line | writer |
+| 02-sets | where it happens | set designer |
+| 03-wardrobe | what Lina wears, beat by beat | wardrobe |
+| 04-shots | how it is framed and cut into beats | camera |
+| 05-sound | voice, stems, bed, levels | sound |
+| 06-edit | the cut and the master build | editor + assembler |
+| 07-qa | the gate verdict on the exact file | QA |
+
+Cross-cutting, read by every stage: `CHARACTER-BIBLE-LINA.md` and `STUDIO.md`.
+
+## Episodes
+
+| Episode | Stage it is at | State |
+|---|---|---|
+| EP013 | 07-qa | Held. Gate FAIL on the v7 render, nothing publishes. |
+
+## Read first
+
+1. `STUDIO.md` - the crew, the handoff rules, and what "signed" means.
+2. `CHARACTER-BIBLE-LINA.md` - the look, palette, wardrobe, voice and framing every department holds to.
+
+## Media
+
+Renders, stills and audio do not live here. Each stage writes a manifest with the file path, size and md5. The repo holds the decisions and the checksums, not the bytes.
