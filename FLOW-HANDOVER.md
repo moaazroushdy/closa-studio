@@ -1,5 +1,7 @@
 > **Status: a record of how the tool behaved, not a description of how it is meant to behave.** Everything below was seen in the Google Flow UI on 8 December 2026. A tool that changes silently is worse than one that fails loudly, so do not trust this file on its own: run the first step against the live UI, confirm the panel, the chips and the credit footer still read what this file says they read, and correct this file in the same session if they do not. When the UI and this document disagree, the UI is right.
 
+> **It names a live account, a saved browser profile and a project URL. This file does not leave the crew; if it ever goes outside, those three are redacted first.**
+
 # Flow handover — Mariam beats, next session
 
 Written 8 Dec 2026, 17:40 EET, by the agent that ran T1 and the البيع fix. Everything below is what was actually done and seen today, so a fresh agent does not have to rediscover it.
