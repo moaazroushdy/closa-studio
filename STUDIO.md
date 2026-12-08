@@ -80,6 +80,14 @@ A department writes inside its own stage folder, and nowhere else. The only file
 - `signals/latest.json` is a copy for convenience. When the two disagree, the dated file wins and the copy is stale, not evidence.
 - No studio department edits anything in `signals/`. The researcher stage reads it; nobody writes it.
 
+## The write path, and its one trap
+
+The GitHub integration in this studio is read-only: it reads files and issues, it cannot write. Commits go through the browser, signed in to github.com.
+
+- To create a file: open `github.com/<owner>/<repo>/new/main?filename=<path>`, fill the editor, open the commit dialog, set the message, confirm.
+- To change a file that already exists: open `github.com/<owner>/<repo>/edit/main/<path>`. The `/new/` URL for a path that already exists reports a successful commit and writes nothing. This caught us on 8 Dec: four updates appeared to land and none did.
+- A click is not proof. After every commit, read the file back and check the content, not just that the commit dialog closed.
+
 ## Commit convention
 
 `EP013 04-shots: draft v1` - episode, stage, status. The web editor commits one file at a time, so the history is one file per commit; keep the message on the artifact, not on the click.
