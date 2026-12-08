@@ -38,6 +38,16 @@ One artifact per line, pipe separated. The header line starts with `#` and is ig
 
 The hash is the contract. `verify` proves the storage still holds the file the producer recorded, by size and modification time. The consumer proves the bytes by hashing what it downloaded. If either check fails, the artifact is not handed off: re-publish, or ask the producing stage for the file again. Do not edit a manifest line to make it pass.
 
+## What belongs here, and what does not
+
+Binaries only: renders, stills, frame sequences, audio. Text artifacts - briefs, scripts, beat lists, manifests - go in the repo, committed, because they are small and they are the record.
+
+Drive converts text uploads into Google Docs, and a converted file is not the file you hashed. The tool passes a binary mime type to stop that, and warns you if the stored type still came back as a Google type. If you ever see that warning, do not use the file: commit the text instead.
+
+## Tested, 8 Dec 2026
+
+A 5,043-byte mp4 pushed as `video/mp4`: stored size and type came back as sent, the URL is a `/file/d/` link, `verify` reported OK, and after the file was trashed `verify` reported `TRASHED` and exited 1. Both test uploads were trashed afterwards; the "Closa studio media" folder in Drive is empty.
+
 ## What it cannot do
 
 - It cannot hash for you in the other box. The hash is computed where the bytes are, by whoever holds them.
