@@ -21,6 +21,7 @@ Animated architecture diagrams for his LinkedIn posts: a short loop that makes a
 | `service-queue` | A request walking API → queue → worker → DB, a retry arc over the worker, the queue filling and draining. | `nodes`, `notes`, `title` |
 | `refactor` | The same four components tangled, then pulled into a column with one owner per layer. The change is the animation. | `nodes`, `before_caption`, `after_caption`, `notes` |
 | `stack` | A write walking down four layers with an ack walking back up, each layer lighting as it is crossed. | `layers`, `layer_notes`, `notes` |
+| `outbox` | The service writing a state row and an outbox row in one transaction, dying before it publishes, and a poller reading the unsent row, publishing it and marking it sent. The row outliving the process is the point. | `service`, `poller`, `broker`, `store`, `rows`, `tx_label`, `unsent`, `sent`, `dead_label`, `notes` |
 
 `service-queue-ar` in `specs.json` is the same variant with `"lang": "ar"`, kept as the worked example of Arabic.
 
@@ -34,6 +35,8 @@ Animated architecture diagrams for his LinkedIn posts: a short loop that makes a
 | `notes` | Up to three short lines at the foot of the frame. Keep them under about 40 characters. |
 | `layer_notes` | The right-hand descriptor on each stack layer. |
 | `lang` | `"ar"` shapes the text right to left and mirrors the pipeline so it reads in the right direction. |
+| `service`, `poller`, `broker`, `rows` | The outbox variant's boxes and its two row names. |
+| `tx_label`, `unsent`, `sent`, `dead_label` | The outbox variant's four pieces of text: the transaction bracket, the two chip states, and what the dying process is labelled. |
 | `duration` | Loop length in seconds. 4 or 5. |
 | `poster` | Which point in the loop the still is taken from, 0 to 1. |
 
