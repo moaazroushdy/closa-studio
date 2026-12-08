@@ -17,7 +17,9 @@ Task agents cannot message each other. This repo is the channel.
 | 06-edit | the cut and the master build | editor + assembler |
 | 07-qa | the gate verdict on the exact file | QA |
 
-Cross-cutting, read by every stage: `CHARACTER-BIBLE-LINA.md` and `STUDIO.md`.
+Cross-cutting, read by every stage: `CHARACTER-BIBLE-LINA.md` and `STUDIO.md`. Tooling: `tools/`.
+
+Input, not studio work: `signals/` is written by the market-signals agent only. The dated file is the source of truth, `latest.json` is a convenience copy, and the researcher stage reads both. No studio department edits that folder.
 
 ## Episodes
 
