@@ -76,3 +76,8 @@ Any failure is a re-generation, not a note in the edit.
 ## Changing the bible
 
 Only the director's office signs a new version. Bump the version, write what changed and why, and every stage re-reads it. A stage that needs a deviation records it in its own artifact and gets it signed; it does not change the character quietly.
+
+## Changelog
+
+### v1 - 8 Dec 2026
+- Tier header added: Lina is the fast tier, Mariam is the directed tier. No change to the character, the look, the wardrobe or any rule in this file.
