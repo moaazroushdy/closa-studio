@@ -62,13 +62,16 @@ def font(kind, size):
 
 
 def hex_rgb(h):
+    if not isinstance(h, str):
+        return tuple(h)
     h = h.lstrip("#")
     return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
 
 
 def mix(a, b, t):
-    """Blend two hex colours; t=0 gives a, t=1 gives b."""
-    ca, cb = hex_rgb(a), hex_rgb(b)
+    """Blend two colours, each either hex or an rgb tuple; t=0 gives a, t=1 gives b."""
+    ca = hex_rgb(a) if isinstance(a, str) else a
+    cb = hex_rgb(b) if isinstance(b, str) else b
     return tuple(int(round(ca[i] + (cb[i] - ca[i]) * t)) for i in range(3))
 
 
@@ -553,7 +556,115 @@ def v3(cv, pal, spec, p):
         dot(cv, pal, xu, up, 12, pal["accent2"], a_up)
 
 
-VARIANTS = {"service-queue": v1, "refactor": v2, "stack": v3}
+# ---------------------------------------------------------------- variant 4: outbox
+
+
+def v4(cv, pal, spec, p):
+    """A row and the intent to announce it, committed together, published by someone else."""
+    background(cv, pal, p)
+    header(cv, pal, spec, p)
+    notes_block(cv, pal, spec)
+
+    fill = ramp(p, 0.10, 0.16) * (1 - ramp(p, 0.90, 0.97))
+    dead = ramp(p, 0.26, 0.32) * (1 - ramp(p, 0.86, 0.94))
+    tx_flash = pulse(p, 0.10, 0.06, 0.22)
+    poller_lit = pulse(p, 0.40, 0.05, 0.26)
+    broker_lit = pulse(p, 0.60, 0.05, 0.26)
+    sent = ramp(p, 0.70, 0.74) * (1 - ramp(p, 0.90, 0.97))
+    a_write = ramp(p, 0.06, 0.09) * (1 - ramp(p, 0.16, 0.22))
+    a_read = ramp(p, 0.42, 0.45) * (1 - ramp(p, 0.52, 0.58))
+    a_pub = ramp(p, 0.52, 0.55) * (1 - ramp(p, 0.62, 0.68))
+    a_mark = ramp(p, 0.62, 0.65) * (1 - ramp(p, 0.72, 0.78))
+
+    # geometry
+    svc = [56, 424, 246, 524]
+    panel = [320, 340, 680, 636]
+    rows_box = [[340, 394, 660, 464], [340, 484, 660, 554]]
+    tx = [330, 380, 670, 568]
+    poller = [800, 469, 1020, 569]
+    broker = [800, 630, 1020, 730]
+
+    # the store
+    cv.rrect(panel, 24, fill=hex_rgb(pal["panel"]), outline=hex_rgb(pal["line"]), width=2)
+    cv.text((panel[0] + 24, panel[3] - 26), spec.get("store", "DB"), "semi", 24,
+            hex_rgb(pal["ink_dim"]), anchor="lm")
+
+    # one transaction around both rows
+    edge = mix(pal["line"], pal["accent"], 0.35 + 0.65 * tx_flash)
+    for a, b in (((tx[0], tx[1]), (tx[2], tx[1])), ((tx[2], tx[1]), (tx[2], tx[3])),
+                 ((tx[2], tx[3]), (tx[0], tx[3])), ((tx[0], tx[3]), (tx[0], tx[1]))):
+        cv.dashed([a, b], fill=hex_rgb(edge), width=2, dash=12, gap=9)
+    cv.text((tx[2], tx[1] - 20), spec.get("tx_label", "one transaction"), "semi", 24,
+            hex_rgb(mix(pal["ink_dim"], pal["accent"], tx_flash)), anchor="rb")
+
+    # the two rows
+    for i, box in enumerate(rows_box):
+        on = fill
+        cv.rrect(box, 14, fill=mix(pal["panel"], pal["accent"], 0.14 * on),
+                 outline=mix(pal["line"], pal["accent"], 0.8 * on), width=2)
+        cv.text((box[0] + 24, (box[1] + box[3]) / 2), spec["rows"][i], "semi", 30,
+                hex_rgb(mix(pal["ink_dim"], pal["ink"], on)), anchor="lm")
+
+    # status chip on the outbox row: unsent, then sent
+    if fill > 0.05:
+        box = rows_box[1]
+        chip = [box[2] - 124, (box[1] + box[3]) / 2 - 17, box[2] - 20, (box[1] + box[3]) / 2 + 17]
+        colour = mix(pal["accent"], pal["accent2"], sent)
+        label = spec.get("sent", "sent") if sent > 0.5 else spec.get("unsent", "unsent")
+        cv.rrect(chip, 9, fill=hex_rgb(colour))
+        cv.text(((chip[0] + chip[2]) / 2, (chip[1] + chip[3]) / 2 + 1), label, "semi", 24,
+                hex_rgb(pal["bg"]), anchor="mm")
+
+    # arrows: solid cyan reads, dashed orange writes back
+    def arrow(a, b, colour, width=3, dashed=False):
+        if dashed:
+            cv.dashed([a, b], fill=hex_rgb(colour), width=width, dash=12, gap=9)
+        else:
+            cv.line([a, b], fill=hex_rgb(colour), width=width)
+        dx = 1 if b[0] > a[0] else (-1 if b[0] < a[0] else 0)
+        dy = 1 if b[1] > a[1] else (-1 if b[1] < a[1] else 0)
+        arrowhead(cv, pal, (b[0] - 3 * dx, b[1] - 3 * dy), (dx, dy), 13, colour)
+
+    arrow((svc[2] + 4, 474), (panel[0] - 6, 474), mix(pal["line"], pal["accent"], a_write))
+    arrow((rows_box[1][2] + 6, 510), (poller[0] - 6, 510), mix(pal["line"], pal["accent2"], a_read))
+    arrow((910, poller[3] + 4), (910, broker[1] - 4), mix(pal["line"], pal["accent2"], a_pub))
+    arrow((poller[0] - 6, 540), (rows_box[1][2] + 6, 540), mix(pal["line"], pal["accent"], a_mark),
+          dashed=True)
+
+    # the three processes
+    for box, label, lit, dimmed in ((svc, spec.get("service", "Service"), a_write, dead),
+                                    (poller, spec.get("poller", "Poller"), poller_lit, 0.0),
+                                    (broker, spec.get("broker", "Broker"), broker_lit, 0.0)):
+        f = mix(pal["panel"], pal["bg"], 0.55 * dimmed)
+        f = mix(f, pal["accent"], 0.16 * lit)
+        e = mix(pal["line"], pal["accent"], max(lit, 0.0))
+        e = mix(e, pal["ink_dim"], 0.7 * dimmed)
+        cv.rrect(box, 18, fill=f, outline=e, width=2)
+        cv.text(((box[0] + box[2]) / 2, (box[1] + box[3]) / 2 + 1), label, "semi", 34,
+                hex_rgb(mix(pal["ink"], pal["ink_dim"], 0.55 * dimmed)), anchor="mm")
+
+    # the process that died after the commit, and the row that survived it
+    if dead > 0.02:
+        cx, cy = svc[2] - 8, svc[1] + 8
+        cv.ellipse([cx - 17, cy - 17, cx + 17, cy + 17], fill=hex_rgb(pal["panel"]),
+                   outline=hex_rgb(pal["ink_dim"]), width=2)
+        cv.line([(cx - 7, cy - 7), (cx + 7, cy + 7)], fill=hex_rgb(pal["ink_dim"]), width=3)
+        cv.line([(cx - 7, cy + 7), (cx + 7, cy - 7)], fill=hex_rgb(pal["ink_dim"]), width=3)
+        cv.text((svc[0], svc[3] + 34), spec.get("dead_label", "process dies"), "semi", 24,
+                hex_rgb(pal["ink_dim"]), anchor="lm")
+
+    # the packet on each leg, driven by phase
+    legs = ((((svc[2], 474), (panel[0], 474)), (0.06, 0.16), pal["accent"]),
+            (((rows_box[1][2], 510), (poller[0], 510)), (0.42, 0.52), pal["accent2"]),
+            (((910, poller[3]), (910, broker[1])), (0.52, 0.62), pal["accent2"]),
+            (((poller[0], 540), (rows_box[1][2], 540)), (0.62, 0.72), pal["accent"]))
+    for (a, b), (t0, t1), colour in legs:
+        if t0 <= p <= t1:
+            f = smooth((p - t0) / (t1 - t0))
+            dot(cv, pal, a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, 11, colour, 1.0)
+
+
+VARIANTS = {"service-queue": v1, "refactor": v2, "stack": v3, "outbox": v4}
 
 
 # ---------------------------------------------------------------- main
