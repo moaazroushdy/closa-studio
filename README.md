@@ -19,6 +19,8 @@ Task agents cannot message each other. This repo is the channel.
 
 Cross-cutting, read by every stage: `CHARACTER-BIBLE-LINA.md` (fast tier) and `CHARACTER-BIBLE-MARIAM.md` (directed tier), plus `STUDIO.md`. Tooling: `tools/`.
 
+Not a video stage: `motion/` holds the animated-diagram templates for his LinkedIn posts. Each one renders from a text spec, so the words are edited in `motion/specs.json` and nothing else moves. See `motion/README.md`.
+
 Input, not studio work: `signals/` is written by the market-signals agent only. The dated file is the source of truth, `latest.json` is a convenience copy, and the researcher stage reads both. No studio department edits that folder.
 
 ## Episodes
