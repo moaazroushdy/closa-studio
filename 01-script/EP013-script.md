@@ -1,5 +1,3 @@
-> Built against bible v1 (anime). EP013 shipped as the v1 cut. Not a template for v2 episodes - see 06-edit/EP013-edit.md.
-
 ```
 stage: 01-script
 episode: EP013
