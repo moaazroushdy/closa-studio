@@ -103,6 +103,12 @@ The GitHub integration in this studio is read-only: it reads files and issues, i
 - To change a file that already exists: open `github.com/<owner>/<repo>/edit/main/<path>`. The `/new/` URL for a path that already exists reports a successful commit and writes nothing. This caught us on 8 Dec: four updates appeared to land and none did.
 - A click is not proof. After every commit, read the file back and check the content, not just that the commit dialog closed.
 
+## Tooling: the Flow handover
+
+`FLOW-HANDOVER.md` at the repo root is the working manual for Google Flow as it behaved on 8 December 2026: the credit arithmetic, the settings that only stick when they are set through the native setter, and the signed-URL route that gets a finished clip out of the browser.
+
+It is a record of one day's behaviour, not a specification. Whoever uses it runs the first step against the live UI before trusting the rest, and corrects the file in the same session when the UI disagrees with it.
+
 ## Commit convention
 
 `EP013 04-shots: draft v1` - episode, stage, status. The web editor commits one file at a time, so the history is one file per commit; keep the message on the artifact, not on the click.
