@@ -47,7 +47,7 @@ signed_by:
 signed_at:
 ```
 
-`status` is one of `draft`, `review`, `signed`. `signed_by` and `signed_at` are filled only by the director's office, and only when status becomes `signed`.
+`status` is one of `draft`, `review`, `signed`, `published`. `published` means it left the studio: the artifact is frozen, superseded by a new version, and never edited. `signed_by` and `signed_at` are filled only by the director's office, and only when status becomes `signed`.
 
 ## Definition of done, per stage
 
@@ -61,6 +61,12 @@ signed_at:
 | 05-sound | The voice is intelligible with the text off, loudness is measured against the target, no window is bed-only, and every phrase boundary is recorded. |
 | 06-edit | The master matches the beat list, cuts land on the voice, captions are inside the safe box, loudness is met, and the build is reproducible from the manifest. |
 | 07-qa | The gate returns PASS on the exact md5 that would publish, and every override is named with frame evidence. |
+
+## Character text lives in one file
+
+`CHARACTER-BIBLE-LINA.md` is the only place her look, palette, wardrobe, voice and framing are written down, and it is versioned. Every stage reads the version the brief names.
+
+A department that needs a deviation records it in its own artifact and gets it signed by the director's office. It does not edit the bible, and it does not restate her look in its own words: two descriptions of the same character is how drift starts. When the character itself changes - the photoreal move on 8 Dec is one - the wardrobe stage writes a new version, the director's office signs it, and every stage re-reads it before its next beat.
 
 ## The director's OK
 
