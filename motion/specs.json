@@ -1,0 +1,107 @@
+{
+  "service-queue": {
+    "variant": "service-queue",
+    "duration": 4.0,
+    "poster": 0.4,
+    "eyebrow": "system design",
+    "title": "Order intake",
+    "subtitle": "one path, nothing lost",
+    "nodes": [
+      {
+        "label": "API"
+      },
+      {
+        "label": "Queue",
+        "kind": "queue"
+      },
+      {
+        "label": "Worker"
+      },
+      {
+        "label": "DB"
+      }
+    ],
+    "retry_label": "retry",
+    "notes": [
+      "retry with a dead-letter queue",
+      "writes are idempotent"
+    ]
+  },
+  "service-queue-ar": {
+    "variant": "service-queue",
+    "duration": 4.0,
+    "poster": 0.4,
+    "lang": "ar",
+    "eyebrow": "تصميم الأنظمة",
+    "title": "مسار الطلب",
+    "subtitle": "قناة واحدة، لا رسائل ضائعة",
+    "nodes": [
+      {
+        "label": "واجهة"
+      },
+      {
+        "label": "طابور",
+        "kind": "queue"
+      },
+      {
+        "label": "معالج"
+      },
+      {
+        "label": "تخزين"
+      }
+    ],
+    "retry_label": "إعادة",
+    "notes": [
+      "إعادة المحاولة مع طابور فاشل",
+      "كتابة لا تتكرر"
+    ]
+  },
+  "refactor": {
+    "variant": "refactor",
+    "duration": 5.0,
+    "poster": 0.68,
+    "eyebrow": "refactor",
+    "title": "Tangle to layers",
+    "subtitle": "same behaviour, one place to change it",
+    "before_title": "BEFORE",
+    "after_title": "AFTER",
+    "before_caption": "everyone writes to everyone",
+    "after_caption": "one owner per layer",
+    "nodes": [
+      "Web",
+      "Service",
+      "Job",
+      "Store"
+    ],
+    "notes": [
+      "one writer per table",
+      "the change stops in one place"
+    ]
+  },
+  "stack": {
+    "variant": "stack",
+    "duration": 4.0,
+    "poster": 0.2,
+    "eyebrow": "architecture",
+    "title": "Request path",
+    "subtitle": "every layer owns one thing",
+    "layers": [
+      "Edge",
+      "Service",
+      "Data",
+      "Infra"
+    ],
+    "down_label": "write",
+    "up_label": "ack",
+    "notes": [
+      "each layer fails on its own",
+      "one contract per boundary"
+    ],
+    "layer_notes": [
+      "auth and rate limits",
+      "one use case per call",
+      "one writer per table",
+      "capacity and rollback"
+    ]
+  }
+}
