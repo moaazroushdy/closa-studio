@@ -2,7 +2,7 @@
 stage: 06-edit
 episode: EP013
 version: v1
-status: draft
+status: published
 owner: editor
 reads: 04-shots/EP013-beats.md@v1  05-sound/EP013-audio.md@v1
 signed_by:
@@ -10,6 +10,15 @@ signed_at:
 ```
 
 # EP013 - build state
+
+## Published as v7, 8 Dec 2026
+
+EP013 went out as the v7 anime cut: YouTube Shorts `Gq0oYuDN3F8` at 16:43:42 Cairo, Instagram reel `DgsQDo5oR6c` at about 16:46, title "الرقم مش موعد: السؤال الواحد اللي بيسيب ميعاد | كلوزا #Shorts".
+
+It shipped without a gate pass on the file that published: the verdict in `07-qa/EP013-gate.md` was recorded against an earlier picture, and the rebuild that was meant to replace it died before it was gated. That is how this episode ended, and it is the reason for the photoreal reset that follows.
+
+**v7 is the last anime episode.** The anime look is retired (`CHARACTER-BIBLE-LINA.md` v2). Nothing in this file is a template: not the beat structure, not the stills, not the bank clips, not the caption position (y=330, which crosses her eyes at the v2 framing of y=1330). Read it as history.
+
 
 ## Build files (held by the video pipeline agent's workspace)
 
