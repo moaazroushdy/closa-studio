@@ -1,0 +1,45 @@
+# tools - publish and verify
+
+The studio hands binaries over by URL, never by folder. This is the one script that does both ends of that.
+
+## The three lines a department needs
+
+1. `python3 publish.py hash <file>` in your own workspace, right after the render finishes.
+2. `python3 publish.py push <file> --sha256 <hash> --bytes <size> --manifest manifests/EP013.txt --note "what it is"` where the tools CLI runs. It uploads to the "Closa studio media" folder in Drive and writes the manifest line.
+3. `python3 publish.py verify manifests/EP013.txt` before you use anything, and `md5sum` or `sha256sum` on what you downloaded. Both have to match.
+
+## Getting the script
+
+It is not installed anywhere. Fetch it from this repo and keep it in your own workspace:
+
+```
+tools github get-file-content --owner moaazroushdy --repo closa-studio --path tools/publish.py --json | jq -r .content > /tmp/publish.py
+```
+
+Then run `python3 /tmp/publish.py ...` wherever you need it.
+
+## Modes
+
+`hash <path>` - bytes, sha256 and md5 of a local file. Runs where the bytes are, needs no tools CLI.
+
+`push <path> --sha256 H --bytes N [--note] [--manifest] [--name]` - uploads to the studio folder in Drive, re-reads the stored file's metadata, prints the manifest line and appends it to the manifest file. It warns if the stored size differs from the size you passed, and it records the stored size, because the storage is what the next department will fetch.
+
+`verify <manifest>` - re-reads every file in the manifest and reports `OK`, `CHANGED`, `TRASHED` or `GONE`. Exit code 1 if anything is not OK.
+
+## The manifest line
+
+```
+name | bytes | sha256 | drive_file_id | url | modified_time | note
+```
+
+One artifact per line, pipe separated. The header line starts with `#` and is ignored. Commit the manifest with your stage artifact; it is the handoff record.
+
+## The rule
+
+The hash is the contract. `verify` proves the storage still holds the file the producer recorded, by size and modification time. The consumer proves the bytes by hashing what it downloaded. If either check fails, the artifact is not handed off: re-publish, or ask the producing stage for the file again. Do not edit a manifest line to make it pass.
+
+## What it cannot do
+
+- It cannot hash for you in the other box. The hash is computed where the bytes are, by whoever holds them.
+- It does not make anything public. Files stay private to the account; every studio department works on the same account, so a link is enough and no sharing is needed. Do not change a file's permissions to "anyone with a link" to make a handoff work.
+- It does not stop a producer from publishing the wrong file. It proves the file did not change after it was published, nothing more.
