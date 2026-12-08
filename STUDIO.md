@@ -68,6 +68,8 @@ signed_at:
 
 A department that needs a deviation records it in its own artifact and gets it signed by the director's office. It does not edit the bible, and it does not restate her look in its own words: two descriptions of the same character is how drift starts. When the character itself changes - the photoreal move on 8 Dec is one - the wardrobe stage writes a new version, the director's office signs it, and every stage re-reads it before its next beat.
 
+A stage that finds the bible contradicts the footage it has already been given stops and reports it, rather than picking one and carrying on. That is the failure EP013 hit: the cut was built, the character then changed, and the two were never reconciled before the file went out.
+
 ## The director's OK
 
 Nothing leaves the studio without it. The director's office reads the stage artifact against its definition of done and either signs it or sends it back with the reason in the artifact's `## Blocked` section. The last signature is on 07-qa, and only then does an episode become publishable.
