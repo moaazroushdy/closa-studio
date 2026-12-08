@@ -30,6 +30,21 @@ import subprocess
 import sys
 
 FOLDER_NAME = "Closa studio media"
+
+# Drive converts text-ish types into Google Docs, which changes the bytes and breaks
+# the hash. Media keeps its own type; everything else goes up as a binary blob.
+MIME = {
+    ".mp4": "video/mp4", ".mov": "video/quicktime", ".m4v": "video/x-m4v",
+    ".wav": "audio/wav", ".mp3": "audio/mpeg", ".m4a": "audio/mp4",
+    ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
+    ".webp": "image/webp", ".pdf": "application/pdf", ".zip": "application/zip",
+}
+
+
+def mime_for(path, override=""):
+    if override:
+        return override
+    return MIME.get(os.path.splitext(path)[1].lower(), "application/octet-stream")
 SEP = " | "
 HEADER = "# name | bytes | sha256 | drive_file_id | url | modified_time | note"
 
@@ -84,9 +99,13 @@ def cmd_push(a):
     folder = studio_folder()
     name = a.name or os.path.basename(a.path)
     up = tools("google-drive", "upload", "--file-path", a.path, "--name", name,
-               "--parent-id", folder)
+               "--parent-id", folder, "--mime-type", mime_for(name, a.mime_type))
     fid = up["file"]["id"]
     meta = tools("google-drive", "get-file", "--file-id", fid)["file"]
+    if str(meta.get("mime_type", "")).startswith("application/vnd.google-apps"):
+        sys.stderr.write("WARNING: stored as %s - the bytes were converted and the hash will not "
+                         "match. Re-push with --mime-type application/octet-stream.\n"
+                         % meta.get("mime_type"))
     size = meta.get("size") or 0
     if a.bytes and int(a.bytes) != int(size):
         sys.stderr.write("WARNING: local size %s != stored size %s. The manifest records the stored size.\n"
@@ -157,6 +176,7 @@ def main():
     p.add_argument("--note", default="")
     p.add_argument("--manifest", default="")
     p.add_argument("--name", default="")
+    p.add_argument("--mime-type", default="")
     p.set_defaults(func=cmd_push)
 
     v = sub.add_parser("verify", help="re-check every file in a manifest")
