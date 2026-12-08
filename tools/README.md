@@ -44,6 +44,14 @@ Binaries only: renders, stills, frame sequences, audio. Text artifacts - briefs,
 
 Drive converts text uploads into Google Docs, and a converted file is not the file you hashed. The tool passes a binary mime type to stop that, and warns you if the stored type still came back as a Google type. If you ever see that warning, do not use the file: commit the text instead.
 
+## A manifest line is not proof the file is current
+
+Every department works on the same Drive account, so anyone holding the tool can replace a file that another department has already signed against. A manifest entry records what the file was when it was published, not what it is now.
+
+That is why `verify` re-reads the stored size and modification time every time it runs. A `CHANGED` result is a studio incident, not a nuisance: the artifact was replaced after it was signed, so every stage that used it has to open it again, and the director's office has to know before anything publishes.
+
+Never re-publish over a signed artifact to make a check pass. Publish a new version under a new name, with its own manifest line, and say in the artifact what changed and why.
+
 ## Tested, 8 Dec 2026
 
 A 5,043-byte mp4 pushed as `video/mp4`: stored size and type came back as sent, the URL is a `/file/d/` link, `verify` reported OK, and after the file was trashed `verify` reported `TRASHED` and exited 1. Both test uploads were trashed afterwards; the "Closa studio media" folder in Drive is empty.
