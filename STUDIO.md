@@ -29,7 +29,7 @@ Task agents cannot message each other. Each one talks only to the director's off
 3. A stage cannot start until the previous artifact is signed. Drafts are readable, but nothing is built from a draft.
 4. A signed artifact is frozen. Any change is a new version file (`EP013-script-v2.md`) with a first section saying what changed and why. Never edit a signed file in place.
 5. Nothing leaves the studio without the director's OK. No specialist publishes, queues, schedules or messages him. Only the director's office reports to main, and main is the only one who talks to him.
-6. Media does not go in the repo. Each stage writes a manifest line per binary: path, size, md5, and which agent's workspace holds it. A manifest without an md5 is a draft.
+6. Media does not go in the repo. Each stage commits a manifest line per binary: the stable URL, the size, the hash, and a one-line description. A manifest without a hash is a draft, and a path on one agent's own disk is not a URL.
 7. Every artifact opens with the header block below. No header, no stage.
 
 ## The header block
@@ -70,20 +70,33 @@ Nothing leaves the studio without it. The director's office reads the stage arti
 
 A blocker is written into the stage artifact under `## Blocked`, with what is stuck, what was tried, and the two or three ways forward. The director's office decides, or asks main when the answer is his to give. A blocker is never resolved by quietly narrowing the job.
 
+## Write scope
+
+A department writes inside its own stage folder, and nowhere else. The only files at the root are `README.md`, `STUDIO.md` and `CHARACTER-BIBLE-LINA.md`, and only the director's office edits the last two. An agent that is not in the crew does not commit here, with one documented exception: `signals/`.
+
+`signals/` is input to the studio, not studio work. The market-signals agent owns it and writes nothing anywhere else in this repo:
+
+- The dated file, `signals/YYYY-MM-DD.json`, is the source of truth.
+- `signals/latest.json` is a copy for convenience. When the two disagree, the dated file wins and the copy is stale, not evidence.
+- No studio department edits anything in `signals/`. The researcher stage reads it; nobody writes it.
+
 ## Commit convention
 
-`EP013 04-shots: draft v1` - episode, stage, status. One stage per commit, so the history reads as the production.
+`EP013 04-shots: draft v1` - episode, stage, status. The web editor commits one file at a time, so the history is one file per commit; keep the message on the artifact, not on the click.
 
-## Where artifacts live - two layers
+## Where artifacts live - the repo is the only shared layer
 
-**The repo is the record.** Briefs, scripts, beat lists, decisions, sign-offs, manifests with checksums, and the small text artifacts that define the work. This is what survives when a working folder is cleaned, and it will be cleaned.
+Every agent has its own private filesystem. `/downloads`, the home directory, every working folder - private to one agent and its conversation with main. Nothing another department writes to a folder is visible to you, however finished it is.
 
-**The working area is for bytes.** Renders, frames, stills, audio stems and cuts are large and do not belong in the repo. They live under a stage folder in the shared working area, and the repo holds only the manifest line: path, byte size, md5, and which stage wrote it.
+So:
 
-Name every file so the name tells you what it is: `04-shots/ep013-beat04-v2.png`, never `IMG_2034.png`. Stage prefix, episode, beat, version. An unnamed artifact is lost the moment it lands next to a thousand others.
+- **Anything two departments both need lives in the repo, committed.** Not in a folder someone assumed was shared.
+- **Big binaries cannot go through git.** Renders, stems and frame sequences go somewhere with a stable URL; the producing department commits the URL, the hash, and a one-line description. The consuming department fetches from that URL and checks the hash before it uses the file.
+- **An artifact that exists only on the producing agent's disk has not been handed off**, however finished it is.
+- **A path in a manifest is a claim, not a file.** It says where the file was when the producing stage wrote it. It becomes a handoff when the consuming stage has fetched it and the hash matched.
 
-**A path is not a handoff until the next stage has opened it.** The producing stage writes the path and md5 in its manifest; the consuming stage records that it read the file, or the handoff failed. If a path is not readable by the next stage, the artifact does not exist for that stage, and the fix is to copy the small text into the repo or regenerate the binary - not to argue about the folder.
+Name every file so the name tells you what it is: `ep013-beat04-v2.png`, never `IMG_2034.png`. Stage prefix, episode, beat, version. The same naming goes in the URL and in the manifest line.
 
 ## A stage is done when the next stage says so
 
-Files appearing is not a handoff. A stage is done when the next stage has read its artifact and confirmed it is usable: it opened the files, the manifest md5s match, and nothing needed to build is missing. That confirmation is written at the top of the consuming stage's artifact, with a timestamp. Without it, the stage stays `review`, whatever the folder looks like.
+Files appearing is not a handoff. A stage is done when the next stage has read its artifact and confirmed it is usable: it opened the files, the hashes matched, and nothing needed to build is missing. That confirmation is written at the top of the consuming stage's artifact, with a timestamp and the hash it verified. Without it, the stage stays `review`, whatever the producing agent's folder looks like.
