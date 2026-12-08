@@ -17,7 +17,7 @@ Task agents cannot message each other. This repo is the channel.
 | 06-edit | the cut and the master build | editor + assembler |
 | 07-qa | the gate verdict on the exact file | QA |
 
-Cross-cutting, read by every stage: `CHARACTER-BIBLE-LINA.md` and `STUDIO.md`. Tooling: `tools/`.
+Cross-cutting, read by every stage: `CHARACTER-BIBLE-LINA.md` (fast tier) and `CHARACTER-BIBLE-MARIAM.md` (directed tier), plus `STUDIO.md`. Tooling: `tools/`.
 
 Input, not studio work: `signals/` is written by the market-signals agent only. The dated file is the source of truth, `latest.json` is a convenience copy, and the researcher stage reads both. No studio department edits that folder.
 
@@ -25,12 +25,12 @@ Input, not studio work: `signals/` is written by the market-signals agent only. 
 
 | Episode | Stage it is at | State |
 |---|---|---|
-| EP013 | 07-qa | Held. Gate FAIL on the v7 render, nothing publishes. |
+| EP013 | 07-qa | Published 8 Dec 2026 as v7 - the fast tier's first episode, anime Lina, no lip sync. The v8 directed rebuild (Mariam, talking) is in progress; nothing further publishes from EP013 until v8 passes the gate. |
 
 ## Read first
 
 1. `STUDIO.md` - the crew, the handoff rules, and what "signed" means.
-2. `CHARACTER-BIBLE-LINA.md` - the look, palette, wardrobe, voice and framing every department holds to.
+2. `CHARACTER-BIBLE-LINA.md` (fast tier) and `CHARACTER-BIBLE-MARIAM.md` (directed tier) - the look, palette, wardrobe, voice and framing every department holds to, at the tier the brief names.
 
 ## Media
 
