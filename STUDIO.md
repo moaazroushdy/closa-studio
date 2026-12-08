@@ -62,13 +62,20 @@ signed_at:
 | 06-edit | The master matches the beat list, cuts land on the voice, captions are inside the safe box, loudness is met, and the build is reproducible from the manifest. |
 | 07-qa | The gate returns PASS on the exact md5 that would publish, and every override is named with frame evidence. |
 
-## Character text lives in one file
+## Two characters, two tiers, two bibles
 
-`CHARACTER-BIBLE-LINA.md` is the only place her look, palette, wardrobe, voice and framing are written down, and it is versioned. Every stage reads the version the brief names.
+The tier is chosen at the brief and written into it, before the script exists. A directed episode and a fast episode have different characters, different beat structures and different budgets, and discovering which one you are making halfway through is the failure this rule is there to design out.
 
-A department that needs a deviation records it in its own artifact and gets it signed by the director's office. It does not edit the bible, and it does not restate her look in its own words: two descriptions of the same character is how drift starts. When the character itself changes - the photoreal move on 8 Dec is one - the wardrobe stage writes a new version, the director's office signs it, and every stage re-reads it before its next beat.
+| Tier | Character | Her bible | What it is for |
+|---|---|---|---|
+| fast | Lina | `CHARACTER-BIBLE-LINA.md` | the every-five-hours slot: illustrated, bank clips, licensed stock b-roll |
+| directed | Mariam | `CHARACTER-BIBLE-MARIAM.md` | episodes made with direction: photoreal, lip-sync route, longer build |
 
-A stage that finds the bible contradicts the footage it has already been given stops and reports it, rather than picking one and carrying on. That is the failure EP013 hit: the cut was built, the character then changed, and the two were never reconciled before the file went out.
+Each character has exactly one bible file, and it is the only place her look, palette, wardrobe, voice and framing are written. Every stage reads the bible of the tier the brief names, at the version the brief names. A brief that does not name a tier and a bible version is not a brief.
+
+A department that needs a deviation records it in its own artifact and gets it signed by the director's office. It does not edit the bible, and it does not restate her look in its own words: two descriptions of the same character is how drift starts. When a character changes, the wardrobe stage writes a new version of that character's own file, the director's office signs it, and every stage re-reads it before its next beat.
+
+A stage that finds the bible contradicts the footage it has already been given stops and reports it, rather than picking one and carrying on. That is the failure EP013 hit: the cut was built, the character then changed under it, and the two were never reconciled before the file went out.
 
 ## The director's OK
 
