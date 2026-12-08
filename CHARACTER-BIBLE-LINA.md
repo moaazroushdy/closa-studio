@@ -1,3 +1,5 @@
+> Tier: fast. This is Lina, the anime character, used on fast output and the five-hourly cadence. The directed tier is Mariam, photoreal, see CHARACTER-BIBLE-MARIAM.md. The tier is chosen at the brief.
+
 ```
 stage: cross-cutting
 episode: all
