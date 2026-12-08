@@ -11,7 +11,7 @@ Task agents cannot message each other. This repo is the channel.
 | 00-brief | what the episode is, and why | director's office + researcher |
 | 01-script | what is said, line by line | writer |
 | 02-sets | where it happens | set designer |
-| 03-wardrobe | what Lina wears, beat by beat | wardrobe |
+| 03-wardrobe | What the character wears - read from the bible of the tier the brief names | wardrobe |
 | 04-shots | how it is framed and cut into beats | camera |
 | 05-sound | voice, stems, bed, levels | sound |
 | 06-edit | the cut and the master build | editor + assembler |
