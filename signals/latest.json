@@ -1,275 +1,263 @@
 {
-  "collected_at": "2026-12-09T04:20:00+02:00",
+  "collected_at": "2026-12-10T04:20:00+02:00",
   "collected_by": "signals agent (daily market signals)",
   "window_days": 7,
   "queries": [
     {
       "platform": "youtube",
-      "query": "مهارات البيع",
+      "query": "المماطلة في الدفع وتأجيل السداد",
       "top_results": [
         {
-          "handle": "El Zatoona - الزتونة",
-          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
-          "views": 332563,
-          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
+          "handle": "فضيلة الشيخ محمد بن صالح العثيمين",
+          "title": "1603- لا يجوز المماطله في دفع  ثمن  المبيع/فوائد من رياض الصالحين 📔/ابن عثيمين",
+          "views": 645,
+          "url": "https://www.youtube.com/watch?v=P_dU5g3rVnw"
         },
         {
-          "handle": "Waleedov Monim",
-          "title": "Waleedov | كيف تتقن مهارة البيع - الجزء الأول",
-          "views": 205305,
-          "url": "https://www.youtube.com/watch?v=Av5w271QMB0"
+          "handle": "عبد الله السلفي",
+          "title": "الشيخ ابن عثيمين : المماطلة في الدَّين والتلاعب بأموال الناس حرام",
+          "views": 12298,
+          "url": "https://www.youtube.com/watch?v=abDlqg6oA8E"
         },
         {
-          "handle": "بــــراء الهنـــــدي",
-          "title": "The Art of Selling | فن البيع مع صلاح أبو المجد",
-          "views": 125002,
-          "url": "https://www.youtube.com/watch?v=VNVLLP8twnY"
+          "handle": "الشيخ مصطفى العدوي",
+          "title": "The Ruling on Procrastinating Debt Repayment? - Sheikh Mustafa Al-Adawi",
+          "views": 52861,
+          "url": "https://www.youtube.com/watch?v=MVXWkPDkja4"
         },
         {
-          "handle": "فوزى زنون_Fawzy Zannon",
-          "title": "دورة فن البيع (3) - من الصفر الى الاحتراف - المحاضرة الثالثة",
-          "views": 65824,
-          "url": "https://www.youtube.com/watch?v=BtH6MTrsvXw"
+          "handle": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
+          "title": "هل يجوز التأخير في سداد الدين الشيخ د.عثمان الخميس",
+          "views": 175585,
+          "url": "https://www.youtube.com/watch?v=tGawNu_Bn4A"
         },
         {
-          "handle": "الترقية",
-          "title": "كيف تبيع أي شيء لأي إنسان: أسرار المبيعات من أعظم بائع في التاريخ",
-          "views": 1183237,
-          "url": "https://www.youtube.com/watch?v=-KcIZixbalc"
+          "handle": "سليمان الماجد",
+          "title": "المماطلة في أداء حقوق الناس",
+          "views": 30364,
+          "url": "https://www.youtube.com/watch?v=gtuaJLyYnpk"
         },
         {
-          "handle": "دوباميكافين Dupamicaffeine",
-          "title": "الفرق بين التسويق و المبيعات: كيف تصنع تجربة عميل ناجحة؟ - دوباميكافين",
-          "views": 1129056,
-          "url": "https://www.youtube.com/watch?v=2n1yTL-BA1Q"
+          "handle": "العلامة الدكتور صالح الفوزان",
+          "title": "2343 - حكم المماطلة في دفع أجرة العامل - الشيخ صالح الفوزان",
+          "views": 11114,
+          "url": "https://www.youtube.com/watch?v=elxJBOdE4eo"
         },
         {
-          "handle": "Bassem Magdy - Media Buyer and Bassem School",
-          "title": "بودكاست مع مدرب المبيعات أحمد خليفه عن مهارات البيع وفن الاقناع - الجزء الاول",
-          "views": 127746,
-          "url": "https://www.youtube.com/watch?v=PuKhj9VUWRY"
+          "handle": "فتاوى و دروس دينية",
+          "title": "خطورة تأخير سداد الدين ؟ الشيخ عزيز بن فرحان العنزي",
+          "views": 4617,
+          "url": "https://www.youtube.com/watch?v=AdFJCkhJkmE"
         },
         {
-          "handle": "Sarah Refai",
-          "title": "كيف مهارة البيع غيّرت حياتي",
-          "views": 200725,
-          "url": "https://www.youtube.com/watch?v=Bi2LlM26xb0"
+          "handle": "الشيخ عبدالمحسن بن عبدالله الزامل",
+          "title": "حكم تأخير دفع ثمن السلعة",
+          "views": 5544,
+          "url": "https://www.youtube.com/watch?v=rpwUpnMIEmo"
         }
       ]
     },
     {
       "platform": "youtube",
-      "query": "خدمة العملاء",
+      "query": "اعتراض السعر عند البيع",
       "top_results": [
+        {
+          "handle": "محمود المصري",
+          "title": "كيف ترد على اعتراض السعر غالي 2021",
+          "views": 135152,
+          "url": "https://www.youtube.com/watch?v=W-xJ67OZbD0"
+        },
+        {
+          "handle": "المدرب: حسام علي",
+          "title": "🔥 أقوى 9 ردود ستراتيجية على اعتراض “سعرك غالي” لتحويله إلى صفقة ناجحة | أسرار فن البيع مع #حسام_علي",
+          "views": 10594,
+          "url": "https://www.youtube.com/watch?v=QnyLC6AKb00"
+        },
+        {
+          "handle": "Abdelnasser Eldeeb",
+          "title": "كيف ترد على اعتراض العميل على السعر",
+          "views": 6716,
+          "url": "https://www.youtube.com/watch?v=AQgBvFKjlO0"
+        },
+        {
+          "handle": "Tamer Salah",
+          "title": "سعرك غالي ❗️٣ خطوات مهمة للرد على اعتراض العميل على السعر ❗️",
+          "views": 15358,
+          "url": "https://www.youtube.com/watch?v=AKXjcztkqFo"
+        },
+        {
+          "handle": "Growth Engine",
+          "title": "إزاي تحول اعتراض العميل لفرصة مبيعات ناجحة؟",
+          "views": 13504,
+          "url": "https://www.youtube.com/watch?v=OIasM21rrgQ"
+        },
+        {
+          "handle": "Tamer Sirag",
+          "title": "العميل بيقولك «سعرك غالي»؟ ترد إزاي — التعامل مع اعتراض السعر في البيع",
+          "views": 15,
+          "url": "https://www.youtube.com/watch?v=E8VnY_D7PFE"
+        },
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "Customer Service أسرار التميز في خدمة العملاء وكيف تكسب الشركات الملايين؟ I ثابت حجازي",
-          "views": 78398,
-          "url": "https://www.youtube.com/watch?v=XYuPuGswR3o"
+          "title": "كيف تتعامل مع اعتراض (🔥سعرك مرتفع) ، كيف تبيع أي شيء دون أن تخسر عملائك - ثابت حجازي",
+          "views": 123552,
+          "url": "https://www.youtube.com/watch?v=Ehm5PUs28s0"
         },
-        {
-          "handle": "eTrain",
-          "title": "خدمة العملاء",
-          "views": 92539,
-          "url": "https://www.youtube.com/watch?v=qWqbFJnXRtI"
-        },
-        {
-          "handle": "AlQabas TV",
-          "title": "جاسم العبوه في مهنة موظف خدمة العملاء",
-          "views": 96874,
-          "url": "https://www.youtube.com/watch?v=6gIRBbpm4u4"
-        },
-        {
-          "handle": "ثمانية",
-          "title": "ثمانية أسئلة مع مشرف خدمة عملاء",
-          "views": 471516,
-          "url": "https://www.youtube.com/watch?v=qVKG9EMlsDs"
-        },
-        {
-          "handle": "Ehab Mesallum",
-          "title": "ثورة خدمة العملاء - الجزء الأول | عيادة الشركات | د. إيهاب مسلم",
-          "views": 65246,
-          "url": "https://www.youtube.com/watch?v=Zd7u9dPc76I"
-        },
-        {
-          "handle": "Karim Shaaban",
-          "title": "Nightshift (Short Film) - ( شفت مسائي ( فيلم قصير",
-          "views": 2060423,
-          "url": "https://www.youtube.com/watch?v=w-aamvlT5C4"
-        },
-        {
-          "handle": "Ehab Mesallum",
-          "title": "ماهي المستويات الستة لخدمة العملاء؟ | عيادة الشركات | د إيهاب مسلم",
-          "views": 36401,
-          "url": "https://www.youtube.com/watch?v=EYeCHBB7ZSk"
-        },
-        {
-          "handle": "FORASNA",
-          "title": "سنة أولى شغل | ازاي تشتغل موظف خدمة عملاء مع اندرو أشرف",
-          "views": 145021,
-          "url": "https://www.youtube.com/watch?v=GUSmzUvFF6Q"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "مندوب مبيعات",
-      "top_results": [
-        {
-          "handle": "배움에 끝은없다",
-          "title": "\"I've never seen a side hustle make money like this in my life...\" A 40-something man who turned ...",
-          "views": 43,
-          "url": "https://www.youtube.com/watch?v=qgOn-jmkfS0"
-        },
-        {
-          "handle": "خالد الطلحي",
-          "title": "مقدمة حول مهنة مندوب المبيعات",
-          "views": 1668,
-          "url": "https://www.youtube.com/watch?v=5yNCHsAe0CA"
-        },
-        {
-          "handle": "خالد الطلحي",
-          "title": "مهنة مندوب المبيعات",
-          "views": 7147,
-          "url": "https://www.youtube.com/watch?v=605K57G2A0A"
-        },
-        {
-          "handle": "يوميات المندوب مكتبه",
-          "title": "مهام مندوب المبيعات ، صفات مندوب المبيعات،انواع مناديب المبيعات،",
-          "views": 432,
-          "url": "https://www.youtube.com/watch?v=VnsW7PJnWk0"
-        },
-        {
-          "handle": "Ahmad Salah",
-          "title": "Sales Representative Job Interview Questions | Arm Yourself to Enter the Job Market | Motivationa...",
-          "views": 49102,
-          "url": "https://www.youtube.com/watch?v=QajFcFcddzs"
-        },
-        {
-          "handle": "Mostafa Attia",
-          "title": "لو لسه هشتغل مندوب مبيعات في شركة وعاوز اطور نفسي في مجال المبيعات اعمل ايه؟؟",
-          "views": 37799,
-          "url": "https://www.youtube.com/watch?v=HNCzaygGejA"
-        },
-        {
-          "handle": "خالد الطلحي",
-          "title": "اشتغل مندوب مبيعات",
-          "views": 5331,
-          "url": "https://www.youtube.com/watch?v=hhSfe5B_Cmk"
-        },
-        {
-          "handle": "Doctor Ayman",
-          "title": "لما اشتغلت مندوب مبيعات | ما وراء الطبيب",
-          "views": 1517,
-          "url": "https://www.youtube.com/watch?v=3xUmwAfYp4U"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "تسويق بالمحتوى",
-      "top_results": [
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "عشر خطوات لبناء جمهورك المستهدف من خلال التسويق بالمحتوى - ثابت حجازي",
-          "views": 521528,
-          "url": "https://www.youtube.com/watch?v=QVM6RRTM2AQ"
+          "title": "الرد على الاعتراضات وفن البيع الناجح - ثابت حجازي",
+          "views": 36766,
+          "url": "https://www.youtube.com/watch?v=40YKhxVpzOw"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "البيع عبر الواتساب",
+      "top_results": [
+        {
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "سيكولوجية البيع عبر الواتساب!! تدريب عملي والنتيجة رائعة",
+          "views": 16495,
+          "url": "https://www.youtube.com/watch?v=e__RJf0Zfkg"
         },
         {
-          "handle": "أربعة",
-          "title": "التسويق بالمحتوى: كيف تبني ثقافة كاملة لبراندك ؟ | أساسيات التسويق",
-          "views": 3223,
-          "url": "https://www.youtube.com/watch?v=M3u1F2zEiAI"
+          "handle": "Fekratanya - فكره ثانية",
+          "title": "تجربتي في بدء مشروع التجارة الإلكترونية | بيع المنتجات على واتساب بيزنس | شرح عملي للمبتدئين 2025",
+          "views": 6130,
+          "url": "https://www.youtube.com/watch?v=YHQO3ln8HsM"
         },
         {
-          "handle": "Bassem Magdy - Media Buyer",
-          "title": "التسويق بالمحتوى وازاى يبقى عندك قاعدة جماهيرية على السوشيال ميديا ؟",
-          "views": 52839,
-          "url": "https://www.youtube.com/watch?v=0-0hDvJdVxw"
+          "handle": "اعلاناتي - i3lanaty",
+          "title": "أسهل طريقة لإطلاق حملة إعلانية ناجحة في الواتساب 2026 🎯 | مبيعات خيالية بأقل تكلفة!",
+          "views": 7540,
+          "url": "https://www.youtube.com/watch?v=LqaSU2xOGUY"
         },
         {
-          "handle": "محمد أبو حرب | HarbTube",
-          "title": "إزاي تعمل محتوى يبيع ؟ | التسويق بالمحتوى من الصفر",
-          "views": 2416,
-          "url": "https://www.youtube.com/watch?v=F8FwHTGeb1o"
+          "handle": "استافد معانا",
+          "title": "تجربتي معكم في التجارة الالكترونية من البيع عبر الوتساب بدون موقع كيف دخلت 150 الف درهم في 6 اشهر",
+          "views": 112092,
+          "url": "https://www.youtube.com/watch?v=7-UbjtpQho0"
         },
         {
-          "handle": "دوباميكافين Dupamicaffeine",
-          "title": "لأننا ⁠لا نعرف ما هو التسويق فعلًا - دبلوم التسويق المتكامل",
-          "views": 386234,
-          "url": "https://www.youtube.com/watch?v=PRFZaZZlimM"
+          "handle": "Marouan Yz",
+          "title": "أفضل طريقة لإدارة WhatsApp Messages والتسويق عبر الواتساب باستخدام Leadr.space",
+          "views": 12313,
+          "url": "https://www.youtube.com/watch?v=9R4AuNFNog0"
+        },
+        {
+          "handle": "elkarroumi adil",
+          "title": "طريقة البيع عبر الوتساب convercstions في التجارة الاكترونية",
+          "views": 9599,
+          "url": "https://www.youtube.com/watch?v=sEgNKtoJVro"
+        },
+        {
+          "handle": "حمدى المهدى - Hamdy Elmahdy",
+          "title": "اكتشف كيف تستفيد من خاصية الكتالوج في واتساب بزنس لزيادة مبيعاتك | الشرح المفصل 2023",
+          "views": 49521,
+          "url": "https://www.youtube.com/watch?v=rtCEQkh_0BA"
         },
         {
           "handle": "Mahmoud Saeed محمود سعيد",
-          "title": "اساسيات التسويق بالمحتوى مع  أحمد متولي في بودكاست حكاية 👍",
-          "views": 24869,
-          "url": "https://www.youtube.com/watch?v=77QsQBaU1vQ"
-        },
-        {
-          "handle": "Sarah Refai",
-          "title": "٥ خطوات لتطوير مهاراتك في التسويق الإلكتروني",
-          "views": 378022,
-          "url": "https://www.youtube.com/watch?v=1-LL7ySbRUE"
-        },
-        {
-          "handle": "Naddemi | نَظِّمِي",
-          "title": "أفضل طريقة تسويق للمشاريع الصغيرة - تسريب مقدمة دورة صناعة المحتوى و التسويق و المونتاج الاحترافي",
-          "views": 87639,
-          "url": "https://www.youtube.com/watch?v=82ow5BqaNUU"
+          "title": "50,000 riyals from marketing on WhatsApp",
+          "views": 151715,
+          "url": "https://www.youtube.com/watch?v=WNx916yMan0"
         }
       ]
     },
     {
       "platform": "youtube",
-      "query": "بيع الخدمات",
+      "query": "العميل بيماطل في الدفع",
       "top_results": [
         {
-          "handle": "Abdelnasser Eldeeb",
-          "title": "أهم سر للنجاح فى تسويق الخدمات",
-          "views": 117547,
-          "url": "https://www.youtube.com/watch?v=EHuB9udYXM4"
+          "handle": "Dealing",
+          "title": "العميل بيماطل في الدفع؟ اعمل كده | نصايح مبيعات وتحصيل",
+          "views": 1,
+          "url": "https://www.youtube.com/watch?v=kgB1QyHyAJU"
         },
         {
-          "handle": "Akram Aboulaid",
-          "title": "الحقيقة اللي ما كيقولها حتى واحد على بيع الخدمات",
-          "views": 13826,
-          "url": "https://www.youtube.com/watch?v=oTHWR0qYLoU"
+          "handle": "حسبة",
+          "title": "الفاتورة والتحصيل: إزاي تاخد فلوسك في ميعادها",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=cU9Kn_QPCYA"
         },
         {
-          "handle": "Mohannad bahnasy",
-          "title": "٣ أسرار في بيع الخدمات (لا يعرفها أغلب البائعين)",
-          "views": 24839,
-          "url": "https://www.youtube.com/watch?v=7lI7OqGGm9Y"
+          "handle": "salsabeel al-rafei. أ.ب.عمارة",
+          "title": "محاضره بعنوان علاقه العمارة بالمبيعات و التسويق 🤩📈",
+          "views": 47,
+          "url": "https://www.youtube.com/watch?v=iirt4HT_iE4"
         },
         {
-          "handle": "Ehab Mesallum",
-          "title": "خمسة تحديات في تسويق الخدمات | 147| عيادة الشركات | د. إيهاب مسلم",
-          "views": 40590,
-          "url": "https://www.youtube.com/watch?v=e4uTTAeCt5s"
+          "handle": "محمد طارق | Mohamed Tarek",
+          "title": "الدروس 24-27 | ضريبة القيمة المضافة والذمم المدينة وأودو عملي والمشروع الختامي من الصفر (مع إكسيل)",
+          "views": 7,
+          "url": "https://www.youtube.com/watch?v=AZYga9STvEY"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "العميل بيأجل الدفع وبيقول هفكر",
+      "top_results": [
+        {
+          "handle": "Brainstorm - عصف ذهني",
+          "title": "كيف تتعامل لو العميل قالك هفكر وأرجعك تاني ؟",
+          "views": 1307,
+          "url": "https://www.youtube.com/watch?v=R9INJX6SW7s"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "متابعة العميل بعد العرض السعري",
+      "top_results": [
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تتعامل مع اعتراض (🔥سعرك مرتفع) ، كيف تبيع أي شيء دون أن تخسر عملائك - ثابت حجازي",
+          "views": 123542,
+          "url": "https://www.youtube.com/watch?v=Ehm5PUs28s0"
         },
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "كيف تسوق خدماتك كمحترف ؟ ثابت حجازي",
-          "views": 161763,
-          "url": "https://www.youtube.com/watch?v=zoZow0cwoyY"
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 184880,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
         },
         {
-          "handle": "محمد باعباد",
-          "title": "الربح من الانترنت عبر بيع الخدمات | خطة عملية لتبدأ زيادة دخلك اونلاين من أي مكان",
-          "views": 9992,
-          "url": "https://www.youtube.com/watch?v=dsveG3XWIAw"
+          "handle": "Dr Eng. Ahmad Sherby",
+          "title": "شرح دورة المبيعات في أودو | Odoo من عرض السعر إلى الفاتورة والتحصيل",
+          "views": 24,
+          "url": "https://www.youtube.com/watch?v=gGe7nfdl8-Y"
         },
         {
-          "handle": "Adam Erhart",
-          "title": "بيع غير الملموس: أفضل 5 طرق لبيع خدماتك",
-          "views": 99524,
-          "url": "https://www.youtube.com/watch?v=hpunt3lFXhc"
+          "handle": "Zyntra OS",
+          "title": "كيف أتابع عرض سعر لم يردّ عليه العميل | Zyntra OS",
+          "views": 3,
+          "url": "https://www.youtube.com/watch?v=Gj8ke0l8pco"
         },
         {
-          "handle": "Ahmed Koddosy",
-          "title": "كيف تبيع اول خدمة علي موقع خمسات للخدمات المصغرة من الالف للياء",
-          "views": 178708,
-          "url": "https://www.youtube.com/watch?v=MaSGikpHlsk"
+          "handle": "NocoDB",
+          "title": "متابعة كل عرض سعر مُرسل بعد 3 أيام | أساسيات سير العمل في NocoDB",
+          "views": 91,
+          "url": "https://www.youtube.com/watch?v=GTT3gL8qPC0"
+        },
+        {
+          "handle": "Growth Engine",
+          "title": "سر نجاح الـ Cold Call: إزاي تقنع العميل في مكالمة واحدة؟",
+          "views": 55779,
+          "url": "https://www.youtube.com/watch?v=xVy65-gbvUk"
+        },
+        {
+          "handle": "HENNAWIFX",
+          "title": "توقعات الذهب اليوم | ارتداد قوي من 3740 دولار.. هل بدأ الصعود الحقيقي؟",
+          "views": 4403,
+          "url": "https://www.youtube.com/watch?v=kxwQbPH5stQ"
+        },
+        {
+          "handle": "Take a Step",
+          "title": "#عرض_سعر                    نموذج عرض سعر بقاعدة بيانات العملاء",
+          "views": 503,
+          "url": "https://www.youtube.com/watch?v=hs7RNJxR2s0"
         }
       ]
     }
@@ -282,19 +270,19 @@
       "recent": [
         {
           "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
-          "views": 6933,
+          "views": 6976,
           "published": "2026-11-19",
           "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ"
         },
         {
           "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
-          "views": 37035,
+          "views": 37173,
           "published": "2026-07-14",
           "url": "https://www.youtube.com/watch?v=c2inBGVsG8A"
         },
         {
           "title": "جلسة استشارية تسويقية مع خبراء التسويق",
-          "views": 9869,
+          "views": 9883,
           "published": "2026-07-03",
           "url": "https://www.youtube.com/watch?v=S1PodZiiZg0"
         },
@@ -306,13 +294,13 @@
         },
         {
           "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
-          "views": 7282,
+          "views": 7288,
           "published": "2026-06-20",
           "url": "https://www.youtube.com/watch?v=ebqjG7E9_so"
         },
         {
           "title": "استراتيجيتك في وادٍ والتنفيذ في وادٍ آخر... كيف تردم الفجوة بينهما؟ | ثابت حجازي",
-          "views": 22059,
+          "views": 22082,
           "published": "2026-05-02",
           "url": "https://www.youtube.com/watch?v=T9sShsJxrAU"
         }
@@ -325,25 +313,25 @@
       "recent": [
         {
           "title": "ما الفرق بين الكوتشنج و الفيدباك ؟ |وسيم ماجد",
-          "views": 324,
+          "views": 329,
           "published": "2026-12-03",
           "url": "https://www.youtube.com/shorts/Oad-myXneO4"
         },
         {
           "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
-          "views": 254,
+          "views": 263,
           "published": "2026-11-21",
           "url": "https://www.youtube.com/shorts/u6EBssYuiLw"
         },
         {
           "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
-          "views": 421,
+          "views": 425,
           "published": "2026-11-12",
           "url": "https://www.youtube.com/shorts/FJWuiXHNafk"
         },
         {
           "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
-          "views": 106,
+          "views": 107,
           "published": "2026-11-07",
           "url": "https://www.youtube.com/shorts/woFCb6QAF6I"
         },
@@ -364,65 +352,71 @@
     {
       "handle": "مصطفى نوارج",
       "platform": "youtube",
-      "latest_upload": "2026-12-08",
+      "latest_upload": "2026-12-09",
       "recent": [
         {
+          "title": "التسويق والفكرة المبدعة!!",
+          "views": 163,
+          "published": "2026-12-09",
+          "url": "https://www.youtube.com/shorts/7Sdnl9QHLdY"
+        },
+        {
           "title": "البائع الناجح هو اللي بيسمع كتير!",
-          "views": 285,
+          "views": 1205,
           "published": "2026-12-08",
           "url": "https://www.youtube.com/shorts/XyFpfsUZ2RQ"
         },
         {
           "title": "شغل زي الفل بس من غير سيستم!!",
-          "views": 1398,
+          "views": 1468,
           "published": "2026-12-06",
           "url": "https://www.youtube.com/shorts/WEGHh5KWuBQ"
         },
         {
           "title": "تعمل خصم 50% ولا قطعة وعليها قطعة هديو؟",
-          "views": 1890,
+          "views": 1952,
           "published": "2026-12-04",
           "url": "https://www.youtube.com/shorts/w8S2E3xSfLg"
         },
         {
           "title": "هل افتح مشروع تاني بنفس الأسم ولا بأسم جديد؟",
-          "views": 442,
+          "views": 460,
           "published": "2026-12-03",
           "url": "https://www.youtube.com/shorts/52LTMcc4Z9c"
         },
         {
           "title": "زيادة السعر زيادة طفيفة تزيد الأرباح زيادة عنيفة!",
-          "views": 227,
+          "views": 240,
           "published": "2026-12-02",
           "url": "https://www.youtube.com/shorts/PAHmVWkHzQ4"
-        },
-        {
-          "title": "لو معاك 100 ألف جنيه تصرفهم أزاي؟",
-          "views": 500,
-          "published": "2026-11-30",
-          "url": "https://www.youtube.com/shorts/ZSNzbzcp02Q"
         }
       ]
     }
   ],
   "comment_themes": [
     {
-      "theme": "٨ من ٤٠ تعليق بيطلبوا تكملة الكورس المجاني — أقوى طلب في التعليقات مش شكوى ولا سؤال سعر",
-      "count": 8,
-      "example": "استاذ فوزي استاذنك تنزل باقي الفيديوهات... هو كده آخر حلقة في الكورس؟ ٣ حلقات ولا لسه في رابعة وخامسة",
-      "source": "٤٠ تعليق مقروء على «دورة فن البيع (٣)» (٦٥٨٢٤ مشاهدة)، قرأتها ٢٠٢٦-١٢-٠٩"
-    },
-    {
-      "theme": "٣ تعليقات بتقارن المدفوع بالمجاني: دفعوا في كورسات وماحصلوش اللي خدوه مجانًا",
+      "theme": "٣ من ٢٧ تعليق بيطلبوا كورس في البيع عبر الواتساب بسعر يناسب مصر — طلب صريح مش مدح",
       "count": 3,
-      "example": "دفعت فلوس في كورسات بيقولي بياع يعرف كم حيدخل الأسبوع الجاي، أنا مجاني وتعلمت منك",
-      "source": "نفس الـ٤٠ تعليق، ٢٠٢٦-١٢-٠٩"
+      "example": "استاذ سهل محتاجين دورات باسعار مناسبة في مصر ياريييت قرييييييب بعد رمضان يارييييييت ياريت للمبتدئين بمشاريع وهل طريقة رد المبيعات تنفع لبيع منتج أكل",
+      "source": "٢٧ تعليق مقروء على «سيكولوجية البيع عبر الواتساب» (١٦٤٩٥ مشاهدة)، قرأتها ٢٠٢٦-١٢-١٠"
     },
     {
-      "theme": "٢ بيحكوا أثر فعلي على شغلهم بكلماتهم، مش مدح عام",
-      "count": 2,
-      "example": "متابعك من سوريا واستفدت كتير، وساعدتني بمجال شغلي في بيع الأثاث وفعلاً في حاجات ما كنت آخد بالي منها وفرقت معي كتير في البيع",
-      "source": "نفس الـ٤٠ تعليق، ٢٠٢٦-١٢-٠٩"
+      "theme": "٤ من ٢٧ بيرفضوا تأجيل السعر والأسئلة: عايزين السعر والتفاصيل في أول رسالة",
+      "count": 4,
+      "example": "المندوب الذي يسألني ممكن تعرفنا بك او بإسمك.. انا اعمل له بلوك الواجب انك معلن عن خدمة او سلعة انك ترسل كل تفاصيلها.. لم يعد لدينا اي وقت لملل سؤال وجواب",
+      "source": "نفس الـ٢٧ تعليق، ٢٠٢٦-١٢-١٠"
+    },
+    {
+      "theme": "٣ من ٢٧ بيحكوا تجربتهم في الشغل بنفسهم — مش مدح عام",
+      "count": 3,
+      "example": "في شغلي السابق سويت هالشي وكسبت عملاء كثير وكان يجددون خدمات ، اتعاملو مع العميل كنه مافي غيره الناس بسيطه وتحب اللطافه و خلي نيتك اني في مكان يسر ومنفعة و شي جميل تكون لطف في يوم غيرك حتى اذا ما اخذ بس بيرجع لانك اتعاملك بلطف و تعاون وفهمت حاجته ومافي احد بسج",
+      "source": "نفس الـ٢٧ تعليق، ٢٠٢٦-١٢-١٠"
+    },
+    {
+      "theme": "تعليق واحد بيقول عمل كل المطلوب ومحصلش بيع رغم وجود احتياج — نفس الفجوة اللي بيحاول يغطيها بريف النهاردة",
+      "count": 1,
+      "example": "عملت كل المطلوب ومحصلش بيع مع أن فيه احتياج والكورس معتمد",
+      "source": "نفس الـ٢٧ تعليق، ٢٠٢٦-١٢-١٠"
     }
   ],
   "own": [
@@ -432,7 +426,7 @@
       "stayed_to_watch": "4.9%",
       "status": "not read today",
       "last_read": "2026-12-06",
-      "age_days": 3,
+      "age_days": 4,
       "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
     },
     {
@@ -441,7 +435,7 @@
       "stayed_to_watch": "40.0%",
       "status": "not read today",
       "last_read": "2026-12-06",
-      "age_days": 3,
+      "age_days": 4,
       "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
     },
     {
@@ -450,7 +444,7 @@
       "stayed_to_watch": "5.0%",
       "status": "not read today",
       "last_read": "2026-12-06",
-      "age_days": 3,
+      "age_days": 4,
       "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
     },
     {
@@ -459,14 +453,14 @@
       "stayed_to_watch": "4.1%",
       "status": "not read today",
       "last_read": "2026-12-06",
-      "age_days": 3,
+      "age_days": 4,
       "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
     },
     {
       "ep": "EP005",
       "status": "not read today",
       "last_read": "2026-12-06",
-      "age_days": 3,
+      "age_days": 4,
       "note": "that read showed 0 views / 'Not enough data', which is a failed read, not a measurement",
       "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
     },
@@ -474,7 +468,7 @@
       "ep": "EP006",
       "status": "not read today",
       "last_read": "2026-12-06",
-      "age_days": 3,
+      "age_days": 4,
       "note": "that read showed 0 views / 'Not enough data', which is a failed read, not a measurement",
       "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
     },
@@ -484,7 +478,7 @@
       "stayed_to_watch": "100% on n=1",
       "status": "not read today",
       "last_read": "2026-12-06",
-      "age_days": 3,
+      "age_days": 4,
       "note": "one viewer, not usable as a retention figure",
       "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
     },
@@ -493,17 +487,35 @@
       "views": 76,
       "status": "not read today",
       "last_read": "2026-12-06",
-      "age_days": 3,
+      "age_days": 4,
       "note": "public page count, not Studio; EP009-EP012 never read",
       "source": "public page read by the video pipeline agent 2026-12-06 22:55 EET"
     }
   ],
   "market_facts": [
     {
-      "claim": "سعر الدولار مقابل الجنيه يوم ٢٠٢٦-١٢-٠٩ (شبه ثابت عن أمس)",
-      "number": "١ دولار ≈ ٥٣٫٩٨ جنيه (تحديث ٢٠٢٦-١٢-٠٩ ٠٠:٠٢ UTC)، وكان ٥٤٫٠٠ أمس و٥٣٫٩٢ يوم ٢٠٢٦-١٢-٠٧",
+      "claim": "سعر دورة احتراف المبيعات (MTMS) — العرض لسه شغال لحد ٣١/١٢/٢٠٢٦",
+      "number": "٦٠٠٠ جنيه قبل الخصم، ٤٩٩٩ جنيه بسعر العرض",
+      "source_url": "https://mtms.com.eg/index.php/professional-sales-course/",
+      "read_date": "2026-12-10"
+    },
+    {
+      "claim": "سعر كورس مهارات البيع الشخصية (zmedcoach) على الصفحة النهاردة — الرقم مختلف عن اللي مسجّل عندي في ٢٠٢٦-١٢-٠٥",
+      "number": "الصفحة بتعرض ٧٠٧٦ جنيه سعر أصلي و٢١٢٣ جنيه سعر حالي؛ الرقم المسجّل في الرانبوك يوم ٢٠٢٦-١٢-٠٥ كان ٣٠٠٠ ← ٩٠٠",
+      "source_url": "https://www.zmedcoach.com/courses/personal-selling-skills-course/",
+      "read_date": "2026-12-10"
+    },
+    {
+      "claim": "سعر الدولار مقابل الجنيه — مزوّد السعر لسه منشورش تحديث النهاردة، فآخر رقم منشور هو بتاع أمس",
+      "number": "١ دولار = ٥٣٫٩٧٥٩٠٩ جنيه (آخر تحديث للمزوّد ٢٠٢٦-١٢-٠٩ ٠٠:٠٢ UTC)، نفس رقم قراءتي يوم ٢٠٢٦-١٢-٠٩",
       "source_url": "https://open.er-api.com/v6/latest/USD",
-      "read_date": "2026-12-09"
+      "read_date": "2026-12-10"
+    },
+    {
+      "claim": "مفيش محتوى تدريب مبيعات مصري بيغطي موضوع «العميل بيماطل في الدفع» — البحث بيرجّع فتاوى دينية عن الدين، مش تدريب بيع",
+      "number": "بحث «المماطلة في الدفع وتأجيل السداد»: ٨ نتايج كلها فتاوى (ابن عثيمين، العدوي، الخميس…)؛ وبحث «العميل بيماطل في الدفع» رجّع ٤ نتايج أقواها فيديو بـ١ مشاهدة وواحد بـ٠ مشاهدة",
+      "source_url": "https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%84+%D8%A8%D9%8A%D9%85%D8%A7%D8%B7%D9%84+%D9%81%D9%8A+%D8%A7%D9%84%D8%AF%D9%81%D8%B9",
+      "read_date": "2026-12-10"
     }
   ]
 }
