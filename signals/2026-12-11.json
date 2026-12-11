@@ -1,0 +1,575 @@
+{
+  "collected_at": "2026-12-11T04:20:00+02:00",
+  "collected_by": "signals agent (daily market signals)",
+  "window_days": 7,
+  "queries": [
+    {
+      "platform": "youtube",
+      "query": "إزاي تبيع حاجة غالية",
+      "top_results": [
+        {
+          "handle": "El Zatoona - الزتونة",
+          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
+          "views": 333579,
+          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
+        },
+        {
+          "handle": "AJ+ كبريت",
+          "title": "المُخبر الاقتصادي+ | كيف تبيع أي شيء لأي شخص؟",
+          "views": 2152910,
+          "url": "https://www.youtube.com/watch?v=ahxq9OBKpbU"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تتعامل مع اعتراض (🔥سعرك مرتفع) ، كيف تبيع أي شيء دون أن تخسر عملائك - ثابت حجازي",
+          "views": 123595,
+          "url": "https://www.youtube.com/watch?v=Ehm5PUs28s0"
+        },
+        {
+          "handle": "الترقية",
+          "title": "كيف تبيع أي شيء لأي إنسان: أسرار المبيعات من أعظم بائع في التاريخ",
+          "views": 1199728,
+          "url": "https://www.youtube.com/watch?v=-KcIZixbalc"
+        },
+        {
+          "handle": "Kareem Romeh",
+          "title": "ازاي تبيع اي حاجه لاي حد | صلاح ابو المجد",
+          "views": 599349,
+          "url": "https://www.youtube.com/watch?v=EPOqBcn-OGU"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "البيع والتفاوض ، كيف تبيع أي شيء ولأي شخص - ثابت حجازي",
+          "views": 490821,
+          "url": "https://www.youtube.com/watch?v=klmGsi5dGVM"
+        },
+        {
+          "handle": "Mostafa Attia",
+          "title": "إزاي تجيب عملاء يشتروا شقق وقصور غالية؟ 😳 أسرار التسويق العقاري الفاخر!",
+          "views": 909,
+          "url": "https://www.youtube.com/watch?v=wSOOKiiFywo"
+        },
+        {
+          "handle": "Abdelnasser Eldeeb",
+          "title": "ثلاثة كلمات تقنع الزبون بالشراء",
+          "views": 71881,
+          "url": "https://www.youtube.com/watch?v=F84NwYZ-JtE"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "البيع للعميل أول مرة",
+      "top_results": [
+        {
+          "handle": "El Zatoona - الزتونة",
+          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
+          "views": 333579,
+          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
+        },
+        {
+          "handle": "اترك آثر",
+          "title": "إزاي تعمل مكالمة تليفون ناجحة مع عميل بتكلمه لأول مرة؟؟ وتحدد موعد!!",
+          "views": 1087,
+          "url": "https://www.youtube.com/watch?v=Mj3z39trXjc"
+        },
+        {
+          "handle": "أحمد زكي - الفلوس اونلاين",
+          "title": "مقابلة العميل لأول مرة أعرف خطوات أول مرة تسمع عنها في عملية البيع ؟-المرحلة الثالثه من عملية البيع",
+          "views": 3065,
+          "url": "https://www.youtube.com/watch?v=53ZAvOt7avI"
+        },
+        {
+          "handle": "الترقية",
+          "title": "كيف تبيع أي شيء لأي إنسان: أسرار المبيعات من أعظم بائع في التاريخ",
+          "views": 1199728,
+          "url": "https://www.youtube.com/watch?v=-KcIZixbalc"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 185127,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
+          "views": 256582,
+          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
+        },
+        {
+          "handle": "دوباميكافين Dupamicaffeine",
+          "title": "الفرق بين التسويق و المبيعات: كيف تصنع تجربة عميل ناجحة؟ - دوباميكافين",
+          "views": 1132864,
+          "url": "https://www.youtube.com/watch?v=2n1yTL-BA1Q"
+        },
+        {
+          "handle": "Kareem Romeh",
+          "title": "ازاي تبيع اي حاجه لاي حد | صلاح ابو المجد",
+          "views": 599349,
+          "url": "https://www.youtube.com/watch?v=EPOqBcn-OGU"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "بناء الثقة مع العميل الجديد",
+      "top_results": [
+        {
+          "handle": "د.محمد الخالدي | Dr.Mohammed Alkhaldi",
+          "title": "#جسور | بناء الثقة بالنفس وعلاج الرهاب                                                  محمد الخالدي",
+          "views": 1013959,
+          "url": "https://www.youtube.com/watch?v=r77eDa5S-d8"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 185127,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "YouOnline عربي",
+          "title": "المتاجر الإلكترونية | كيفية بناء الثقة بين العملاء والمتاجر الإلكترونية | YouOnline",
+          "views": 38,
+          "url": "https://www.youtube.com/watch?v=F5hnYD211Uw"
+        },
+        {
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
+          "views": 256582,
+          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
+        },
+        {
+          "handle": "علاء عبد العاطي",
+          "title": "ليه العميل يسيب المتاجر الكبيرة ويشتري منك؟ السر في الثقة!",
+          "views": 522,
+          "url": "https://www.youtube.com/watch?v=1UvotkkbSZA"
+        },
+        {
+          "handle": "Benaa Podcast",
+          "title": "الثقة أهم منتج لموظف المبيعات! | بودكاست بناء",
+          "views": 1192,
+          "url": "https://www.youtube.com/watch?v=GPLpHQktx_4"
+        },
+        {
+          "handle": "Shatta Fabrics",
+          "title": "ناصر حمزة: بناء الثقة مع العملاء عبر الزمن",
+          "views": 3266,
+          "url": "https://www.youtube.com/watch?v=GrCupDnGoT4"
+        },
+        {
+          "handle": "Benaa Podcast",
+          "title": "المبيعات.. بين الثقة والعلاقات! | حلقة جديدة من بودكاست بناء",
+          "views": 204,
+          "url": "https://www.youtube.com/watch?v=v5Plmc8muEY"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "العميل بيقول مش عارفك",
+      "top_results": [
+        {
+          "handle": "MBC1",
+          "title": "مسلسل العميل | الحلقة 77 |  انكشف أمير أمام ملحم",
+          "views": 826990,
+          "url": "https://www.youtube.com/watch?v=W6QJBSXsqCg"
+        },
+        {
+          "handle": "baby_kids & بيبي_كيدز",
+          "title": "A Vodafone employee's call with Ashour, whether he is from Upper Egypt, the Arab world, or the Be...",
+          "views": 3475349,
+          "url": "https://www.youtube.com/watch?v=P8EiB74opRs"
+        },
+        {
+          "handle": "السلطان and ‪YMM‬‏",
+          "title": "انا مش عامل فيها مولانا بس انتو دماغكم تعبانة (انتا جاي في ايه ياشيخنا) - السلطان | (Official Audio)",
+          "views": 8772790,
+          "url": "https://www.youtube.com/watch?v=IsX_I4zLxSk"
+        },
+        {
+          "handle": "أكشن فركش - Akshan Ferksh",
+          "title": "رئيس جهاز المخابرات قرر يقول الحقيقة لوالد مصطفي شعبان ويعرفه هو بيعمل إيه 🔥",
+          "views": 181324,
+          "url": "https://www.youtube.com/watch?v=6iL9ffLtF0o"
+        },
+        {
+          "handle": "Yalla Mahraganat - يلا مهرجانات",
+          "title": "مهرجان قال ايه بتقولى انساني ( اي ويل كيل يو ماي بيبي ) عبده سيطره - توزيع كريم المهدى 2026",
+          "views": 30901289,
+          "url": "https://www.youtube.com/watch?v=mXW0toXMpKQ"
+        },
+        {
+          "handle": "MoviesRoom 🍿",
+          "title": "عميل سري سابق بيحارب اخطر عصابات في العالم علشان ينتقم لبنته ويحاول يرجعها تاني ملخص مسلسل",
+          "views": 1232409,
+          "url": "https://www.youtube.com/watch?v=1hH5iSZ38mw"
+        },
+        {
+          "handle": "ميكاتو",
+          "title": "إزاي تسعّر شغلك، وإمتى ترفع سعرك من غير ما تخسر العميل",
+          "views": 2,
+          "url": "https://www.youtube.com/watch?v=Dz6etCTLEG8"
+        },
+        {
+          "handle": "إذاعة مختلف",
+          "title": "في مديح البطء: هل فاتنا أن نعيش | بودكاست غلاف",
+          "views": 6251,
+          "url": "https://www.youtube.com/watch?v=3k33Gvnc5J0"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "بيع المنتجات الغالية في مصر",
+      "top_results": [
+        {
+          "handle": "Amazon Seller Middle East - Eslam Eassa",
+          "title": "أفكار لمنتجات خارج الصندوق للبيع اون لاين ! على امازون و نون و جوميا",
+          "views": 2098,
+          "url": "https://www.youtube.com/watch?v=X6cTb8jnxcA"
+        },
+        {
+          "handle": "عبدالرحمن كمال -Abdulrahman Kamal",
+          "title": "I Made $29,000 Selling Just 4 Products Online – The Most In-Demand and Profitable Products!",
+          "views": 31295,
+          "url": "https://www.youtube.com/watch?v=wcpv8SwGl6I"
+        },
+        {
+          "handle": "Mo'men Yehia  مؤمن يحيي",
+          "title": "أرباح كبيرة برأس مال صغير | منتجات للاستيراد من الخارج",
+          "views": 366229,
+          "url": "https://www.youtube.com/watch?v=rc4CTvv9bjk"
+        },
+        {
+          "handle": "Sara Rady سارة راضي",
+          "title": "عيوب البيع علي أمازون مصر🤔 5 مشاكل بتواجه البائع علي منصة امازون 👌",
+          "views": 10687,
+          "url": "https://www.youtube.com/watch?v=S7zDnzfu5YM"
+        },
+        {
+          "handle": "دراسة جدوى",
+          "title": "Top Wholesale and Import Hubs in Egypt No One Tells You About 2025",
+          "views": 424723,
+          "url": "https://www.youtube.com/watch?v=hVolMdD4Hx4"
+        },
+        {
+          "handle": "بحيرى فورتك & behery4tec",
+          "title": "قبل الشراء من امازون مصر خد بالك هكذا يتم خداعنا لنقوم بالشراء من امازون",
+          "views": 28126,
+          "url": "https://www.youtube.com/watch?v=kODPpqUnYFw"
+        },
+        {
+          "handle": "Sadam Alshami",
+          "title": "انصدمت من أسعار مصر! 😳 جولة حقيقية داخل السوق الشعبي 🇪🇬",
+          "views": 115988,
+          "url": "https://www.youtube.com/watch?v=zkqshRkgrhk"
+        },
+        {
+          "handle": "دراسة جدوى",
+          "title": "أماكن بيع زيوت العطور الأصلية في مصر: ابدأ مشروعك من غير خسارة!",
+          "views": 23998,
+          "url": "https://www.youtube.com/watch?v=VpVhpA8r7tI"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "التعامل مع العميل المتردد",
+      "top_results": [
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "الرد على الاعتراضات وفن البيع الناجح - ثابت حجازي",
+          "views": 36828,
+          "url": "https://www.youtube.com/watch?v=40YKhxVpzOw"
+        },
+        {
+          "handle": "رائد السقاف",
+          "title": "٣ مهارات تجنبك الفشل في التواصل",
+          "views": 4667,
+          "url": "https://www.youtube.com/watch?v=-eiLx-H7k_o"
+        },
+        {
+          "handle": "رائد السقاف",
+          "title": "خطأ واحد سبب فشل ٧٠% من المبيعات",
+          "views": 5590,
+          "url": "https://www.youtube.com/watch?v=KtmqV6WPkg0"
+        },
+        {
+          "handle": "Ehab Mesallum",
+          "title": "رضا العملاء: 10 جمل ممنوع تقولها لعميلك الغاضب - د. إيهاب مسلم",
+          "views": 855276,
+          "url": "https://www.youtube.com/watch?v=YehCBVCCSCk"
+        },
+        {
+          "handle": "عمرو شعلان Amr shalan",
+          "title": "كيفية إقناع العميل المتردد بالشراء | مهارات البيع والاقناع (استراتيجية Takeaway)",
+          "views": 79,
+          "url": "https://www.youtube.com/watch?v=xzGRnOrGKHM"
+        },
+        {
+          "handle": "رائد السقاف",
+          "title": "لا تسلع نفسك - خطأ واحد  يدمر 90% من مبيعاتك",
+          "views": 9335,
+          "url": "https://www.youtube.com/watch?v=iAlemnrNzkg"
+        },
+        {
+          "handle": "Aseer Al Idara - عـصيــر الإدارة",
+          "title": "فن التعامل مع العميل الغاضب وتهدئته في دقائق",
+          "views": 26796,
+          "url": "https://www.youtube.com/watch?v=pdsJ3SplUNE"
+        },
+        {
+          "handle": "Brainstorm - عصف ذهني",
+          "title": "كيف تتعامل لو العميل قالك هفكر وأرجعك تاني ؟",
+          "views": 1308,
+          "url": "https://www.youtube.com/watch?v=R9INJX6SW7s"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "handle": "ثابت حجازي",
+      "platform": "youtube",
+      "latest_upload": "2026-11-19",
+      "recent": [
+        {
+          "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
+          "views": 6995,
+          "published": "2026-11-19",
+          "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ"
+        },
+        {
+          "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
+          "views": 37296,
+          "published": "2026-07-14",
+          "url": "https://www.youtube.com/watch?v=c2inBGVsG8A"
+        },
+        {
+          "title": "جلسة استشارية تسويقية مع خبراء التسويق",
+          "views": 9897,
+          "published": "2026-07-03",
+          "url": "https://www.youtube.com/watch?v=S1PodZiiZg0"
+        },
+        {
+          "title": "الدكتور ثابت حجازي Dr. Thabit Hejazi Live Stream",
+          "views": 0,
+          "published": "2026-06-30",
+          "url": "https://www.youtube.com/watch?v=maLibFrficY"
+        },
+        {
+          "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
+          "views": 7290,
+          "published": "2026-06-20",
+          "url": "https://www.youtube.com/watch?v=ebqjG7E9_so"
+        },
+        {
+          "title": "استراتيجيتك في وادٍ والتنفيذ في وادٍ آخر... كيف تردم الفجوة بينهما؟ | ثابت حجازي",
+          "views": 22098,
+          "published": "2026-05-02",
+          "url": "https://www.youtube.com/watch?v=T9sShsJxrAU"
+        }
+      ]
+    },
+    {
+      "handle": "وسيم ماجد",
+      "platform": "youtube",
+      "latest_upload": "2026-12-03",
+      "recent": [
+        {
+          "title": "ما الفرق بين الكوتشنج و الفيدباك ؟ |وسيم ماجد",
+          "views": 330,
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/Oad-myXneO4"
+        },
+        {
+          "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
+          "views": 266,
+          "published": "2026-11-21",
+          "url": "https://www.youtube.com/shorts/u6EBssYuiLw"
+        },
+        {
+          "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
+          "views": 425,
+          "published": "2026-11-12",
+          "url": "https://www.youtube.com/shorts/FJWuiXHNafk"
+        },
+        {
+          "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
+          "views": 107,
+          "published": "2026-11-07",
+          "url": "https://www.youtube.com/shorts/woFCb6QAF6I"
+        },
+        {
+          "title": "موظف ينجز المهام بسرعة، لكن أخطاءه كثيرة… كيف تتعامل معه؟ |وسيم ماجد",
+          "views": 152,
+          "published": "2026-10-28",
+          "url": "https://www.youtube.com/watch?v=OUXEscxps1A"
+        },
+        {
+          "title": "الموظف المعترض: كيف تتعامل معه بذكاء بدون ما تخسر الفريق؟| المدير الفعال |وسيم ماجد",
+          "views": 217,
+          "published": "2026-09-29",
+          "url": "https://www.youtube.com/watch?v=azBNE7cEbHY"
+        }
+      ]
+    },
+    {
+      "handle": "مصطفى نوارج",
+      "platform": "youtube",
+      "latest_upload": "2026-12-09",
+      "recent": [
+        {
+          "title": "التسويق والفكرة المبدعة!!",
+          "views": 421,
+          "published": "2026-12-09",
+          "url": "https://www.youtube.com/shorts/7Sdnl9QHLdY"
+        },
+        {
+          "title": "البائع الناجح هو اللي بيسمع كتير!",
+          "views": 1259,
+          "published": "2026-12-08",
+          "url": "https://www.youtube.com/shorts/XyFpfsUZ2RQ"
+        },
+        {
+          "title": "شغل زي الفل بس من غير سيستم!!",
+          "views": 1513,
+          "published": "2026-12-06",
+          "url": "https://www.youtube.com/shorts/WEGHh5KWuBQ"
+        },
+        {
+          "title": "تعمل خصم 50% ولا قطعة وعليها قطعة هديو؟",
+          "views": 1977,
+          "published": "2026-12-04",
+          "url": "https://www.youtube.com/shorts/w8S2E3xSfLg"
+        },
+        {
+          "title": "هل افتح مشروع تاني بنفس الأسم ولا بأسم جديد؟",
+          "views": 466,
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/52LTMcc4Z9c"
+        },
+        {
+          "title": "زيادة السعر زيادة طفيفة تزيد الأرباح زيادة عنيفة!",
+          "views": 241,
+          "published": "2026-12-02",
+          "url": "https://www.youtube.com/shorts/PAHmVWkHzQ4"
+        }
+      ]
+    }
+  ],
+  "comment_themes": [
+    {
+      "theme": "٦ من ٨٠ تعليق بيرفضوا الحيل النفسية على إنها كذب — رفض أخلاقي وديني صريح، مش خوف من السعر",
+      "count": 6,
+      "example": "هل يجوز أن أكذب في العرض لاجل تطبيق الحيل هذه؟ مثلاً عندي 1000 حبة وعشان اطبق الfomo اقول تبقت 3 حبات فقط!؟ يجب مراجعة القيم الدينية والمجتمعية قبل تنفيذ اساليب الغرب.. هم عندهم المادية البحتة ولا يهمهم امر الأخرة في شيء لانهم اصلا ما عندهم إيمان راس",
+      "source": "٨٠ تعليق مقروء على «٥ حيل نفسية في التسويق تخلي العميل يشتري» (٢٥٦٥٨٢ مشاهدة، ١٤٣ تعليق إجمالًا)، قرأتها ٢٠٢٦-١٢-١١"
+    },
+    {
+      "theme": "٦ من ٨٠ بيسألوا إزاي يطبقوا الكلام على مجالاتهم بالتحديد (عيادة، مقاولات، منتجات رقمية، صيدلية، بيع ميداني)",
+      "count": 6,
+      "example": "طيب ازاى اطبق الكلام دا على عيادتى",
+      "source": "نفس الـ٨٠ تعليق، ٢٠٢٦-١٢-١١"
+    },
+    {
+      "theme": "٤ من ٨٠ بيعملوا ترتيب وفهرس بنفسهم لأن المحتوى مش مرتّب كمسار — واحد كتب فهرس بالتوقيتات، وواحد طلب ترتيب الـplaylist",
+      "count": 4,
+      "example": "ممكن تنظم وترتب البلاي ليست خاصة كورس التسويق عشان مش عارف ابدأ من وين",
+      "source": "نفس الـ٨٠ تعليق، ٢٠٢٦-١٢-١١"
+    }
+  ],
+  "own": [
+    {
+      "ep": "EP001",
+      "views": 73,
+      "stayed_to_watch": "4.9%",
+      "status": "not read today",
+      "last_read": "2026-12-06",
+      "age_days": 5,
+      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+    },
+    {
+      "ep": "EP002",
+      "views": 15,
+      "stayed_to_watch": "40.0%",
+      "status": "not read today",
+      "last_read": "2026-12-06",
+      "age_days": 5,
+      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+    },
+    {
+      "ep": "EP003",
+      "views": 59,
+      "stayed_to_watch": "5.0%",
+      "status": "not read today",
+      "last_read": "2026-12-06",
+      "age_days": 5,
+      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+    },
+    {
+      "ep": "EP004",
+      "views": 108,
+      "stayed_to_watch": "4.1%",
+      "status": "not read today",
+      "last_read": "2026-12-06",
+      "age_days": 5,
+      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+    },
+    {
+      "ep": "EP005",
+      "status": "not read today",
+      "last_read": "2026-12-06",
+      "age_days": 5,
+      "note": "that read showed 0 views / 'Not enough data', which is a failed read, not a measurement",
+      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+    },
+    {
+      "ep": "EP006",
+      "status": "not read today",
+      "last_read": "2026-12-06",
+      "age_days": 5,
+      "note": "that read showed 0 views / 'Not enough data', which is a failed read, not a measurement",
+      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+    },
+    {
+      "ep": "EP007",
+      "views": 1,
+      "stayed_to_watch": "100% on n=1",
+      "status": "not read today",
+      "last_read": "2026-12-06",
+      "age_days": 5,
+      "note": "one viewer, not usable as a retention figure",
+      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+    },
+    {
+      "ep": "EP008",
+      "views": 76,
+      "status": "not read today",
+      "last_read": "2026-12-06",
+      "age_days": 5,
+      "note": "public page count, not Studio; EP009-EP012 never read",
+      "source": "public page read by the video pipeline agent 2026-12-06 22:55 EET"
+    }
+  ],
+  "market_facts": [
+    {
+      "claim": "سعر الدولار مقابل الجنيه طلع شوية عن آخر رقم منشور قبل كده",
+      "number": "١ دولار = ٥٤٫٠٧٢٣٤٢ جنيه (تحديث المزوّد ٢٠٢٦-١٢-١٠ ٠٠:٠٢ UTC)، مقابل ٥٣٫٩٧٥٩٠٩ في التحديث اللي قبله — زيادة ٠٫٠٩٦ جنيه (٠٫١٨٪)",
+      "source_url": "https://open.er-api.com/v6/latest/USD",
+      "read_date": "2026-12-11"
+    },
+    {
+      "claim": "سعر كورس مهارات البيع الشخصية (zmedcoach) ثابت على رقمين مختلفين عن اللي مسجّل عندي في ٢٠٢٦-١٢-٠٥ — قرأته يومين ورا بعض ونفس الرقم",
+      "number": "الصفحة بتعرض ٧٠٧٦ جنيه سعر أصلي و٢١٢٣ جنيه سعر حالي (قراءة ٢٠٢٦-١٢-١٠ و٢٠٢٦-١٢-١١)؛ الرقم المسجّل في الرانبوك يوم ٢٠٢٦-١٢-٠٥ كان ٣٠٠٠ ← ٩٠٠",
+      "source_url": "https://www.zmedcoach.com/courses/personal-selling-skills-course/",
+      "read_date": "2026-12-11"
+    },
+    {
+      "claim": "سرعة زيادة المشاهدات على قنوات المنافسين — فيديو مصطفى نوارج الجديد أسرع بكتير من ثابت حجازي",
+      "number": "مصطفى نوارج (فيديو ٢٠٢٦-١٢-٠٩): ١٦٣ مشاهدة قراءة ٢٠٢٦-١٢-١٠ ← ٤٢١ مشاهدة قراءة ٢٠٢٦-١٢-١١، يعني +٢٥٨ في ٢٤ ساعة. ثابت حجازي (فيديو ٢٠٢٦-١١-١٩): ٦٩٣٣ ← ٦٩٧٦ ← ٦٩٩٥ على ٣ قراءات متتالية، يعني +٦٢ في يومين",
+      "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpDIFXURfWOqIHuVcqR06BA",
+      "read_date": "2026-12-11"
+    }
+  ]
+}
