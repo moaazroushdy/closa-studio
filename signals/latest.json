@@ -1,329 +1,275 @@
 {
-  "collected_at": "2026-12-11T04:20:00+02:00",
+  "collected_at": "2026-12-12T04:20:00+02:00",
   "collected_by": "signals agent (daily market signals)",
   "window_days": 7,
   "queries": [
     {
       "platform": "youtube",
-      "query": "إزاي تبيع حاجة غالية",
+      "query": "تشرح المنتج قبل ما تسمع العميل",
       "top_results": [
         {
-          "handle": "El Zatoona - الزتونة",
-          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
-          "views": 333579,
-          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 185305,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
         },
         {
-          "handle": "AJ+ كبريت",
-          "title": "المُخبر الاقتصادي+ | كيف تبيع أي شيء لأي شخص؟",
-          "views": 2152910,
-          "url": "https://www.youtube.com/watch?v=ahxq9OBKpbU"
+          "handle": "Dr Mohamed Seif / الخلاصة مع د.محمد سيف",
+          "title": "5 مفاهيم تسويقية لم تسمع بها من قبل | يلا نتعلم تسويق ( الحلقة الثانية )",
+          "views": 377,
+          "url": "https://www.youtube.com/watch?v=_TzGt0XPUV0"
+        },
+        {
+          "handle": "Dr. Nardeen Salib | تسويق وAI بالمصري",
+          "title": "Marketing 101 بالعربي | المحاضرة الأولى | التسويق من الصفر للمبتدئين",
+          "views": 10919,
+          "url": "https://www.youtube.com/watch?v=49jkdeQfF2k"
+        },
+        {
+          "handle": "كتاب في 10 دقائق",
+          "title": "السر الذي لا يخبرك به أحد عن المبيعات | ملخص كتاب \" البيع بالفجوة  \" للكاتب كين",
+          "views": 44987,
+          "url": "https://www.youtube.com/watch?v=P4S1IGXA_Ms"
+        },
+        {
+          "handle": "Abdelrahman Omar - عبد الرحمن عمر",
+          "title": "ما يجب عليك فعله قبل التسويق لمنتجك ؟",
+          "views": 1212,
+          "url": "https://www.youtube.com/watch?v=5ZVvjo44onM"
+        },
+        {
+          "handle": "Develope your selfe",
+          "title": "ازاي تبقى مندوب مبيعات محترف - الخطوة الخامسة - برنامج السلم",
+          "views": 8,
+          "url": "https://www.youtube.com/watch?v=PwvkqjbgufE"
+        },
+        {
+          "handle": "جيل تكس - Geel Techs",
+          "title": "كيف تصمم تغليف المنتجات بالذكاء الاصطناعي وتربح منه | دليل Pacdora الكامل",
+          "views": 2040,
+          "url": "https://www.youtube.com/watch?v=VLBuU3IW5U0"
+        },
+        {
+          "handle": "𝐀𝐚𝐛𝐢𝐝 | عبيد",
+          "title": "🔴بث مباشر للإجابة على الأسئلة المتعلقة ب Etsy | شرح اتسي 2",
+          "views": 1996,
+          "url": "https://www.youtube.com/watch?v=YPSNj-bfS7c"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "اكتشاف احتياج العميل قبل العرض",
+      "top_results": [
+        {
+          "handle": "F&B Club",
+          "title": "كيف تحدد احتياجات العملاء واستخدمها لزيادة المبيعات | اكتشاف احتياجات العميل | كورس تعظيم الإيرادات",
+          "views": 547,
+          "url": "https://www.youtube.com/watch?v=NuB5YBknCAA"
+        },
+        {
+          "handle": "صفقة مهندس - Engineer's Deal",
+          "title": "طلب العميل مش هو احتياجه: إزاي تكتشف الاحتياج الحقيقي قبل عرض السعر",
+          "views": 43,
+          "url": "https://www.youtube.com/watch?v=EUQ8ByM2MHQ"
         },
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "كيف تتعامل مع اعتراض (🔥سعرك مرتفع) ، كيف تبيع أي شيء دون أن تخسر عملائك - ثابت حجازي",
-          "views": 123595,
-          "url": "https://www.youtube.com/watch?v=Ehm5PUs28s0"
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 185305,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "Growth Engine",
+          "title": "الأسئلة المؤهلة: سر البائع المحترف لإقناع العميل",
+          "views": 12580,
+          "url": "https://www.youtube.com/watch?v=8a-HIhwuaOI"
+        },
+        {
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
+          "views": 257498,
+          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
+        },
+        {
+          "handle": "Al-Capsule Sales School",
+          "title": "ازاي تعرف الاحتياج الحقيقي عند العميل؟",
+          "views": 67,
+          "url": "https://www.youtube.com/watch?v=PKgY_ZuOG_g"
+        },
+        {
+          "handle": "Hatem Shehata - حاتم شحاته",
+          "title": "7 Steps to Make Customers Beg to Buy From You! Biggest Sales Mistakes | Why Are You Losing the Sa...",
+          "views": 672,
+          "url": "https://www.youtube.com/watch?v=iwQBirWEs_Y"
+        },
+        {
+          "handle": "أربعة",
+          "title": "سيكولوجية التسويق: كيف تؤثر في عقول العملاء",
+          "views": 54565,
+          "url": "https://www.youtube.com/watch?v=glAw6-dJSsE"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "الاستماع للعميل في البيع",
+      "top_results": [
+        {
+          "handle": "المبيعات | Mohamed Hassan",
+          "title": "Effective Listening Skills: How to Understand the Customer Before Responding",
+          "views": 136,
+          "url": "https://www.youtube.com/watch?v=jaR-NXZuCYY"
+        },
+        {
+          "handle": "اكاديمية التلي سيلز",
+          "title": "مهارات الاستماع الفعال وكيفية استخدامها في المبيعات عبر الهاتف",
+          "views": 485,
+          "url": "https://www.youtube.com/watch?v=OHo0ejU1KBE"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 185305,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "Omar Saied | عمر سعيد",
+          "title": "سيكولوجية العميل في البيع والتفاوض | كيف يفكر العميل قبل قرار الشراء؟",
+          "views": 8657,
+          "url": "https://www.youtube.com/watch?v=HfsgihpToRk"
         },
         {
           "handle": "الترقية",
           "title": "كيف تبيع أي شيء لأي إنسان: أسرار المبيعات من أعظم بائع في التاريخ",
-          "views": 1199728,
+          "views": 1206538,
           "url": "https://www.youtube.com/watch?v=-KcIZixbalc"
         },
         {
-          "handle": "Kareem Romeh",
-          "title": "ازاي تبيع اي حاجه لاي حد | صلاح ابو المجد",
-          "views": 599349,
-          "url": "https://www.youtube.com/watch?v=EPOqBcn-OGU"
+          "handle": "Jeff Shore Real Estate Sales Training",
+          "title": "خمس مهارات استماع لمندوبي المبيعات | تدريب مبيعات لمدة خمس دقائق",
+          "views": 61557,
+          "url": "https://www.youtube.com/watch?v=5pJHlI6C_zU"
+        },
+        {
+          "handle": "Growth Engine",
+          "title": "الأسئلة المؤهلة: سر البائع المحترف لإقناع العميل",
+          "views": 12580,
+          "url": "https://www.youtube.com/watch?v=8a-HIhwuaOI"
+        },
+        {
+          "handle": "The Decision",
+          "title": "طرق اغلاق المبيعات؟ أسرار البيع والإقناع والتعامل مع اعتراضات العملاء | الحلقة الأخيرة #كورس التسويق",
+          "views": 2205,
+          "url": "https://www.youtube.com/watch?v=HJ6MCQjO0OM"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "أسئلة تكشف احتياج العميل",
+      "top_results": [
+        {
+          "handle": "Growth Engine",
+          "title": "الأسئلة المؤهلة: سر البائع المحترف لإقناع العميل",
+          "views": 12580,
+          "url": "https://www.youtube.com/watch?v=8a-HIhwuaOI"
+        },
+        {
+          "handle": "كشكول المنهج",
+          "title": "قبل ما تعرض منتجك: ٣ أسئلة تكشف احتياج العميل",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=GUzHp144MFA"
+        },
+        {
+          "handle": "Ehab Mesallum",
+          "title": "مهارات البيع الشخصي: ترتيب الأسئلة للعميل حسب SPIN technique - د. إيهاب مسلم",
+          "views": 49408,
+          "url": "https://www.youtube.com/watch?v=a7bzsW7nizs"
+        },
+        {
+          "handle": "احمد النجار",
+          "title": "سؤال واحد بيفرق بين البياع العادي والمحترف | مهارات البيع (3) | احمد النجار",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=VUHHqeDBspM"
+        },
+        {
+          "handle": "كتاب صوتي | تطوير الذات",
+          "title": "ازاي تقنع العميل ويقولك نعم؟ | علم البيع – (كتاب صوتي)",
+          "views": 141,
+          "url": "https://www.youtube.com/watch?v=rGh2U1LeAWA"
+        },
+        {
+          "handle": "بالعرب - لنمو المتاجر الالكترونية",
+          "title": "كيف تختار شركة تصميم متجرك الإلكتروني؟ أسئلة تكشف الدليل ونطاق العمل",
+          "views": 3,
+          "url": "https://www.youtube.com/watch?v=lGzz_ro6r08"
         },
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "البيع والتفاوض ، كيف تبيع أي شيء ولأي شخص - ثابت حجازي",
-          "views": 490821,
-          "url": "https://www.youtube.com/watch?v=klmGsi5dGVM"
+          "title": "فن التواصل: ما هي أنواعه وكيف تطور مهاراتك؟ | ثابت حجازي",
+          "views": 363910,
+          "url": "https://www.youtube.com/watch?v=JSe_gC_0Rfo"
         },
         {
-          "handle": "Mostafa Attia",
-          "title": "إزاي تجيب عملاء يشتروا شقق وقصور غالية؟ 😳 أسرار التسويق العقاري الفاخر!",
-          "views": 909,
-          "url": "https://www.youtube.com/watch?v=wSOOKiiFywo"
+          "handle": "Khalid Hasanin - Dubai Real Estate",
+          "title": "الحلقة 10 | العميل مش دايمًا عايز يشتري… بس دايمًا عنده مشكلة!",
+          "views": 340,
+          "url": "https://www.youtube.com/watch?v=-EG86WakJr8"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "العميل مش مهتم بالمنتج",
+      "top_results": [
+        {
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
+          "views": 257498,
+          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
+        },
+        {
+          "handle": "أحمد زكي - الفلوس اونلاين",
+          "title": "الرد علي أعتراضات العميل في عملية البيع - هل العميل مهتم ؟ -المرحلة الخامسه من عملية البيع",
+          "views": 485,
+          "url": "https://www.youtube.com/watch?v=DVOrEGqnWXw"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 185305,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "Growth Engine",
+          "title": "إزاي تحول اعتراض العميل لفرصة مبيعات ناجحة؟",
+          "views": 13522,
+          "url": "https://www.youtube.com/watch?v=OIasM21rrgQ"
         },
         {
           "handle": "Abdelnasser Eldeeb",
           "title": "ثلاثة كلمات تقنع الزبون بالشراء",
-          "views": 71881,
+          "views": 71938,
           "url": "https://www.youtube.com/watch?v=F84NwYZ-JtE"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "البيع للعميل أول مرة",
-      "top_results": [
-        {
-          "handle": "El Zatoona - الزتونة",
-          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
-          "views": 333579,
-          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
         },
         {
-          "handle": "اترك آثر",
-          "title": "إزاي تعمل مكالمة تليفون ناجحة مع عميل بتكلمه لأول مرة؟؟ وتحدد موعد!!",
-          "views": 1087,
-          "url": "https://www.youtube.com/watch?v=Mj3z39trXjc"
+          "handle": "Mohamed Hamouda",
+          "title": "عندك منتج ممتاز بس مش بتبيع  اعرف مرحل شراء العميل",
+          "views": 944,
+          "url": "https://www.youtube.com/watch?v=tZKk9uIUQhA"
         },
         {
-          "handle": "أحمد زكي - الفلوس اونلاين",
-          "title": "مقابلة العميل لأول مرة أعرف خطوات أول مرة تسمع عنها في عملية البيع ؟-المرحلة الثالثه من عملية البيع",
-          "views": 3065,
-          "url": "https://www.youtube.com/watch?v=53ZAvOt7avI"
+          "handle": "Mohamed Tarek - Sales Coach",
+          "title": "أسرار المراحل الـ7 اللي بيعدي بيها عقل العميل قبل ما يطلع المحفظة#sales #salesstrategy #business",
+          "views": 39,
+          "url": "https://www.youtube.com/watch?v=LFD3JyD2YhI"
         },
         {
-          "handle": "الترقية",
-          "title": "كيف تبيع أي شيء لأي إنسان: أسرار المبيعات من أعظم بائع في التاريخ",
-          "views": 1199728,
-          "url": "https://www.youtube.com/watch?v=-KcIZixbalc"
-        },
-        {
-          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
-          "views": 185127,
-          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
-        },
-        {
-          "handle": "sahel mahdi سهل مهدي",
-          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
-          "views": 256582,
-          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
-        },
-        {
-          "handle": "دوباميكافين Dupamicaffeine",
-          "title": "الفرق بين التسويق و المبيعات: كيف تصنع تجربة عميل ناجحة؟ - دوباميكافين",
-          "views": 1132864,
-          "url": "https://www.youtube.com/watch?v=2n1yTL-BA1Q"
-        },
-        {
-          "handle": "Kareem Romeh",
-          "title": "ازاي تبيع اي حاجه لاي حد | صلاح ابو المجد",
-          "views": 599349,
-          "url": "https://www.youtube.com/watch?v=EPOqBcn-OGU"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "بناء الثقة مع العميل الجديد",
-      "top_results": [
-        {
-          "handle": "د.محمد الخالدي | Dr.Mohammed Alkhaldi",
-          "title": "#جسور | بناء الثقة بالنفس وعلاج الرهاب                                                  محمد الخالدي",
-          "views": 1013959,
-          "url": "https://www.youtube.com/watch?v=r77eDa5S-d8"
-        },
-        {
-          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
-          "views": 185127,
-          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
-        },
-        {
-          "handle": "YouOnline عربي",
-          "title": "المتاجر الإلكترونية | كيفية بناء الثقة بين العملاء والمتاجر الإلكترونية | YouOnline",
-          "views": 38,
-          "url": "https://www.youtube.com/watch?v=F5hnYD211Uw"
-        },
-        {
-          "handle": "sahel mahdi سهل مهدي",
-          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
-          "views": 256582,
-          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
-        },
-        {
-          "handle": "علاء عبد العاطي",
-          "title": "ليه العميل يسيب المتاجر الكبيرة ويشتري منك؟ السر في الثقة!",
-          "views": 522,
-          "url": "https://www.youtube.com/watch?v=1UvotkkbSZA"
-        },
-        {
-          "handle": "Benaa Podcast",
-          "title": "الثقة أهم منتج لموظف المبيعات! | بودكاست بناء",
-          "views": 1192,
-          "url": "https://www.youtube.com/watch?v=GPLpHQktx_4"
-        },
-        {
-          "handle": "Shatta Fabrics",
-          "title": "ناصر حمزة: بناء الثقة مع العملاء عبر الزمن",
-          "views": 3266,
-          "url": "https://www.youtube.com/watch?v=GrCupDnGoT4"
-        },
-        {
-          "handle": "Benaa Podcast",
-          "title": "المبيعات.. بين الثقة والعلاقات! | حلقة جديدة من بودكاست بناء",
-          "views": 204,
-          "url": "https://www.youtube.com/watch?v=v5Plmc8muEY"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "العميل بيقول مش عارفك",
-      "top_results": [
-        {
-          "handle": "MBC1",
-          "title": "مسلسل العميل | الحلقة 77 |  انكشف أمير أمام ملحم",
-          "views": 826990,
-          "url": "https://www.youtube.com/watch?v=W6QJBSXsqCg"
-        },
-        {
-          "handle": "baby_kids & بيبي_كيدز",
-          "title": "A Vodafone employee's call with Ashour, whether he is from Upper Egypt, the Arab world, or the Be...",
-          "views": 3475349,
-          "url": "https://www.youtube.com/watch?v=P8EiB74opRs"
-        },
-        {
-          "handle": "السلطان and ‪YMM‬‏",
-          "title": "انا مش عامل فيها مولانا بس انتو دماغكم تعبانة (انتا جاي في ايه ياشيخنا) - السلطان | (Official Audio)",
-          "views": 8772790,
-          "url": "https://www.youtube.com/watch?v=IsX_I4zLxSk"
-        },
-        {
-          "handle": "أكشن فركش - Akshan Ferksh",
-          "title": "رئيس جهاز المخابرات قرر يقول الحقيقة لوالد مصطفي شعبان ويعرفه هو بيعمل إيه 🔥",
-          "views": 181324,
-          "url": "https://www.youtube.com/watch?v=6iL9ffLtF0o"
-        },
-        {
-          "handle": "Yalla Mahraganat - يلا مهرجانات",
-          "title": "مهرجان قال ايه بتقولى انساني ( اي ويل كيل يو ماي بيبي ) عبده سيطره - توزيع كريم المهدى 2026",
-          "views": 30901289,
-          "url": "https://www.youtube.com/watch?v=mXW0toXMpKQ"
-        },
-        {
-          "handle": "MoviesRoom 🍿",
-          "title": "عميل سري سابق بيحارب اخطر عصابات في العالم علشان ينتقم لبنته ويحاول يرجعها تاني ملخص مسلسل",
-          "views": 1232409,
-          "url": "https://www.youtube.com/watch?v=1hH5iSZ38mw"
-        },
-        {
-          "handle": "ميكاتو",
-          "title": "إزاي تسعّر شغلك، وإمتى ترفع سعرك من غير ما تخسر العميل",
-          "views": 2,
-          "url": "https://www.youtube.com/watch?v=Dz6etCTLEG8"
-        },
-        {
-          "handle": "إذاعة مختلف",
-          "title": "في مديح البطء: هل فاتنا أن نعيش | بودكاست غلاف",
-          "views": 6251,
-          "url": "https://www.youtube.com/watch?v=3k33Gvnc5J0"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "بيع المنتجات الغالية في مصر",
-      "top_results": [
-        {
-          "handle": "Amazon Seller Middle East - Eslam Eassa",
-          "title": "أفكار لمنتجات خارج الصندوق للبيع اون لاين ! على امازون و نون و جوميا",
-          "views": 2098,
-          "url": "https://www.youtube.com/watch?v=X6cTb8jnxcA"
-        },
-        {
-          "handle": "عبدالرحمن كمال -Abdulrahman Kamal",
-          "title": "I Made $29,000 Selling Just 4 Products Online – The Most In-Demand and Profitable Products!",
-          "views": 31295,
-          "url": "https://www.youtube.com/watch?v=wcpv8SwGl6I"
-        },
-        {
-          "handle": "Mo'men Yehia  مؤمن يحيي",
-          "title": "أرباح كبيرة برأس مال صغير | منتجات للاستيراد من الخارج",
-          "views": 366229,
-          "url": "https://www.youtube.com/watch?v=rc4CTvv9bjk"
-        },
-        {
-          "handle": "Sara Rady سارة راضي",
-          "title": "عيوب البيع علي أمازون مصر🤔 5 مشاكل بتواجه البائع علي منصة امازون 👌",
-          "views": 10687,
-          "url": "https://www.youtube.com/watch?v=S7zDnzfu5YM"
-        },
-        {
-          "handle": "دراسة جدوى",
-          "title": "Top Wholesale and Import Hubs in Egypt No One Tells You About 2025",
-          "views": 424723,
-          "url": "https://www.youtube.com/watch?v=hVolMdD4Hx4"
-        },
-        {
-          "handle": "بحيرى فورتك & behery4tec",
-          "title": "قبل الشراء من امازون مصر خد بالك هكذا يتم خداعنا لنقوم بالشراء من امازون",
-          "views": 28126,
-          "url": "https://www.youtube.com/watch?v=kODPpqUnYFw"
-        },
-        {
-          "handle": "Sadam Alshami",
-          "title": "انصدمت من أسعار مصر! 😳 جولة حقيقية داخل السوق الشعبي 🇪🇬",
-          "views": 115988,
-          "url": "https://www.youtube.com/watch?v=zkqshRkgrhk"
-        },
-        {
-          "handle": "دراسة جدوى",
-          "title": "أماكن بيع زيوت العطور الأصلية في مصر: ابدأ مشروعك من غير خسارة!",
-          "views": 23998,
-          "url": "https://www.youtube.com/watch?v=VpVhpA8r7tI"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "التعامل مع العميل المتردد",
-      "top_results": [
-        {
-          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "الرد على الاعتراضات وفن البيع الناجح - ثابت حجازي",
-          "views": 36828,
-          "url": "https://www.youtube.com/watch?v=40YKhxVpzOw"
-        },
-        {
-          "handle": "رائد السقاف",
-          "title": "٣ مهارات تجنبك الفشل في التواصل",
-          "views": 4667,
-          "url": "https://www.youtube.com/watch?v=-eiLx-H7k_o"
-        },
-        {
-          "handle": "رائد السقاف",
-          "title": "خطأ واحد سبب فشل ٧٠% من المبيعات",
-          "views": 5590,
-          "url": "https://www.youtube.com/watch?v=KtmqV6WPkg0"
-        },
-        {
-          "handle": "Ehab Mesallum",
-          "title": "رضا العملاء: 10 جمل ممنوع تقولها لعميلك الغاضب - د. إيهاب مسلم",
-          "views": 855276,
-          "url": "https://www.youtube.com/watch?v=YehCBVCCSCk"
-        },
-        {
-          "handle": "عمرو شعلان Amr shalan",
-          "title": "كيفية إقناع العميل المتردد بالشراء | مهارات البيع والاقناع (استراتيجية Takeaway)",
-          "views": 79,
-          "url": "https://www.youtube.com/watch?v=xzGRnOrGKHM"
-        },
-        {
-          "handle": "رائد السقاف",
-          "title": "لا تسلع نفسك - خطأ واحد  يدمر 90% من مبيعاتك",
-          "views": 9335,
-          "url": "https://www.youtube.com/watch?v=iAlemnrNzkg"
-        },
-        {
-          "handle": "Aseer Al Idara - عـصيــر الإدارة",
-          "title": "فن التعامل مع العميل الغاضب وتهدئته في دقائق",
-          "views": 26796,
-          "url": "https://www.youtube.com/watch?v=pdsJ3SplUNE"
-        },
-        {
-          "handle": "Brainstorm - عصف ذهني",
-          "title": "كيف تتعامل لو العميل قالك هفكر وأرجعك تاني ؟",
-          "views": 1308,
-          "url": "https://www.youtube.com/watch?v=R9INJX6SW7s"
+          "handle": "Business lens by Mohamed gamal",
+          "title": "أخطر غلطة بتوقع شركات كبيرة! أمثلة حقيقية لمنتجات فشلت بسبب تجاهل العميل",
+          "views": 873,
+          "url": "https://www.youtube.com/watch?v=y4bUeDfD76E"
         }
       ]
     }
@@ -336,19 +282,19 @@
       "recent": [
         {
           "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
-          "views": 6995,
+          "views": 7019,
           "published": "2026-11-19",
           "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ"
         },
         {
           "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
-          "views": 37296,
+          "views": 37395,
           "published": "2026-07-14",
           "url": "https://www.youtube.com/watch?v=c2inBGVsG8A"
         },
         {
           "title": "جلسة استشارية تسويقية مع خبراء التسويق",
-          "views": 9897,
+          "views": 9905,
           "published": "2026-07-03",
           "url": "https://www.youtube.com/watch?v=S1PodZiiZg0"
         },
@@ -360,13 +306,13 @@
         },
         {
           "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
-          "views": 7290,
+          "views": 7292,
           "published": "2026-06-20",
           "url": "https://www.youtube.com/watch?v=ebqjG7E9_so"
         },
         {
           "title": "استراتيجيتك في وادٍ والتنفيذ في وادٍ آخر... كيف تردم الفجوة بينهما؟ | ثابت حجازي",
-          "views": 22098,
+          "views": 22108,
           "published": "2026-05-02",
           "url": "https://www.youtube.com/watch?v=T9sShsJxrAU"
         }
@@ -385,13 +331,13 @@
         },
         {
           "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
-          "views": 266,
+          "views": 269,
           "published": "2026-11-21",
           "url": "https://www.youtube.com/shorts/u6EBssYuiLw"
         },
         {
           "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
-          "views": 425,
+          "views": 426,
           "published": "2026-11-12",
           "url": "https://www.youtube.com/shorts/FJWuiXHNafk"
         },
@@ -422,37 +368,37 @@
       "recent": [
         {
           "title": "التسويق والفكرة المبدعة!!",
-          "views": 421,
+          "views": 511,
           "published": "2026-12-09",
           "url": "https://www.youtube.com/shorts/7Sdnl9QHLdY"
         },
         {
           "title": "البائع الناجح هو اللي بيسمع كتير!",
-          "views": 1259,
+          "views": 1333,
           "published": "2026-12-08",
           "url": "https://www.youtube.com/shorts/XyFpfsUZ2RQ"
         },
         {
           "title": "شغل زي الفل بس من غير سيستم!!",
-          "views": 1513,
+          "views": 1521,
           "published": "2026-12-06",
           "url": "https://www.youtube.com/shorts/WEGHh5KWuBQ"
         },
         {
           "title": "تعمل خصم 50% ولا قطعة وعليها قطعة هديو؟",
-          "views": 1977,
+          "views": 1998,
           "published": "2026-12-04",
           "url": "https://www.youtube.com/shorts/w8S2E3xSfLg"
         },
         {
           "title": "هل افتح مشروع تاني بنفس الأسم ولا بأسم جديد؟",
-          "views": 466,
+          "views": 470,
           "published": "2026-12-03",
           "url": "https://www.youtube.com/shorts/52LTMcc4Z9c"
         },
         {
           "title": "زيادة السعر زيادة طفيفة تزيد الأرباح زيادة عنيفة!",
-          "views": 241,
+          "views": 243,
           "published": "2026-12-02",
           "url": "https://www.youtube.com/shorts/PAHmVWkHzQ4"
         }
@@ -461,115 +407,577 @@
   ],
   "comment_themes": [
     {
-      "theme": "٦ من ٨٠ تعليق بيرفضوا الحيل النفسية على إنها كذب — رفض أخلاقي وديني صريح، مش خوف من السعر",
-      "count": 6,
-      "example": "هل يجوز أن أكذب في العرض لاجل تطبيق الحيل هذه؟ مثلاً عندي 1000 حبة وعشان اطبق الfomo اقول تبقت 3 حبات فقط!؟ يجب مراجعة القيم الدينية والمجتمعية قبل تنفيذ اساليب الغرب.. هم عندهم المادية البحتة ولا يهمهم امر الأخرة في شيء لانهم اصلا ما عندهم إيمان راس",
-      "source": "٨٠ تعليق مقروء على «٥ حيل نفسية في التسويق تخلي العميل يشتري» (٢٥٦٥٨٢ مشاهدة، ١٤٣ تعليق إجمالًا)، قرأتها ٢٠٢٦-١٢-١١"
+      "theme": "١٨ من ٢١ تعليق مفيش فيهم نقاش: ١١ مدح أو شكر قصير و٧ روابط ترويجية للقناة نفسها — الفيديوهات التقنية بتتشاهد ومش بتتناقش",
+      "count": 18,
+      "example": "عايز تحترف فن التفاوض وتقفل صفقاتك من موقع قوة؟ اعرف تفاصيل دبلوماتنا المسجلة وتدريبات الشركات المتخصصة من هنا",
+      "source": "٢١ تعليق مقروء على ٣ فيديوهات في موضوع النهاردة: «الأسئلة المؤهلة» ١٢٥٨٠ مشاهدة (٣ تعليقات)، «إزاي تحول اعتراض العميل لفرصة» ١٣٥٢٢ (٢)، «ترتيب الأسئلة SPIN» ٤٩٤٠٨ (١٦) — قرأتها ٢٠٢٦-١٢-١٢"
     },
     {
-      "theme": "٦ من ٨٠ بيسألوا إزاي يطبقوا الكلام على مجالاتهم بالتحديد (عيادة، مقاولات، منتجات رقمية، صيدلية، بيع ميداني)",
-      "count": 6,
-      "example": "طيب ازاى اطبق الكلام دا على عيادتى",
-      "source": "نفس الـ٨٠ تعليق، ٢٠٢٦-١٢-١١"
-    },
-    {
-      "theme": "٤ من ٨٠ بيعملوا ترتيب وفهرس بنفسهم لأن المحتوى مش مرتّب كمسار — واحد كتب فهرس بالتوقيتات، وواحد طلب ترتيب الـplaylist",
-      "count": 4,
-      "example": "ممكن تنظم وترتب البلاي ليست خاصة كورس التسويق عشان مش عارف ابدأ من وين",
-      "source": "نفس الـ٨٠ تعليق، ٢٠٢٦-١٢-١١"
+      "theme": "٢ من ٢١ سؤال حقيقي بس: واحد عن تخصيص العرض لأهداف ومشاعر كل عميل، وواحد عن سعر الكورس",
+      "count": 2,
+      "example": "طب ازاي افهم اكتر موضوع التغيير للمنتج اللي بقدمه أو الخدمة يعني كل شخص وله هدف ومشاعره ف ازاي اعرفهم؟",
+      "source": "نفس الـ٢١ تعليق على الـ٣ فيديوهات، ٢٠٢٦-١٢-١٢"
     }
   ],
   "own": [
     {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "views_28d",
+      "label_ar": "مشاهدات ٢٨ يوم",
+      "value": 6200,
+      "display": "6.2K",
+      "rounded": true
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "engaged_views_28d",
+      "label_ar": "مشاهدات بمشاركة ٢٨ يوم",
+      "value": 2100,
+      "display": "2.1K",
+      "rounded": true
+    },
+    {
+      "window_start": null,
+      "window_end": "2026-12-11",
+      "window_label": "آخر ٤٨ ساعة لحد وقت القراءة",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "views_48h",
+      "label_ar": "مشاهدات آخر ٤٨ ساعة",
+      "value": 211,
+      "rounded": false,
+      "note": "فترة مختلفة عن نافذة ٢٨ يوم - متتقارنش بيها ولا تتقسم عليها"
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "stayed_to_watch_pct",
+      "label_ar": "نسبة اللي كمّلوا المشاهدة",
+      "value": 31.4,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "swiped_away_pct",
+      "label_ar": "نسبة اللي عملوا swipe",
+      "value": 68.6,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "likes_28d",
+      "label_ar": "لايكات ٢٨ يوم",
+      "value": 45,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "subscribers_gained_28d",
+      "label_ar": "مشتركين جداد ٢٨ يوم",
+      "value": 5,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "total_subscribers",
+      "label_ar": "إجمالي المشتركين",
+      "value": 6,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "watch_time_28d_h",
+      "label_ar": "وقت مشاهدة ٢٨ يوم (ساعة)",
+      "value": 9.8,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "monthly_audience",
+      "label_ar": "جمهور الشهر",
+      "value": 1900,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "channel",
+      "metric": "traffic",
+      "label_ar": "مصادر المشاهدة",
+      "value": {
+        "shorts_feed": 96.0,
+        "youtube_search": 2.4,
+        "direct_or_unknown": 0.8,
+        "external": 0.3,
+        "channel_pages": 0.1
+      },
+      "rounded": false,
+      "note": "نسب من إجمالي المشاهدات في نفس الفترة"
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "reading",
+      "reading": "96.0% من المشاهدة جاية من فيد الشورتس، 31.4% بس كمّلوا - المشكلة في أول ثانيتين، مش في الوصول.",
+      "basis": "traffic.shorts_feed=96.0, stayed_to_watch_pct=31.4",
+      "rounded": false,
+      "note": "استنتاج من الرقمين اللي فوق، مش قياس لوحده"
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "recent_video",
+      "title": "مش الفرق بينك وبين اللى نجح إنه أذكى منك.",
+      "views": 236,
+      "average_percentage_viewed": 40,
+      "likes": 2,
+      "video_window": "first 2 days 2 hours",
+      "rounded": false,
+      "note": "This is the separate strand (pSl4GqFLfKY), not an episode. It never enters EP totals."
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "short",
+      "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف",
+      "display": "1.2K",
+      "rounded": true,
+      "note": "أرقام Studio مقرّبة بالآلاف، مش قياس دقيق"
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "short",
+      "title": "إزاي تخلي الزبون يرجعلك بعد ما «يلف لفة»؟",
+      "display": "1.1K",
+      "rounded": true,
+      "note": "أرقام Studio مقرّبة بالآلاف، مش قياس دقيق"
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "short",
+      "title": "أول ثانية بتقول اسمك؟ العميل بيصنّفك بياع",
+      "display": "1.0K",
+      "rounded": true,
+      "note": "أرقام Studio مقرّبة بالآلاف، مش قياس دقيق"
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "short",
+      "title": "إزاي ترد على «سعرك غالي» من غير ما تنزل السعر",
+      "display": "442",
+      "rounded": false,
+      "note": "أرقام Studio مقرّبة بالآلاف، مش قياس دقيق"
+    },
+    {
+      "window_start": "2026-11-12",
+      "window_end": "2026-12-09",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-11T04:29:00+02:00",
+      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "scope": "short",
+      "title": "الرقم مش موعد: السؤال الواحد اللي بيسيب ميعاد",
+      "display": "403",
+      "rounded": false,
+      "note": "أرقام Studio مقرّبة بالآلاف، مش قياس دقيق"
+    },
+    {
+      "scope": "reading",
+      "reading": "EP013 جايب أعلى نسبة لايكات على القناة: 16 لايك على 480 مشاهدة (3.33%)، مقابل 4 لايكات على 1211 مشاهدة لـEP008 (0.33%). وEP013 كمان نسبة استمرار 48.9% ومتوسط مشاهدة 48%، بينما EP008 نسبة الاستمرار 30.3% بس. يعني المشاهدات والاستمرار مش ماشيين مع بعض.",
+      "basis": "exact views and likes: EP013 16/480=3.33%, EP008 4/1211=0.33%; Studio stayed_to_watch EP013 48.9 / EP008 30.3; average viewed EP013 48 / EP008 34, read 2026-12-11 05:31",
+      "rounded": false,
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtuUG3O3niTJ68vSbeGsErw (15 newest, exact counts)",
+      "note": "ملاحظة بأرقامها، مش قاعدة: نقطة بيانات واحدة لكل فيديو، والحكم على الفورمات محتاج قراءات أكتر"
+    },
+    {
       "ep": "EP001",
+      "video_id": "HBX52dw6g_4",
+      "title": "فن البيع في مصر: أول ٥ دقايق في الاجتماع بتقفل الصفقة | كلوزا #Shorts",
+      "published_cairo": "2026-12-05 01:53",
       "views": 73,
-      "stayed_to_watch": "4.9%",
-      "status": "not read today",
-      "last_read": "2026-12-06",
-      "age_days": 5,
-      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+      "likes": 1,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_note": "not read this pass: Studio's retention panel answers \"not ready yet, processing can take up to 2 days\" on this six-day-old video; checked again on the Studio pass between 05:21 and 05:31",
+      "stayed_to_watch_pct": 7.5,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "partial": true,
+      "missing": [
+        "average_percentage_viewed"
+      ],
+      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`"
     },
     {
       "ep": "EP002",
-      "views": 15,
-      "stayed_to_watch": "40.0%",
-      "status": "not read today",
-      "last_read": "2026-12-06",
-      "age_days": 5,
-      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+      "video_id": "P5S8t1etA5c",
+      "title": "التعامل مع اعتراض \"غالي\" في المبيعات: متنزلش السعر قبل ما تعمل كده | كلوزا #Shorts",
+      "published_cairo": "2026-12-05 06:52",
+      "views": 20,
+      "likes": 0,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_note": "not read this pass: Studio's retention panel answers \"not ready yet, processing can take up to 2 days\" on this six-day-old video; checked again on the Studio pass between 05:21 and 05:31",
+      "stayed_to_watch_pct": 36.8,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "partial": true,
+      "missing": [
+        "average_percentage_viewed"
+      ],
+      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`"
     },
     {
       "ep": "EP003",
-      "views": 59,
-      "stayed_to_watch": "5.0%",
-      "status": "not read today",
-      "last_read": "2026-12-06",
-      "age_days": 5,
-      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+      "video_id": "ShpIcn0mfrY",
+      "title": "اتعلم تقفّل صفقتك في ٤٥ ثانية | كلوزا #Shorts",
+      "published_cairo": "2026-12-05 12:14",
+      "views": 63,
+      "likes": 0,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_note": "not read this pass: Studio's retention panel answers \"not ready yet, processing can take up to 2 days\" on this six-day-old video; checked again on the Studio pass between 05:21 and 05:31",
+      "stayed_to_watch_pct": 7.7,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "partial": true,
+      "missing": [
+        "average_percentage_viewed"
+      ],
+      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`"
     },
     {
       "ep": "EP004",
-      "views": 108,
-      "stayed_to_watch": "4.1%",
-      "status": "not read today",
-      "last_read": "2026-12-06",
-      "age_days": 5,
-      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+      "video_id": "XdfebL0vsGg",
+      "title": "العميل قال \"هفكر\"؟ إزاي ترد من غير ما تخسر الصفقة | فن البيع بالمصري #Shorts",
+      "published_cairo": "2026-12-05 12:10",
+      "views": 109,
+      "likes": 0,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_note": "not read this pass: Studio's retention panel answers \"not ready yet, processing can take up to 2 days\" on this six-day-old video; checked again on the Studio pass between 05:21 and 05:31",
+      "stayed_to_watch_pct": 4.0,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "partial": true,
+      "missing": [
+        "average_percentage_viewed"
+      ],
+      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`"
     },
     {
       "ep": "EP005",
-      "status": "not read today",
-      "last_read": "2026-12-06",
-      "age_days": 5,
-      "note": "that read showed 0 views / 'Not enough data', which is a failed read, not a measurement",
-      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+      "video_id": "5YPaA4aFU-s",
+      "title": "إزاي ترد على «سعرك غالي» من غير ما تنزل السعر | كلوزا #Shorts",
+      "published_cairo": "2026-12-05 16:54",
+      "views": 439,
+      "likes": 1,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_note": "not read this pass: this video's Studio page never rendered: three attempts between 05:21 and 05:31, including a fresh tab",
+      "stayed_note": "not read this pass: this video's Studio page never rendered: three attempts between 05:21 and 05:31, including a fresh tab",
+      "partial": true,
+      "missing": [
+        "average_percentage_viewed",
+        "stayed_to_watch_pct"
+      ],
+      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`"
     },
     {
       "ep": "EP006",
-      "status": "not read today",
-      "last_read": "2026-12-06",
-      "age_days": 5,
-      "note": "that read showed 0 views / 'Not enough data', which is a failed read, not a measurement",
-      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+      "video_id": "j-Za9xmuVXQ",
+      "title": "أول ثانية بتقول اسمك؟ العميل بيصنّفك بياع | كلوزا #Shorts",
+      "published_cairo": "2026-12-05 21:49",
+      "views": 1024,
+      "likes": 3,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_percentage_viewed": 37,
+      "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stayed_to_watch_pct": 42.0,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
     },
     {
       "ep": "EP007",
-      "views": 1,
-      "stayed_to_watch": "100% on n=1",
-      "status": "not read today",
-      "last_read": "2026-12-06",
-      "age_days": 5,
-      "note": "one viewer, not usable as a retention figure",
-      "source": "YouTube Studio read by the video pipeline agent 2026-12-06 02:56 EET"
+      "video_id": "eG2NHNgZU3I",
+      "title": "إزاي تخلي الزبون يرجعلك بعد ما «يلف لفة»؟ | كلوزا #Shorts",
+      "published_cairo": "2026-12-05 21:20",
+      "views": 1148,
+      "likes": 3,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_percentage_viewed": 34,
+      "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stayed_to_watch_pct": 46.8,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
     },
     {
       "ep": "EP008",
-      "views": 76,
-      "status": "not read today",
-      "last_read": "2026-12-06",
-      "age_days": 5,
-      "note": "public page count, not Studio; EP009-EP012 never read",
-      "source": "public page read by the video pipeline agent 2026-12-06 22:55 EET"
+      "video_id": "3xHj4YjFp9c",
+      "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف | كلوزا #Shorts",
+      "published_cairo": "2026-12-06 21:51",
+      "views": 1211,
+      "likes": 4,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_percentage_viewed": 34,
+      "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stayed_to_watch_pct": 30.3,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+    },
+    {
+      "ep": "EP009",
+      "video_id": "GyGr8aircDc",
+      "title": "إزاي تعرف إن العميل جاهز يشتري من غير ما تسأله؟ | كلوزا #Shorts",
+      "published_cairo": "2026-12-07 07:51",
+      "views": 178,
+      "likes": 3,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_percentage_viewed": 37,
+      "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stayed_to_watch_pct": 26.3,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+    },
+    {
+      "ep": "EP010",
+      "video_id": "I7Bg6cGORtU",
+      "title": "الرد الصح لما العميل يسأل عن السعر على واتساب | كلوزا #Shorts",
+      "published_cairo": "2026-12-07 14:04",
+      "views": 158,
+      "likes": 0,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_percentage_viewed": 35,
+      "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stayed_to_watch_pct": 15.0,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+    },
+    {
+      "ep": "EP011",
+      "video_id": "LWs3CGk6xmg",
+      "title": "أنت بياع بجد ولا مجرد كاشير؟",
+      "published_cairo": "2026-12-08 07:51",
+      "views": 27,
+      "likes": 1,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_percentage_viewed": 58,
+      "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stayed_to_watch_pct": 26.9,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+    },
+    {
+      "ep": "EP012",
+      "video_id": "W_YUfOwDpww",
+      "title": "سيبلي رقمك وأنا هكلمك: الغلطة اللي بتضيع الصفقة",
+      "published_cairo": "2026-12-08 12:51",
+      "views": 186,
+      "likes": 3,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_percentage_viewed": 41,
+      "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stayed_to_watch_pct": 18.5,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+    },
+    {
+      "ep": "EP013",
+      "video_id": "bkFb6si43Rk",
+      "title": "الرقم مش موعد: السؤال الواحد اللي بيسيب ميعاد | كلوزا #Shorts",
+      "published_cairo": "2026-12-08 18:49",
+      "views": 480,
+      "likes": 16,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "average_percentage_viewed": 48,
+      "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stayed_to_watch_pct": 48.9,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+    },
+    {
+      "ep": "STRAND-01",
+      "video_id": "pSl4GqFLfKY",
+      "title": "مش الفرق بينك وبين اللى نجح إنه أذكى منك.",
+      "published_cairo": "2026-12-09 01:28",
+      "views": 233,
+      "likes": 2,
+      "views_rounded": false,
+      "window_label": "lifetime as of the read time; the feed has no date window",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "source": "channel feed (exact counts), not Studio",
+      "strand": true,
+      "note": "Separate strand, not an episode. Never enters EP totals.",
+      "average_percentage_viewed": 41,
+      "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stayed_to_watch_pct": 22.9,
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "cross_read": "Studio channel block read 236 views and 40% average at 04:20; the engagement tab read 233 views and 41% at 2026-12-11 05:31. Different read times, both exact."
+    },
+    {
+      "ep": "EP014",
+      "scope": "draft",
+      "draft": true,
+      "note": "unpublished draft, held for his look",
+      "window_label": "مش منشور - مفيش أرقام",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "rounded": false,
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtuUG3O3niTJ68vSbeGsErw (15 newest, exact counts)"
+    },
+    {
+      "ep": "EP015",
+      "scope": "draft",
+      "draft": true,
+      "note": "unpublished draft, held for his look",
+      "window_label": "مش منشور - مفيش أرقام",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "rounded": false,
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtuUG3O3niTJ68vSbeGsErw (15 newest, exact counts)"
+    },
+    {
+      "ep": "EP016",
+      "scope": "draft",
+      "draft": true,
+      "note": "unpublished draft, held for his look",
+      "window_label": "مش منشور - مفيش أرقام",
+      "window_end": "2026-12-11",
+      "read_at": "2026-12-11T05:31:00+02:00",
+      "rounded": false,
+      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtuUG3O3niTJ68vSbeGsErw (15 newest, exact counts)"
     }
   ],
   "market_facts": [
     {
-      "claim": "سعر الدولار مقابل الجنيه طلع شوية عن آخر رقم منشور قبل كده",
-      "number": "١ دولار = ٥٤٫٠٧٢٣٤٢ جنيه (تحديث المزوّد ٢٠٢٦-١٢-١٠ ٠٠:٠٢ UTC)، مقابل ٥٣٫٩٧٥٩٠٩ في التحديث اللي قبله — زيادة ٠٫٠٩٦ جنيه (٠٫١٨٪)",
+      "claim": "سعر الدولار مقابل الجنيه كمل صعود على ٣ تحديثات متتالية",
+      "number": "١ دولار = ٥٤٫٢٣٩٧٤٥ جنيه (تحديث المزوّد ٢٠٢٦-١٢-١٢ ٠٠:٠٢ UTC)، مقابل ٥٤٫٠٧٢٣٤٢ في تحديث ٢٠٢٦-١٢-١٠ و٥٣٫٩٧٥٩٠٩ في تحديث ٢٠٢٦-١٢-٠٩ — يعني +٠٫٢٦ جنيه في ٣ أيام (٠٫٤٩٪)",
       "source_url": "https://open.er-api.com/v6/latest/USD",
-      "read_date": "2026-12-11"
+      "read_date": "2026-12-12"
     },
     {
-      "claim": "سعر كورس مهارات البيع الشخصية (zmedcoach) ثابت على رقمين مختلفين عن اللي مسجّل عندي في ٢٠٢٦-١٢-٠٥ — قرأته يومين ورا بعض ونفس الرقم",
-      "number": "الصفحة بتعرض ٧٠٧٦ جنيه سعر أصلي و٢١٢٣ جنيه سعر حالي (قراءة ٢٠٢٦-١٢-١٠ و٢٠٢٦-١٢-١١)؛ الرقم المسجّل في الرانبوك يوم ٢٠٢٦-١٢-٠٥ كان ٣٠٠٠ ← ٩٠٠",
-      "source_url": "https://www.zmedcoach.com/courses/personal-selling-skills-course/",
-      "read_date": "2026-12-11"
+      "claim": "جدول أسعار بلو أوشن كامل النهاردة — الصفحة كانت بتفشل في القراءة قبل كده",
+      "number": "كل كورسات سلسلة MBE بــ٣٠٥٩٩ جنيه للكورس (ذاتي)؛ شهادات Zoho مباشر أونلاين ٤٦٠٠٠ و٩٢٠٠٠ جنيه؛ كورس أساسيات إدارة المبيعات وكورس أخلاقيات المبيعات مجانيين حاليًا؛ ونطاقات الرواتب المذكورة في الصفحة: مندوب ٧٠٠٠-١٥٠٠٠، مشرف/مدير حسابات ١٥٠٠٠-٣٠٠٠٠، مدير مبيعات ٣٥٠٠٠-٨٠٠٠٠ جنيه أساسي",
+      "source_url": "https://blueoceanacademy.com/ar/sales-and-marketing-courses-egypt/",
+      "read_date": "2026-12-12"
     },
     {
-      "claim": "سرعة زيادة المشاهدات على قنوات المنافسين — فيديو مصطفى نوارج الجديد أسرع بكتير من ثابت حجازي",
-      "number": "مصطفى نوارج (فيديو ٢٠٢٦-١٢-٠٩): ١٦٣ مشاهدة قراءة ٢٠٢٦-١٢-١٠ ← ٤٢١ مشاهدة قراءة ٢٠٢٦-١٢-١١، يعني +٢٥٨ في ٢٤ ساعة. ثابت حجازي (فيديو ٢٠٢٦-١١-١٩): ٦٩٣٣ ← ٦٩٧٦ ← ٦٩٩٥ على ٣ قراءات متتالية، يعني +٦٢ في يومين",
+      "claim": "دبلومة أساسيات البيع الاحترافي (MTMS) معروضة بخصم من ٨٠٠٠ لـ٧٠٠٠ جنيه — الرقم الأصلي مكنش مسجّل عندي قبل كده",
+      "number": "٧٠٠٠ جنيه بدل ٨٠٠٠، مدة ٢٥ ساعة، تقييم ٥٫٠ من ١١٢ تقييم على الصفحة، وضمان استرداد خلال ٣٠ يوم",
+      "source_url": "https://mtms.com.eg/index.php/professional-selling-diploma/",
+      "read_date": "2026-12-12"
+    },
+    {
+      "claim": "سرعة زيادة مشاهدات المنافسين — نوارج بيكسب أسرع من حجازي بفرق كبير",
+      "number": "مصطفى نوارج (فيديو ٢٠٢٦-١٢-٠٩): ١٦٣ ← ٤٢١ ← ٥١١ مشاهدة على ٣ قراءات (١٠ و١١ و١٢ ديسمبر)، يعني +٩٠ في آخر ٢٤ ساعة. ثابت حجازي (فيديو ٢٠٢٦-١١-١٩): ٦٩٣٣ ← ٦٩٧٦ ← ٦٩٩٥ ← ٧٠١٩، يعني +٢٤ في آخر ٢٤ ساعة",
       "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpDIFXURfWOqIHuVcqR06BA",
-      "read_date": "2026-12-11"
+      "read_date": "2026-12-12"
     }
   ]
 }
