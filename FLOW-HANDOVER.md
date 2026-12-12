@@ -1,6 +1,6 @@
 > **Status: a record of how the tool behaved, not a description of how it is meant to behave.** Everything below was seen in the Google Flow UI on 8 December 2026. A tool that changes silently is worse than one that fails loudly, so do not trust this file on its own: run the first step against the live UI, confirm the panel, the chips and the credit footer still read what this file says they read, and correct this file in the same session if they do not. When the UI and this document disagree, the UI is right.
 
-> **It names a live account, a saved browser profile and a project URL. This file does not leave the crew; if it ever goes outside, those three are redacted first.**
+> **The account, the saved browser profile and the project URL are deliberately not recorded in this file.**
 
 # Flow handover — Mariam beats, next session
 
