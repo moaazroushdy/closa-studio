@@ -8,9 +8,9 @@ Written 8 Dec 2026, 17:40 EET, by the agent that ran T1 and the البيع fix. 
 
 ## State at handover
 
-- Account: moaazconsultant@gmail.com, signed in on cloud browser config-b. Login is saved in that browser profile; no phone prompt needed.
+- Account: a Google account used for Flow.
 - Flow credits: 0. Refresh daily at about 4:45 PM EET, 50 credits.
-- Project: https://flow.google.com/project/0dea3e79-2705-40c5-82d7-78cc93cf7c71 ("Dec 08 - 16:35").
+- Project: "Dec 08 - 16:35" (project URL held separately).
 - Seed still in project media: `1-hij2-bd469c97.png` (Mariam, camel tan hijab). Local copy: `/downloads/hij2-bd469c97.png`.
 - Voice preset: Autonoe (Female, bright, mid pitch).
 - Proven: talking head with lip movement and Arabic speech works; the vocalized-prompt fix produced البيع correctly 3 times out of 3 at 360p.
@@ -23,7 +23,7 @@ Written 8 Dec 2026, 17:40 EET, by the agent that ran T1 and the البيع fix. 
 
 ## Steps that worked
 
-1. Acquire a cloud browser lease on `config-b`, open the project URL.
+1. Acquire a cloud browser lease on the saved Flow browser profile, open the project (URL held separately).
 2. Composer chip ("Video · …") opens the settings panel. Set: **Ingredients**, **9:16**, model **Omni 1.2 Flash**, resolution **360p**, outputs **x1**.
 3. **Length slider**: it is an `<input type=range>` with min 0, max 7, step 1, and the label shows value + 3, so 3 s = 0. Setting it by clicking is unreliable; set it directly:
    ```js
