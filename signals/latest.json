@@ -1,275 +1,329 @@
 {
-  "collected_at": "2026-12-12T04:20:00+02:00",
+  "collected_at": "2026-12-13T05:45:00+02:00",
   "collected_by": "signals agent (daily market signals)",
   "window_days": 7,
   "queries": [
     {
       "platform": "youtube",
-      "query": "تشرح المنتج قبل ما تسمع العميل",
+      "query": "مين صاحب القرار في البيع",
       "top_results": [
+        {
+          "handle": "ميزان | Mizan",
+          "title": "مين صاحب القرار؟ 4 خطوات قبل ما يوقف عرضك عند أول شخص | رافد",
+          "views": 5,
+          "url": "https://www.youtube.com/watch?v=790-VB3cKfo"
+        },
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
           "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
-          "views": 185305,
+          "views": 185604,
           "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
         },
         {
-          "handle": "Dr Mohamed Seif / الخلاصة مع د.محمد سيف",
-          "title": "5 مفاهيم تسويقية لم تسمع بها من قبل | يلا نتعلم تسويق ( الحلقة الثانية )",
-          "views": 377,
-          "url": "https://www.youtube.com/watch?v=_TzGt0XPUV0"
+          "handle": "Mekameleen TV — قناة مكملين الفضائية",
+          "title": "د. عمرو عادل يسأل : مين صاحب القرار في سيناء المصري ولا الصهيوني ؟ والنائب السيناوي يحيى عقيل يجيبه",
+          "views": 70,
+          "url": "https://www.youtube.com/watch?v=fgpz96Abzu8"
         },
         {
-          "handle": "Dr. Nardeen Salib | تسويق وAI بالمصري",
-          "title": "Marketing 101 بالعربي | المحاضرة الأولى | التسويق من الصفر للمبتدئين",
-          "views": 10919,
-          "url": "https://www.youtube.com/watch?v=49jkdeQfF2k"
+          "handle": "عصام عزت | استشاري تسويق إلكتروني",
+          "title": "فريق التسويق Vs  صاحب البزنس مين مفروض ياخد القرار ؟",
+          "views": 12,
+          "url": "https://www.youtube.com/watch?v=f2kow0aJ3AQ"
         },
         {
-          "handle": "كتاب في 10 دقائق",
-          "title": "السر الذي لا يخبرك به أحد عن المبيعات | ملخص كتاب \" البيع بالفجوة  \" للكاتب كين",
-          "views": 44987,
-          "url": "https://www.youtube.com/watch?v=P4S1IGXA_Ms"
+          "handle": "Zalabany",
+          "title": "مين صاحب القرار؟",
+          "views": 122,
+          "url": "https://www.youtube.com/watch?v=_fk2RcPpLxU"
         },
         {
-          "handle": "Abdelrahman Omar - عبد الرحمن عمر",
-          "title": "ما يجب عليك فعله قبل التسويق لمنتجك ؟",
-          "views": 1212,
-          "url": "https://www.youtube.com/watch?v=5ZVvjo44onM"
+          "handle": "المستشار اشرف مشرف",
+          "title": "اهمية الشهود في عقد البيع",
+          "views": 15604,
+          "url": "https://www.youtube.com/watch?v=KwHEaHy9erw"
         },
         {
-          "handle": "Develope your selfe",
-          "title": "ازاي تبقى مندوب مبيعات محترف - الخطوة الخامسة - برنامج السلم",
-          "views": 8,
-          "url": "https://www.youtube.com/watch?v=PwvkqjbgufE"
+          "handle": "سوريا حسين Soria Hussien",
+          "title": "صفقة مشبوهه استحواذ مستثمر اماراتى على بنك القاهرة مين صاحب قرار البيع #سوريا_حسين #أصلها_وفصلها",
+          "views": 115,
+          "url": "https://www.youtube.com/watch?v=H5Wb1jzro7o"
         },
         {
-          "handle": "جيل تكس - Geel Techs",
-          "title": "كيف تصمم تغليف المنتجات بالذكاء الاصطناعي وتربح منه | دليل Pacdora الكامل",
-          "views": 2040,
-          "url": "https://www.youtube.com/watch?v=VLBuU3IW5U0"
-        },
-        {
-          "handle": "𝐀𝐚𝐛𝐢𝐝 | عبيد",
-          "title": "🔴بث مباشر للإجابة على الأسئلة المتعلقة ب Etsy | شرح اتسي 2",
-          "views": 1996,
-          "url": "https://www.youtube.com/watch?v=YPSNj-bfS7c"
+          "handle": "كبسولات قانونية - أيمن المصلحى المحامى",
+          "title": "هل ينقل عقد البيع الابتدائى الملكيه للمشترى ؟؟ ما اهميه عقد البيع الابتدائى ؟",
+          "views": 48762,
+          "url": "https://www.youtube.com/watch?v=W0PAiMQE6Ro"
         }
       ]
     },
     {
       "platform": "youtube",
-      "query": "اكتشاف احتياج العميل قبل العرض",
+      "query": "صاحب القرار في بيع الشركات B2B",
       "top_results": [
         {
-          "handle": "F&B Club",
-          "title": "كيف تحدد احتياجات العملاء واستخدمها لزيادة المبيعات | اكتشاف احتياجات العميل | كورس تعظيم الإيرادات",
-          "views": 547,
-          "url": "https://www.youtube.com/watch?v=NuB5YBknCAA"
+          "handle": "Mohamad Nabhan",
+          "title": "أعظم فكرة تسويق B2B: كيف توصل لصاحب القرار وتغلق العقد معه؟",
+          "views": 82,
+          "url": "https://www.youtube.com/watch?v=EusxisFO2Bo"
+        },
+        {
+          "handle": "Profit Steps",
+          "title": "تأسيس قسم مبيعات B2B في 30 يوم .. التجربة كاملة لشركة الإمارات | قصص مبيعات B2B | م. محمد الأشول",
+          "views": 669,
+          "url": "https://www.youtube.com/watch?v=c5MzLFN1zpU"
+        },
+        {
+          "handle": "Business With Mo",
+          "title": "اربع خطوات عملية للنجاح في B2B Marketing",
+          "views": 21620,
+          "url": "https://www.youtube.com/watch?v=xSDqhf6fLAI"
+        },
+        {
+          "handle": "Sales Club - Tarek omara",
+          "title": "إستراتيجيات البيع b2b",
+          "views": 3875,
+          "url": "https://www.youtube.com/watch?v=BPKrrW789j0"
+        },
+        {
+          "handle": "Omar Al-Hanbali",
+          "title": "ليه العميل بيوافق… وبعدها بيختفي؟ | ورشة دسمة في تسريع إغلاق عقود الشركات B2B",
+          "views": 527,
+          "url": "https://www.youtube.com/watch?v=qp-RXCIeTL0"
+        },
+        {
+          "handle": "Ian Johnson",
+          "title": "مبيعات الشركات (B2B): أريد سعراً أفضل",
+          "views": 7673,
+          "url": "https://www.youtube.com/watch?v=jQZrHkc3C1A"
+        },
+        {
+          "handle": "Profit Steps",
+          "title": "كيف تؤثر طريقة عرض السعر على قرار الشراء ؟  | قصص تطوير المبيعات B2B  |  م.محمد الأشول",
+          "views": 87,
+          "url": "https://www.youtube.com/watch?v=rC7ELEe6lpY"
+        },
+        {
+          "handle": "Growth Reboot",
+          "title": "هندسة التفصيل✂️كيف تروض وحش الإجماع وتصمم رسالة لكل عقل شرح وتلخيص كتاب بيع المتحدي الحلقة 6 الفصل 6",
+          "views": 72,
+          "url": "https://www.youtube.com/watch?v=9NgA65CayZQ"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "الاعتراض الوقت والفلوس وصاحب القرار",
+      "top_results": [
+        {
+          "handle": "صفقة مهندس - Engineer's Deal",
+          "title": "الخمس اعتراضات الكبيرة: الوقت والفلوس وصاحب القرار والتفضيلات والتأجيل، وإزاي ترد على كل واحد",
+          "views": 17,
+          "url": "https://www.youtube.com/watch?v=7ovSYbyNIF0"
+        },
+        {
+          "handle": "مجموعة صالح المقبل للمحاماة",
+          "title": "الاعتراض على تقدير نجم للحادث",
+          "views": 40699,
+          "url": "https://www.youtube.com/watch?v=CqbzbjTiq80"
+        },
+        {
+          "handle": "شركة إبراهيم المهيزع للمحاماة",
+          "title": "ما هو الحل بعد قرار 46 الفيديو الأول",
+          "views": 293404,
+          "url": "https://www.youtube.com/watch?v=TU2qLe1zyak"
+        },
+        {
+          "handle": "المستشار القانوني بلال الشاذلي",
+          "title": "إذا عندك طلب تنفيذ 💵 👨‍⚖️ طريقة تحصيل الفلوس بأسرع وقت⏳ #ترند #مصر #السعودية #بلال_الشاذلي",
+          "views": 154887,
+          "url": "https://www.youtube.com/watch?v=AWziWq6BfSA"
+        },
+        {
+          "handle": "Mustafa Hosny",
+          "title": "If you're struggling with a decision... try putting it through these four steps - Mustafa Hosny",
+          "views": 193446,
+          "url": "https://www.youtube.com/watch?v=oYCw5aClrwg"
+        },
+        {
+          "handle": "المحامي الدكتور سالم عساف",
+          "title": "الاعتراض على نسبة الخطا في حوادث #المرور",
+          "views": 16582,
+          "url": "https://www.youtube.com/watch?v=6RRml-ypkdA"
+        },
+        {
+          "handle": "المحامي أحمد الجهيمي",
+          "title": "المنفذ ضده لم يسدد !!",
+          "views": 212473,
+          "url": "https://www.youtube.com/watch?v=UlyUmT-dYBI"
+        },
+        {
+          "handle": "شركة أطيار Atyar Company",
+          "title": "نصيحة مهمة قبل رفع القضية إلى ديوان المظالم. المحامي سابقا د. تركي الطيار",
+          "views": 109679,
+          "url": "https://www.youtube.com/watch?v=LEcq6pJJtKY"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "إزاي تعرف مين بياخد القرار",
+      "top_results": [
+        {
+          "handle": "Waqar - وقار",
+          "title": "فن اتخاذ القرار ,  نصائح تساعدك اتخاذ القرار بعقلانية بدون أن تندم على قرارك الدكتور ياسر الحزيمي",
+          "views": 200170,
+          "url": "https://www.youtube.com/watch?v=JSBmUBSqeFo"
+        },
+        {
+          "handle": "ساحر العلاقات - Ahmed fathelbab",
+          "title": "ازاي تخليه ياخد قرار الزواج لو كان داخل حياتك يلعب | ساحر العلاقات يشرح عقلية الراجل اللي بيلعب",
+          "views": 22083,
+          "url": "https://www.youtube.com/watch?v=1005B5XHU1k"
+        },
+        {
+          "handle": "drjasemtv",
+          "title": "كيف أعرف إذا كان الطلاق لصالحي أو لا :: #خواطر_اجتماعية :: د. جاسم المطوع",
+          "views": 180247,
+          "url": "https://www.youtube.com/watch?v=7pBMuMmR_cM"
+        },
+        {
+          "handle": "طفرة - Taf Ra",
+          "title": "\" متقدملي عريس بس مش عارفة هو مناسب ليا ولا لا ؟\"  د/حازم شومان.",
+          "views": 242821,
+          "url": "https://www.youtube.com/watch?v=BDRnf1MvdWc"
+        },
+        {
+          "handle": "شغل أذكى بالعربي",
+          "title": "اجتماع ساعة × ٦ أشخاص = ٦ ساعات شغل | ٣ أسئلة قبل ما تدخل",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=iqMyWlyFW9I"
+        },
+        {
+          "handle": "ElMehwar Tv Channel",
+          "title": "الجوازة التانية- مين بيخاف ياخد القرار الراجل ولا الست- رد مفاجأة من رضوى فتحي استشاري نفسي وسلوكي",
+          "views": 45,
+          "url": "https://www.youtube.com/watch?v=54UKr9jyfJ8"
+        },
+        {
+          "handle": "هالة سمير",
+          "title": "How can I properly evaluate the person proposing to me? And what should I do if I'm worried about...",
+          "views": 121097,
+          "url": "https://www.youtube.com/watch?v=69UGZ1Df1zo"
+        },
+        {
+          "handle": "Radio Mazboot",
+          "title": "مين اللي ياخد القرار الراجل ولا الست ؟ - كلام في الحب والجواز (31) - راديو مظبوط",
+          "views": 1599,
+          "url": "https://www.youtube.com/watch?v=ood_WccFEMk"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "البيع لغير صاحب القرار",
+      "top_results": [
+        {
+          "handle": "Lale Group | مجموعة لالي العقارية",
+          "title": "من هو صاحب القرار في البيعة | بودكاست غير منقول موسم تجارب العملاء",
+          "views": 78,
+          "url": "https://www.youtube.com/watch?v=rD-8UzO942M"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "فن اتخاذ القرارات وكيف تتخذ قرارات لا تندم عليها  | ثابت حجازي",
+          "views": 136422,
+          "url": "https://www.youtube.com/watch?v=H7s-WOxJSJY"
         },
         {
           "handle": "صفقة مهندس - Engineer's Deal",
-          "title": "طلب العميل مش هو احتياجه: إزاي تكتشف الاحتياج الحقيقي قبل عرض السعر",
-          "views": 43,
-          "url": "https://www.youtube.com/watch?v=EUQ8ByM2MHQ"
+          "title": "الخمس اعتراضات الكبيرة: الوقت والفلوس وصاحب القرار والتفضيلات والتأجيل، وإزاي ترد على كل واحد",
+          "views": 17,
+          "url": "https://www.youtube.com/watch?v=7ovSYbyNIF0"
+        },
+        {
+          "handle": "Mekameleen TV — قناة مكملين الفضائية",
+          "title": "د. عمرو عادل يسأل : مين صاحب القرار في سيناء المصري ولا الصهيوني ؟ والنائب السيناوي يحيى عقيل يجيبه",
+          "views": 70,
+          "url": "https://www.youtube.com/watch?v=fgpz96Abzu8"
+        },
+        {
+          "handle": "DXN IRAQ",
+          "title": "أنت صاحب القرار .. المنتج والطريقة !",
+          "views": 685,
+          "url": "https://www.youtube.com/watch?v=5Yv4Dee_xgw"
+        },
+        {
+          "handle": "DIYAKO",
+          "title": "Mr. Mohandes’s Unexpected Visit: Esmat Khanom’s Opposition to Mr. Mohandes’s Decision",
+          "views": 3382,
+          "url": "https://www.youtube.com/watch?v=y5vQEaGRxQU"
         },
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
           "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
-          "views": 185305,
+          "views": 185604,
           "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
         },
         {
-          "handle": "Growth Engine",
-          "title": "الأسئلة المؤهلة: سر البائع المحترف لإقناع العميل",
-          "views": 12580,
-          "url": "https://www.youtube.com/watch?v=8a-HIhwuaOI"
-        },
-        {
-          "handle": "sahel mahdi سهل مهدي",
-          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
-          "views": 257498,
-          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
-        },
-        {
-          "handle": "Al-Capsule Sales School",
-          "title": "ازاي تعرف الاحتياج الحقيقي عند العميل؟",
-          "views": 67,
-          "url": "https://www.youtube.com/watch?v=PKgY_ZuOG_g"
-        },
-        {
-          "handle": "Hatem Shehata - حاتم شحاته",
-          "title": "7 Steps to Make Customers Beg to Buy From You! Biggest Sales Mistakes | Why Are You Losing the Sa...",
-          "views": 672,
-          "url": "https://www.youtube.com/watch?v=iwQBirWEs_Y"
-        },
-        {
-          "handle": "أربعة",
-          "title": "سيكولوجية التسويق: كيف تؤثر في عقول العملاء",
-          "views": 54565,
-          "url": "https://www.youtube.com/watch?v=glAw6-dJSsE"
+          "handle": "شركة إبراهيم المهيزع للمحاماة",
+          "title": "ما هو الحل بعد قرار 46 الفيديو الأول",
+          "views": 293404,
+          "url": "https://www.youtube.com/watch?v=TU2qLe1zyak"
         }
       ]
     },
     {
       "platform": "youtube",
-      "query": "الاستماع للعميل في البيع",
+      "query": "العميل بيقول أنا مش صاحب القرار",
       "top_results": [
         {
-          "handle": "المبيعات | Mohamed Hassan",
-          "title": "Effective Listening Skills: How to Understand the Customer Before Responding",
-          "views": 136,
-          "url": "https://www.youtube.com/watch?v=jaR-NXZuCYY"
+          "handle": "MoviesRoom 🍿",
+          "title": "عميل سري سابق بيحارب اخطر عصابات في العالم علشان ينتقم لبنته ويحاول يرجعها تاني ملخص مسلسل",
+          "views": 1241315,
+          "url": "https://www.youtube.com/watch?v=1hH5iSZ38mw"
         },
         {
-          "handle": "اكاديمية التلي سيلز",
-          "title": "مهارات الاستماع الفعال وكيفية استخدامها في المبيعات عبر الهاتف",
-          "views": 485,
-          "url": "https://www.youtube.com/watch?v=OHo0ejU1KBE"
+          "handle": "إذاعة مختلف",
+          "title": "الخلطة السرية للبيع: كيف تغلق أي صفقة | بودكاست بترولي",
+          "views": 266088,
+          "url": "https://www.youtube.com/watch?v=lRDceGVeScg"
         },
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
           "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
-          "views": 185305,
+          "views": 185604,
           "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
         },
         {
-          "handle": "Omar Saied | عمر سعيد",
-          "title": "سيكولوجية العميل في البيع والتفاوض | كيف يفكر العميل قبل قرار الشراء؟",
-          "views": 8657,
-          "url": "https://www.youtube.com/watch?v=HfsgihpToRk"
+          "handle": "WATCH IT",
+          "title": "الاختيار ٣ |  \"اصحى .. أنت في المخابرات العامة\" .. ثقته في نفسه اتحولت لخوف وهيعترف بكل حاجة 👌🏼",
+          "views": 1311688,
+          "url": "https://www.youtube.com/watch?v=fD05AsfxtKo"
         },
         {
-          "handle": "الترقية",
-          "title": "كيف تبيع أي شيء لأي إنسان: أسرار المبيعات من أعظم بائع في التاريخ",
-          "views": 1206538,
-          "url": "https://www.youtube.com/watch?v=-KcIZixbalc"
+          "handle": "AJ+ كبريت",
+          "title": "الدحيح | أخطر كارت في العالم",
+          "views": 3340987,
+          "url": "https://www.youtube.com/watch?v=0GeuHGfm5sA"
         },
         {
-          "handle": "Jeff Shore Real Estate Sales Training",
-          "title": "خمس مهارات استماع لمندوبي المبيعات | تدريب مبيعات لمدة خمس دقائق",
-          "views": 61557,
-          "url": "https://www.youtube.com/watch?v=5pJHlI6C_zU"
+          "handle": "سلطان الشن - Sultan Elshan",
+          "title": "كوكب المشاهير - الحبل ع الجرار ( الصبر حلو وزين والحساب بعدين ) امير سلطان | Amir Sultan",
+          "views": 9359146,
+          "url": "https://www.youtube.com/watch?v=LnymkdJOiEU"
         },
         {
-          "handle": "Growth Engine",
-          "title": "الأسئلة المؤهلة: سر البائع المحترف لإقناع العميل",
-          "views": 12580,
-          "url": "https://www.youtube.com/watch?v=8a-HIhwuaOI"
+          "handle": "الكورة مع الاسطورة",
+          "title": "فاطمة حسن تصدم الجميع مفاجاة جديدة عن ابو شهد و ام فاطمة فى قضية فاطمة عروسة بورسعيد لاول مرة",
+          "views": 1155,
+          "url": "https://www.youtube.com/watch?v=1lULA2HlOIk"
         },
         {
-          "handle": "The Decision",
-          "title": "طرق اغلاق المبيعات؟ أسرار البيع والإقناع والتعامل مع اعتراضات العملاء | الحلقة الأخيرة #كورس التسويق",
-          "views": 2205,
-          "url": "https://www.youtube.com/watch?v=HJ6MCQjO0OM"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "أسئلة تكشف احتياج العميل",
-      "top_results": [
-        {
-          "handle": "Growth Engine",
-          "title": "الأسئلة المؤهلة: سر البائع المحترف لإقناع العميل",
-          "views": 12580,
-          "url": "https://www.youtube.com/watch?v=8a-HIhwuaOI"
-        },
-        {
-          "handle": "كشكول المنهج",
-          "title": "قبل ما تعرض منتجك: ٣ أسئلة تكشف احتياج العميل",
-          "views": 0,
-          "url": "https://www.youtube.com/watch?v=GUzHp144MFA"
-        },
-        {
-          "handle": "Ehab Mesallum",
-          "title": "مهارات البيع الشخصي: ترتيب الأسئلة للعميل حسب SPIN technique - د. إيهاب مسلم",
-          "views": 49408,
-          "url": "https://www.youtube.com/watch?v=a7bzsW7nizs"
-        },
-        {
-          "handle": "احمد النجار",
-          "title": "سؤال واحد بيفرق بين البياع العادي والمحترف | مهارات البيع (3) | احمد النجار",
-          "views": 0,
-          "url": "https://www.youtube.com/watch?v=VUHHqeDBspM"
-        },
-        {
-          "handle": "كتاب صوتي | تطوير الذات",
-          "title": "ازاي تقنع العميل ويقولك نعم؟ | علم البيع – (كتاب صوتي)",
-          "views": 141,
-          "url": "https://www.youtube.com/watch?v=rGh2U1LeAWA"
-        },
-        {
-          "handle": "بالعرب - لنمو المتاجر الالكترونية",
-          "title": "كيف تختار شركة تصميم متجرك الإلكتروني؟ أسئلة تكشف الدليل ونطاق العمل",
-          "views": 3,
-          "url": "https://www.youtube.com/watch?v=lGzz_ro6r08"
-        },
-        {
-          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "فن التواصل: ما هي أنواعه وكيف تطور مهاراتك؟ | ثابت حجازي",
-          "views": 363910,
-          "url": "https://www.youtube.com/watch?v=JSe_gC_0Rfo"
-        },
-        {
-          "handle": "Khalid Hasanin - Dubai Real Estate",
-          "title": "الحلقة 10 | العميل مش دايمًا عايز يشتري… بس دايمًا عنده مشكلة!",
-          "views": 340,
-          "url": "https://www.youtube.com/watch?v=-EG86WakJr8"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "العميل مش مهتم بالمنتج",
-      "top_results": [
-        {
-          "handle": "sahel mahdi سهل مهدي",
-          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
-          "views": 257498,
-          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
-        },
-        {
-          "handle": "أحمد زكي - الفلوس اونلاين",
-          "title": "الرد علي أعتراضات العميل في عملية البيع - هل العميل مهتم ؟ -المرحلة الخامسه من عملية البيع",
-          "views": 485,
-          "url": "https://www.youtube.com/watch?v=DVOrEGqnWXw"
-        },
-        {
-          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
-          "views": 185305,
-          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
-        },
-        {
-          "handle": "Growth Engine",
-          "title": "إزاي تحول اعتراض العميل لفرصة مبيعات ناجحة؟",
-          "views": 13522,
-          "url": "https://www.youtube.com/watch?v=OIasM21rrgQ"
-        },
-        {
-          "handle": "Abdelnasser Eldeeb",
-          "title": "ثلاثة كلمات تقنع الزبون بالشراء",
-          "views": 71938,
-          "url": "https://www.youtube.com/watch?v=F84NwYZ-JtE"
-        },
-        {
-          "handle": "Mohamed Hamouda",
-          "title": "عندك منتج ممتاز بس مش بتبيع  اعرف مرحل شراء العميل",
-          "views": 944,
-          "url": "https://www.youtube.com/watch?v=tZKk9uIUQhA"
-        },
-        {
-          "handle": "Mohamed Tarek - Sales Coach",
-          "title": "أسرار المراحل الـ7 اللي بيعدي بيها عقل العميل قبل ما يطلع المحفظة#sales #salesstrategy #business",
-          "views": 39,
-          "url": "https://www.youtube.com/watch?v=LFD3JyD2YhI"
-        },
-        {
-          "handle": "Business lens by Mohamed gamal",
-          "title": "أخطر غلطة بتوقع شركات كبيرة! أمثلة حقيقية لمنتجات فشلت بسبب تجاهل العميل",
-          "views": 873,
-          "url": "https://www.youtube.com/watch?v=y4bUeDfD76E"
+          "handle": "احمد عادل - كروان الصعيد",
+          "title": "احمد عادل - اسمع القصه || Ahmed Adel Asmae Alqasah",
+          "views": 1037389,
+          "url": "https://www.youtube.com/watch?v=Kr72v-6YHUs"
         }
       ]
     }
@@ -282,19 +336,19 @@
       "recent": [
         {
           "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
-          "views": 7019,
+          "views": 7046,
           "published": "2026-11-19",
           "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ"
         },
         {
           "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
-          "views": 37395,
+          "views": 37510,
           "published": "2026-07-14",
           "url": "https://www.youtube.com/watch?v=c2inBGVsG8A"
         },
         {
           "title": "جلسة استشارية تسويقية مع خبراء التسويق",
-          "views": 9905,
+          "views": 9918,
           "published": "2026-07-03",
           "url": "https://www.youtube.com/watch?v=S1PodZiiZg0"
         },
@@ -306,13 +360,13 @@
         },
         {
           "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
-          "views": 7292,
+          "views": 7296,
           "published": "2026-06-20",
           "url": "https://www.youtube.com/watch?v=ebqjG7E9_so"
         },
         {
           "title": "استراتيجيتك في وادٍ والتنفيذ في وادٍ آخر... كيف تردم الفجوة بينهما؟ | ثابت حجازي",
-          "views": 22108,
+          "views": 22116,
           "published": "2026-05-02",
           "url": "https://www.youtube.com/watch?v=T9sShsJxrAU"
         }
@@ -325,25 +379,25 @@
       "recent": [
         {
           "title": "ما الفرق بين الكوتشنج و الفيدباك ؟ |وسيم ماجد",
-          "views": 330,
+          "views": 331,
           "published": "2026-12-03",
           "url": "https://www.youtube.com/shorts/Oad-myXneO4"
         },
         {
           "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
-          "views": 269,
+          "views": 273,
           "published": "2026-11-21",
           "url": "https://www.youtube.com/shorts/u6EBssYuiLw"
         },
         {
           "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
-          "views": 426,
+          "views": 427,
           "published": "2026-11-12",
           "url": "https://www.youtube.com/shorts/FJWuiXHNafk"
         },
         {
           "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
-          "views": 107,
+          "views": 109,
           "published": "2026-11-07",
           "url": "https://www.youtube.com/shorts/woFCb6QAF6I"
         },
@@ -355,7 +409,7 @@
         },
         {
           "title": "الموظف المعترض: كيف تتعامل معه بذكاء بدون ما تخسر الفريق؟| المدير الفعال |وسيم ماجد",
-          "views": 217,
+          "views": 218,
           "published": "2026-09-29",
           "url": "https://www.youtube.com/watch?v=azBNE7cEbHY"
         }
@@ -364,59 +418,71 @@
     {
       "handle": "مصطفى نوارج",
       "platform": "youtube",
-      "latest_upload": "2026-12-09",
+      "latest_upload": "2026-12-12",
       "recent": [
         {
+          "title": "العروض والإعلانات والمبيعات الفورية!",
+          "views": 56,
+          "published": "2026-12-12",
+          "url": "https://www.youtube.com/shorts/-TZuXjc3mQs"
+        },
+        {
           "title": "التسويق والفكرة المبدعة!!",
-          "views": 511,
+          "views": 541,
           "published": "2026-12-09",
           "url": "https://www.youtube.com/shorts/7Sdnl9QHLdY"
         },
         {
           "title": "البائع الناجح هو اللي بيسمع كتير!",
-          "views": 1333,
+          "views": 1372,
           "published": "2026-12-08",
           "url": "https://www.youtube.com/shorts/XyFpfsUZ2RQ"
         },
         {
           "title": "شغل زي الفل بس من غير سيستم!!",
-          "views": 1521,
+          "views": 1529,
           "published": "2026-12-06",
           "url": "https://www.youtube.com/shorts/WEGHh5KWuBQ"
         },
         {
           "title": "تعمل خصم 50% ولا قطعة وعليها قطعة هديو؟",
-          "views": 1998,
+          "views": 2011,
           "published": "2026-12-04",
           "url": "https://www.youtube.com/shorts/w8S2E3xSfLg"
         },
         {
           "title": "هل افتح مشروع تاني بنفس الأسم ولا بأسم جديد؟",
-          "views": 470,
+          "views": 473,
           "published": "2026-12-03",
           "url": "https://www.youtube.com/shorts/52LTMcc4Z9c"
-        },
-        {
-          "title": "زيادة السعر زيادة طفيفة تزيد الأرباح زيادة عنيفة!",
-          "views": 243,
-          "published": "2026-12-02",
-          "url": "https://www.youtube.com/shorts/PAHmVWkHzQ4"
         }
       ]
     }
   ],
   "comment_themes": [
     {
-      "theme": "١٨ من ٢١ تعليق مفيش فيهم نقاش: ١١ مدح أو شكر قصير و٧ روابط ترويجية للقناة نفسها — الفيديوهات التقنية بتتشاهد ومش بتتناقش",
-      "count": 18,
-      "example": "عايز تحترف فن التفاوض وتقفل صفقاتك من موقع قوة؟ اعرف تفاصيل دبلوماتنا المسجلة وتدريبات الشركات المتخصصة من هنا",
-      "source": "٢١ تعليق مقروء على ٣ فيديوهات في موضوع النهاردة: «الأسئلة المؤهلة» ١٢٥٨٠ مشاهدة (٣ تعليقات)، «إزاي تحول اعتراض العميل لفرصة» ١٣٥٢٢ (٢)، «ترتيب الأسئلة SPIN» ٤٩٤٠٨ (١٦) — قرأتها ٢٠٢٦-١٢-١٢"
+      "theme": "٣ من ١٦ تعليق بيرفضوا خلط الإنجليزي بالعربي في الشرح — نفس الشكوى اللي ظهرت في فيديو تاني يوم ٢٠٢٦-١٢-١١",
+      "count": 3,
+      "example": "يا أخي تكلم عربي خل الناس تفهم",
+      "source": "١٦ تعليق مقروء على «اربع خطوات عملية للنجاح في B2B Marketing» (٢١٦٢٠ مشاهدة)، قرأتها ٢٠٢٦-١٢-١٣"
     },
     {
-      "theme": "٢ من ٢١ سؤال حقيقي بس: واحد عن تخصيص العرض لأهداف ومشاعر كل عميل، وواحد عن سعر الكورس",
+      "theme": "٤ من ١٦ بيسألوا عن خطوات عملية للبداية في B2B: تليفونات العملاء، توليد العملاء، ومشاكل التأسيس ماليًا وتقنيًا",
+      "count": 4,
+      "example": "جمال عجيب طيب لو انا عندي ارقام تلفونات عملاء هل عادي اتواصل معاهم تلفونيا وهل في اداة تخليني اتحصل على داتا لارقام هواتف",
+      "source": "نفس الـ١٦ تعليق، ٢٠٢٦-١٢-١٣"
+    },
+    {
+      "theme": "٢ من ١٦ بيسألوا عن كورس B2B أو التعاقد معه لشغل شركتهم",
       "count": 2,
-      "example": "طب ازاي افهم اكتر موضوع التغيير للمنتج اللي بقدمه أو الخدمة يعني كل شخص وله هدف ومشاعره ف ازاي اعرفهم؟",
-      "source": "نفس الـ٢١ تعليق على الـ٣ فيديوهات، ٢٠٢٦-١٢-١٢"
+      "example": "لو امكن تفاصيل كورس ال b2b الاخير بتاعك يا بشمهندس وكود الخصم",
+      "source": "نفس الـ١٦ تعليق، ٢٠٢٦-١٢-١٣"
+    },
+    {
+      "theme": "تعليق واحد بيسأل عن حدود دور السيلز مقابل الماركتنج في تحديد الـbuyer persona — نفس سؤال «مين بياخد القرار» بس جوه الشركة",
+      "count": 1,
+      "example": "طب ليه السيلز هو اللي بيحدد ال buyer persona? مش المفروض الماركتنج تيم هو اللي بيحدد ده بنائا ال product اللي البزنس بيبيعه؟",
+      "source": "نفس الـ١٦ تعليق، ٢٠٢٦-١٢-١٣"
     }
   ],
   "own": [
@@ -956,28 +1022,34 @@
   ],
   "market_facts": [
     {
-      "claim": "سعر الدولار مقابل الجنيه كمل صعود على ٣ تحديثات متتالية",
-      "number": "١ دولار = ٥٤٫٢٣٩٧٤٥ جنيه (تحديث المزوّد ٢٠٢٦-١٢-١٢ ٠٠:٠٢ UTC)، مقابل ٥٤٫٠٧٢٣٤٢ في تحديث ٢٠٢٦-١٢-١٠ و٥٣٫٩٧٥٩٠٩ في تحديث ٢٠٢٦-١٢-٠٩ — يعني +٠٫٢٦ جنيه في ٣ أيام (٠٫٤٩٪)",
+      "claim": "سعر الدولار مقابل الجنيه وقف عند نفس الرقم تقريبًا بعد ٤ أيام صعود",
+      "number": "١ دولار = ٥٤٫٢٤٢١٩٤ جنيه (تحديث المزوّد ٢٠٢٦-١٢-١٣ ٠٠:٠٢ UTC) مقابل ٥٤٫٢٣٩٧٤٥ في ٢٠٢٦-١٢-١٢ — فرق ٠٫٠٠٢٤ جنيه يعني ثابت؛ لكنه لسه أعلى من ٥٣٫٩٧٥٩٠٩ بتاع ٢٠٢٦-١٢-٠٩ بـ٠٫٢٧ جنيه (٠٫٤٩٪)",
       "source_url": "https://open.er-api.com/v6/latest/USD",
-      "read_date": "2026-12-12"
+      "read_date": "2026-12-13"
     },
     {
-      "claim": "جدول أسعار بلو أوشن كامل النهاردة — الصفحة كانت بتفشل في القراءة قبل كده",
-      "number": "كل كورسات سلسلة MBE بــ٣٠٥٩٩ جنيه للكورس (ذاتي)؛ شهادات Zoho مباشر أونلاين ٤٦٠٠٠ و٩٢٠٠٠ جنيه؛ كورس أساسيات إدارة المبيعات وكورس أخلاقيات المبيعات مجانيين حاليًا؛ ونطاقات الرواتب المذكورة في الصفحة: مندوب ٧٠٠٠-١٥٠٠٠، مشرف/مدير حسابات ١٥٠٠٠-٣٠٠٠٠، مدير مبيعات ٣٥٠٠٠-٨٠٠٠٠ جنيه أساسي",
-      "source_url": "https://blueoceanacademy.com/ar/sales-and-marketing-courses-egypt/",
-      "read_date": "2026-12-12"
+      "claim": "صفحة كورس مهارات البيع الشخصية (zmedcoach) مكتوب عليها إنها متحدّثة النهاردة، والسعرين زي ما هما — يعني ٧٠٧٦ و٢١٢٣ مش رقم قديم",
+      "number": "آخر تحديث على الصفحة: ديسمبر ١٣ ٢٠٢٦؛ السعر الأصلي ٧٠٧٦ جنيه والسعر الحالي ٢١٢٣ جنيه، ٢٣ درس، صلاحية الاشتراك ٣٦٥ يوم، ومفيش تقييمات لسه",
+      "source_url": "https://www.zmedcoach.com/courses/personal-selling-skills-course/",
+      "read_date": "2026-12-13"
     },
     {
-      "claim": "دبلومة أساسيات البيع الاحترافي (MTMS) معروضة بخصم من ٨٠٠٠ لـ٧٠٠٠ جنيه — الرقم الأصلي مكنش مسجّل عندي قبل كده",
-      "number": "٧٠٠٠ جنيه بدل ٨٠٠٠، مدة ٢٥ ساعة، تقييم ٥٫٠ من ١١٢ تقييم على الصفحة، وضمان استرداد خلال ٣٠ يوم",
-      "source_url": "https://mtms.com.eg/index.php/professional-selling-diploma/",
-      "read_date": "2026-12-12"
+      "claim": "عرض MTMS على دورة احتراف المبيعات داخل في آخر ١٨ يوم",
+      "number": "٦٠٠٠ جنيه قبل الخصم و٤٩٩٩ جنيه سعر العرض لحد ٣١/١٢/٢٠٢٦، مدة ٢٤ ساعة، وضمان استرداد ٣٠ يوم — يعني العرض فاضل له ١٨ يوم من ٢٠٢٦-١٢-١٣",
+      "source_url": "https://mtms.com.eg/index.php/professional-sales-course/",
+      "read_date": "2026-12-13"
     },
     {
-      "claim": "سرعة زيادة مشاهدات المنافسين — نوارج بيكسب أسرع من حجازي بفرق كبير",
-      "number": "مصطفى نوارج (فيديو ٢٠٢٦-١٢-٠٩): ١٦٣ ← ٤٢١ ← ٥١١ مشاهدة على ٣ قراءات (١٠ و١١ و١٢ ديسمبر)، يعني +٩٠ في آخر ٢٤ ساعة. ثابت حجازي (فيديو ٢٠٢٦-١١-١٩): ٦٩٣٣ ← ٦٩٧٦ ← ٦٩٩٥ ← ٧٠١٩، يعني +٢٤ في آخر ٢٤ ساعة",
+      "claim": "موضوع «مين بياخد القرار» شبه فاضي على يوتيوب المصري — البحث بيرجّع سياسة ودراما، ومفيش فيديو تدريب مبيعات فوق ٤ آلاف مشاهدة بيغطيه",
+      "number": "بحث «مين صاحب القرار في البيع»: أقوى نتيجة تدريب مبيعات ٥ مشاهدات؛ «صاحب القرار في بيع الشركات B2B»: ٨٢ و٦٦٩ و٣٨٧٥ مشاهدة، وأعلى نتيجة ٢١٦٢٠ مشاهدة عن تسويق B2B عمومًا مش عن صاحب القرار؛ «العميل بيقول أنا مش صاحب القرار» رجّع أفلام ومسلسلات",
+      "source_url": "https://www.youtube.com/results?search_query=%D9%85%D9%8A%D9%86+%D8%B5%D8%A7%D8%AD%D8%A8+%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1+%D9%81%D9%8A+%D8%A7%D9%84%D8%A8%D9%8A%D8%B9",
+      "read_date": "2026-12-13"
+    },
+    {
+      "claim": "حركة المنافسين: نوارج نشر فيديو جديد، وحجازي بيكسب ببطء ثابت",
+      "number": "مصطفى نوارج: فيديو ٢٠٢٦-١٢-١٢ بـ٥٦ مشاهدة في أول يوم، وفيديو ٢٠٢٦-١٢-٠٩ وصل ٥٤١ مشاهدة (كان ٥١١ أمس و٤٢١ أول أمس). ثابت حجازي: ٧٠٤٦ مشاهدة (كان ٧٠١٩ أمس، +٢٧ في ٢٤ ساعة)",
       "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpDIFXURfWOqIHuVcqR06BA",
-      "read_date": "2026-12-12"
+      "read_date": "2026-12-13"
     }
   ]
 }
