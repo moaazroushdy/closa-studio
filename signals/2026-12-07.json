@@ -1,0 +1,516 @@
+{
+  "collected_at": "2026-12-07T04:20:00+02:00",
+  "collected_by": "signals agent (daily market signals)",
+  "window_days": 7,
+  "queries": [
+    {
+      "platform": "youtube",
+      "query": "مبيعات",
+      "top_results": [
+        {
+          "handle": "دوباميكافين Dupamicaffeine",
+          "title": "الفرق بين التسويق و المبيعات: كيف تصنع تجربة عميل ناجحة؟ - دوباميكافين",
+          "views": 1124434,
+          "url": "https://www.youtube.com/watch?v=2n1yTL-BA1Q"
+        },
+        {
+          "handle": "دوباميكافين Dupamicaffeine",
+          "title": "حقق أهدافك في المبيعات بشكل أسرع - أسرار المبيعات - دوباميكافين",
+          "views": 369801,
+          "url": "https://www.youtube.com/watch?v=_GwkYvEFij4"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "أخطاء البائعين القاتلة - تجاوز العقبات الرئيسية لتحقيق أعلى مبيعات ممكنة - ثابت حجازي",
+          "views": 203207,
+          "url": "https://www.youtube.com/watch?v=ZRT52dSH7W0"
+        },
+        {
+          "handle": "Project U",
+          "title": "U Podcast 🎙️EP.14 |كيف تنجح في المبيعات؟ اسرار البيع والاقناع التي لا تدرس | مع الدكتور مازن النعيمي",
+          "views": 26301,
+          "url": "https://www.youtube.com/watch?v=fgjp6-pvFHM"
+        },
+        {
+          "handle": "الترقية",
+          "title": "كيف تبيع أي شيء لأي إنسان: أسرار المبيعات من أعظم بائع في التاريخ",
+          "views": 1163894,
+          "url": "https://www.youtube.com/watch?v=-KcIZixbalc"
+        },
+        {
+          "handle": "إذاعة مختلف",
+          "title": "الخلطة السرية للبيع: كيف تغلق أي صفقة | بودكاست بترولي",
+          "views": 264573,
+          "url": "https://www.youtube.com/watch?v=lRDceGVeScg"
+        },
+        {
+          "handle": "بــــراء الهنـــــدي",
+          "title": "The Art of Selling | فن البيع مع صلاح أبو المجد",
+          "views": 122755,
+          "url": "https://www.youtube.com/watch?v=VNVLLP8twnY"
+        },
+        {
+          "handle": "إذاعة مختلف",
+          "title": "قواعد المبيعات التي لا تسمعها إلا في الغرف المغلقة | بودكاست بترولي",
+          "views": 56922,
+          "url": "https://www.youtube.com/watch?v=vRWLKithcJc"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "البيع عبر الواتساب",
+      "top_results": [
+        {
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "سيكولوجية البيع عبر الواتساب!! تدريب عملي والنتيجة رائعة",
+          "views": 16352,
+          "url": "https://www.youtube.com/watch?v=e__RJf0Zfkg"
+        },
+        {
+          "handle": "Fekratanya - فكره ثانية",
+          "title": "تجربتي في بدء مشروع التجارة الإلكترونية | بيع المنتجات على واتساب بيزنس | شرح عملي للمبتدئين 2025",
+          "views": 6070,
+          "url": "https://www.youtube.com/watch?v=YHQO3ln8HsM"
+        },
+        {
+          "handle": "اعلاناتي - i3lanaty",
+          "title": "أسهل طريقة لإطلاق حملة إعلانية ناجحة في الواتساب 2026 🎯 | مبيعات خيالية بأقل تكلفة!",
+          "views": 7419,
+          "url": "https://www.youtube.com/watch?v=LqaSU2xOGUY"
+        },
+        {
+          "handle": "Marouan Yz",
+          "title": "أفضل طريقة لإدارة WhatsApp Messages والتسويق عبر الواتساب باستخدام Leadr.space",
+          "views": 12265,
+          "url": "https://www.youtube.com/watch?v=9R4AuNFNog0"
+        },
+        {
+          "handle": "حمدى المهدى - Hamdy Elmahdy",
+          "title": "اكتشف كيف تستفيد من خاصية الكتالوج في واتساب بزنس لزيادة مبيعاتك | الشرح المفصل 2023",
+          "views": 49415,
+          "url": "https://www.youtube.com/watch?v=rtCEQkh_0BA"
+        },
+        {
+          "handle": "استافد معانا",
+          "title": "تجربتي معكم في التجارة الالكترونية من البيع عبر الوتساب بدون موقع كيف دخلت 150 الف درهم في 6 اشهر",
+          "views": 112009,
+          "url": "https://www.youtube.com/watch?v=7-UbjtpQho0"
+        },
+        {
+          "handle": "Mahmoud Saeed محمود سعيد",
+          "title": "50,000 riyals from marketing on WhatsApp",
+          "views": 151669,
+          "url": "https://www.youtube.com/watch?v=WNx916yMan0"
+        },
+        {
+          "handle": "Mohamed Youssef",
+          "title": "فن التسويق والبيع بالرسائل | التسويق بالواتس اب",
+          "views": 32861,
+          "url": "https://www.youtube.com/watch?v=SYRab5AGKWE"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "متابعة العميل واتساب",
+      "top_results": [
+        {
+          "handle": "أحمد زكي - الفلوس اونلاين",
+          "title": "متابعة العميل - Follow up أهم مرحله في مراحل عمليه البيع - تعرف عليها ؟",
+          "views": 4726,
+          "url": "https://www.youtube.com/watch?v=BjJgIKZ8QUg"
+        },
+        {
+          "handle": "Converla",
+          "title": "تأكيد الطلبات على واتساب للمتاجر الإلكترونية | متابعة العملاء مع Converla",
+          "views": 11,
+          "url": "https://www.youtube.com/watch?v=_D3XwvYWG6g"
+        },
+        {
+          "handle": "ريادة الاعمال",
+          "title": "ربط الواتس اب بالاكسل برنامج مفيد لخدمة العملاء",
+          "views": 52034,
+          "url": "https://www.youtube.com/watch?v=S_Nm1xFgFow"
+        },
+        {
+          "handle": "Al Morsl - المُرسل",
+          "title": "تصدير بيانات العملاء من واتساب إلى Excel | دورة أتمتة الواتساب - الحلقة 10",
+          "views": 30,
+          "url": "https://www.youtube.com/watch?v=_2lEQ8k1yVs"
+        },
+        {
+          "handle": "عزيز باشا - Aziz Basha",
+          "title": "كيف تربط الواتساب مع الذكاء الإصطناعي باستخدام n8n",
+          "views": 234720,
+          "url": "https://www.youtube.com/watch?v=r8HVqiMDhSU"
+        },
+        {
+          "handle": "لتس بوت - Lets Bot",
+          "title": "أتمتة واتساب في CRM: تسلسلات متابعة العملاء وصندوق الموافقات | لتس بوت LetsBot",
+          "views": 6,
+          "url": "https://www.youtube.com/watch?v=GRUW7mYNYiY"
+        },
+        {
+          "handle": "أبو عبد الله أونلاين",
+          "title": "في 16 دقيقة احترف التسويق على WHATSAPP | شرح أداة مجانية لإرسال آلاف رسائل واتس اب جماعية بدون حظر",
+          "views": 127265,
+          "url": "https://www.youtube.com/watch?v=IUFY3xyrzXA"
+        },
+        {
+          "handle": "احمد علام - Ahmed Allam",
+          "title": "طريقة ربط الواتساب مع الذكاء الاصطناعي باستخدام n8n مجانا",
+          "views": 45038,
+          "url": "https://www.youtube.com/watch?v=uIX0w5QAe3U"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "تارجت مبيعات",
+      "top_results": [
+        {
+          "handle": "Ehab Mesallum",
+          "title": "إدارة البيع: تحديد التارجت | د. إيهاب مسلم",
+          "views": 128171,
+          "url": "https://www.youtube.com/watch?v=SliaGGG3LL8"
+        },
+        {
+          "handle": "Mahmoud Omar",
+          "title": "طريقه تصميم اقوي شيت لحساب تارجت ونسبه المبيعات علي الاكسيل Excel",
+          "views": 42381,
+          "url": "https://www.youtube.com/watch?v=ZpBWZNvJA4E"
+        },
+        {
+          "handle": "Mohamed Emish - محمد عميش",
+          "title": "قصة التارجت  The Story of sales target الان متاح على موقع يودمى",
+          "views": 393,
+          "url": "https://www.youtube.com/watch?v=fm1MIswSV3o"
+        },
+        {
+          "handle": "Learn Computer",
+          "title": "Identifying sales target achievers and bonus value / Excel Mastery",
+          "views": 183,
+          "url": "https://www.youtube.com/watch?v=ZBpRSeV6AyM"
+        },
+        {
+          "handle": "Ehab Fadaly | إيهاب الفضالي",
+          "title": "ازاى تحسب تارجت البيع لقسم المبيعات",
+          "views": 21489,
+          "url": "https://www.youtube.com/watch?v=v8JNdbMfy6c"
+        },
+        {
+          "handle": "The Rep Code by Dr. Amany",
+          "title": "Target صعب في الانترفيو ؟! اجابة سؤال التارجت  دعاية طبية ح 56",
+          "views": 50,
+          "url": "https://www.youtube.com/watch?v=Z7q-5wrs9jU"
+        },
+        {
+          "handle": "Mohamed Emish - محمد عميش",
+          "title": "Sales target distrbution توزيع مستهدف المبيعات",
+          "views": 736,
+          "url": "https://www.youtube.com/watch?v=KW4AUBibrk4"
+        },
+        {
+          "handle": "الصيدلي المحترف Professional Pharmacist",
+          "title": "ليه تارجت المبيعات مهم في الصيدلية ؟ وأسهل طريقتين لحسابه | ازاي تكون صيدلي محترف ؟ | حلقة 13",
+          "views": 11442,
+          "url": "https://www.youtube.com/watch?v=8QbxgJzYYDk"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "خدمة العملاء مصر",
+      "top_results": [
+        {
+          "handle": "Akram Ahmed - أكرم أحمد",
+          "title": "احسن طريقة عشان تتعامل مع خدمة العملاء في مصر",
+          "views": 309374,
+          "url": "https://www.youtube.com/watch?v=1oQMeIatphU"
+        },
+        {
+          "handle": "محمود عسكر  and دليل فون",
+          "title": "ما هو رقم خدمه عملاء بنك مصر و كيفية التواصل مع موظف خدمة العملاء ؟",
+          "views": 56513,
+          "url": "https://www.youtube.com/watch?v=ii0kKrVNhtE"
+        },
+        {
+          "handle": "« دعاء حبيب إتعلم صح »",
+          "title": "أزاي أقدم شكوي وازاي أتصل بخدمة عملاء بنك مصر من غير ماأروح البنك",
+          "views": 3283,
+          "url": "https://www.youtube.com/watch?v=enAqXVcc2RE"
+        },
+        {
+          "handle": "FORASNA",
+          "title": "سنة أولى شغل | ازاي تشتغل موظف خدمة عملاء مع اندرو أشرف",
+          "views": 144916,
+          "url": "https://www.youtube.com/watch?v=GUSmzUvFF6Q"
+        },
+        {
+          "handle": "Tarek Sadek",
+          "title": "ازاي تشتغل خدمة عملاء من بيتك حتى لو طالب أسهل وظيفة🔥💰",
+          "views": 31529,
+          "url": "https://www.youtube.com/watch?v=vMxIvZTBUMk"
+        },
+        {
+          "handle": "Telecom Egypt",
+          "title": "إزاي توصل لخدمة عملاء وي",
+          "views": 132390,
+          "url": "https://www.youtube.com/watch?v=8ZDloiFLxKI"
+        },
+        {
+          "handle": "م.أحمد السيد",
+          "title": "الاتصال بموظف خدمة عملاء بنك مصر فى ثوانى",
+          "views": 14205,
+          "url": "https://www.youtube.com/watch?v=o8yG-ZfHl5o"
+        },
+        {
+          "handle": "Saad Mahmoud",
+          "title": "Everything you need to know about the training period in customer service",
+          "views": 66372,
+          "url": "https://www.youtube.com/watch?v=7R5Hp_YK25w"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "handle": "ثابت حجازي",
+      "platform": "youtube",
+      "latest_upload": "2026-11-19",
+      "recent": [
+        {
+          "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
+          "views": 6856,
+          "published": "2026-11-19",
+          "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ"
+        },
+        {
+          "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
+          "views": 36751,
+          "published": "2026-07-14",
+          "url": "https://www.youtube.com/watch?v=c2inBGVsG8A"
+        },
+        {
+          "title": "جلسة استشارية تسويقية مع خبراء التسويق",
+          "views": 9859,
+          "published": "2026-07-03",
+          "url": "https://www.youtube.com/watch?v=S1PodZiiZg0"
+        },
+        {
+          "title": "الدكتور ثابت حجازي Dr. Thabit Hejazi Live Stream",
+          "views": 0,
+          "published": "2026-06-30",
+          "url": "https://www.youtube.com/watch?v=maLibFrficY"
+        },
+        {
+          "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
+          "views": 7271,
+          "published": "2026-06-20",
+          "url": "https://www.youtube.com/watch?v=ebqjG7E9_so"
+        },
+        {
+          "title": "استراتيجيتك في وادٍ والتنفيذ في وادٍ آخر... كيف تردم الفجوة بينهما؟ | ثابت حجازي",
+          "views": 21997,
+          "published": "2026-05-02",
+          "url": "https://www.youtube.com/watch?v=T9sShsJxrAU"
+        }
+      ]
+    },
+    {
+      "handle": "وسيم ماجد",
+      "platform": "youtube",
+      "latest_upload": "2026-12-03",
+      "recent": [
+        {
+          "title": "ما الفرق بين الكوتشنج و الفيدباك ؟ |وسيم ماجد",
+          "views": 311,
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/Oad-myXneO4"
+        },
+        {
+          "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
+          "views": 249,
+          "published": "2026-11-21",
+          "url": "https://www.youtube.com/shorts/u6EBssYuiLw"
+        },
+        {
+          "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
+          "views": 415,
+          "published": "2026-11-12",
+          "url": "https://www.youtube.com/shorts/FJWuiXHNafk"
+        },
+        {
+          "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
+          "views": 104,
+          "published": "2026-11-07",
+          "url": "https://www.youtube.com/shorts/woFCb6QAF6I"
+        },
+        {
+          "title": "موظف ينجز المهام بسرعة، لكن أخطاءه كثيرة… كيف تتعامل معه؟ |وسيم ماجد",
+          "views": 151,
+          "published": "2026-10-28",
+          "url": "https://www.youtube.com/watch?v=OUXEscxps1A"
+        },
+        {
+          "title": "الموظف المعترض: كيف تتعامل معه بذكاء بدون ما تخسر الفريق؟| المدير الفعال |وسيم ماجد",
+          "views": 215,
+          "published": "2026-09-29",
+          "url": "https://www.youtube.com/watch?v=azBNE7cEbHY"
+        }
+      ]
+    },
+    {
+      "handle": "مصطفى نوارج",
+      "platform": "youtube",
+      "latest_upload": "2026-12-06",
+      "recent": [
+        {
+          "title": "شغل زي الفل بس من غير سيستم!!",
+          "views": 394,
+          "published": "2026-12-06",
+          "url": "https://www.youtube.com/shorts/WEGHh5KWuBQ"
+        },
+        {
+          "title": "تعمل خصم 50% ولا قطعة وعليها قطعة هديو؟",
+          "views": 1538,
+          "published": "2026-12-04",
+          "url": "https://www.youtube.com/shorts/w8S2E3xSfLg"
+        },
+        {
+          "title": "هل افتح مشروع تاني بنفس الأسم ولا بأسم جديد؟",
+          "views": 412,
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/52LTMcc4Z9c"
+        },
+        {
+          "title": "زيادة السعر زيادة طفيفة تزيد الأرباح زيادة عنيفة!",
+          "views": 208,
+          "published": "2026-12-02",
+          "url": "https://www.youtube.com/shorts/PAHmVWkHzQ4"
+        },
+        {
+          "title": "لو معاك 100 ألف جنيه تصرفهم أزاي؟",
+          "views": 482,
+          "published": "2026-11-30",
+          "url": "https://www.youtube.com/shorts/ZSNzbzcp02Q"
+        },
+        {
+          "title": "ازاي تحسن من مهارات الـAI؟",
+          "views": 1816,
+          "published": "2026-11-28",
+          "url": "https://www.youtube.com/shorts/LspckmfKoO4"
+        }
+      ]
+    }
+  ],
+  "comment_themes": [
+    {
+      "theme": "٣ تعليقات بتطلب دورات مبيعات بسعر يناسب المبتدئين في مصر، واتنين منهم بالتحديد بيطلبوا كورس مبيعات على الواتساب",
+      "count": 3,
+      "example": "نبغا دورة عن المبيعات عن طريق الواتس، فيه شريحة كبيرة من المشاريع تحتاجها وأنا أولهم",
+      "source": "٢٧ تعليق مقروء على فيديو «سيكولوجية البيع عبر الواتساب» (١٦٣٥٢ مشاهدة)، قرأتها ٢٠٢٦-١٢-٠٧"
+    },
+    {
+      "theme": "٣ تعليقات بترفض أسلوب الأسئلة والمماطلة: العميل بقى عايز السعر والتفاصيل من أول رسالة",
+      "count": 3,
+      "example": "المندوب اللي يسألني ممكن تعرفنا بك... أنا أعمل له بلوك. الواجب إنك معلن عن خدمتك وترسل كل تفاصيلها، لم يعد لدينا وقت لسؤال وجواب",
+      "source": "نفس الـ٢٧ تعليق، ٢٠٢٦-١٢-٠٧"
+    },
+    {
+      "theme": "٥ أسئلة عملية عن التوسع: إدارة آلاف العملاء إنسانيًا، نظام ذكاء اصطناعي يراقب مندوبي الخدمة، عميل عنده داتا جاهزة",
+      "count": 5,
+      "example": "التحدي لما يكون عندك عشرات ومئات العملاء بل الآلاف، إيش الحل للتعامل معهم إنسانيًا؟",
+      "source": "نفس الـ٢٧ تعليق، ٢٠٢٦-١٢-٠٧"
+    }
+  ],
+  "own": [
+    {
+      "ep": "EP001",
+      "views": 73,
+      "stayed_to_watch": "4.9%",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP002",
+      "views": 15,
+      "stayed_to_watch": "40.0%",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP003",
+      "views": 59,
+      "stayed_to_watch": "5.0%",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP004",
+      "views": 108,
+      "stayed_to_watch": "4.1%",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP005",
+      "views": 0,
+      "stayed_to_watch": "no data (Studio: Not enough data)",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP006",
+      "views": 0,
+      "stayed_to_watch": "no data (Studio: Not enough data)",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP007",
+      "views": 1,
+      "stayed_to_watch": "100% on n=1, not usable",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP008",
+      "views": 76,
+      "stayed_to_watch": "not read yet",
+      "source": "public page read 2026-12-06 22:55 EET by the video pipeline agent"
+    }
+  ],
+  "market_facts": [
+    {
+      "claim": "دبلومة البيع الاحترافي عند MTMS نزلت ١٠٠٠ جنيه عن سعرها المعلن",
+      "number": "MTMS «دبلومة أساسيات البيع الاحترافي»: ٨٠٠٠ ← ٧٠٠٠ جنيه، ٢٥ ساعة تدريبية",
+      "source_url": "https://mtms.com.eg/index.php/professional-selling-diploma/",
+      "read_date": "2026-12-07"
+    },
+    {
+      "claim": "كورسات B2B أونلاين أرخص بكتير من الكورسات الحضورية",
+      "number": "AdvantEdge «Strategic B2B Sales»: ٣٠٠٠ ← ١٩٩٩ جنيه، ٢٠ ساعة",
+      "source_url": "https://advantedge-eg.com/product/strategic-b2b-sales-consultative-selling-proposal-writing-and-deal-closing/",
+      "read_date": "2026-12-07"
+    },
+    {
+      "claim": "ورش التفاوض القصيرة ليها سعر منفصل عن الكورسات",
+      "number": "House of Management «Strategic Sales Negotiations»: ٢٥٥٠ جنيه ليومين",
+      "source_url": "https://houseofmanagementco.com/course/sales/strategic-sales-negotiations",
+      "read_date": "2026-12-07"
+    },
+    {
+      "claim": "برامج مبيعات الشركات في مصر بتتباع بأسعار عالية وبخطة أقساط",
+      "number": "APEX B2B Masterclass: ١٢٩٠٠ جنيه، والدفع على أقساط متاح",
+      "source_url": "https://www.apexbusinessltd.com/masterclass-ar",
+      "read_date": "2026-12-07"
+    },
+    {
+      "claim": "كورس B2B كامل بيتسعّر أقل من ٦٠٠ جنيه بخصم ٥٨٪",
+      "number": "الديوان «أساسيات مبيعات الشركات B2B»: ١٢٠٠ ← ٥٠٠ جنيه، ساعة و٥٦ دقيقة، ٨ دروس",
+      "source_url": "https://al-diwan.net/courses/b2b/",
+      "read_date": "2026-12-07"
+    },
+    {
+      "claim": "سعر الدولار مقابل الجنيه يوم ٢٠٢٦-١٢-٠٧",
+      "number": "١ دولار ≈ ٥٣٫٩٢ جنيه (تحديث ٢٠٢٦-١٢-٠٧ ٠٠:٠٢ UTC)",
+      "source_url": "https://open.er-api.com/v6/latest/USD",
+      "read_date": "2026-12-07"
+    }
+  ]
+}
