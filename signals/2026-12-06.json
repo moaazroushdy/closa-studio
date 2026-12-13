@@ -1,0 +1,510 @@
+{
+  "collected_at": "2026-12-06T04:20:00+02:00",
+  "collected_by": "signals agent (daily market signals)",
+  "window_days": 7,
+  "queries": [
+    {
+      "platform": "youtube",
+      "query": "العميل بيقول مش مهتم",
+      "top_results": [
+        {
+          "handle": "LEAP Academy",
+          "title": "Just because a client says they’re not interested doesn’t mean they really aren’t 🤷🏻‍♀️ #explore ...",
+          "views": 445,
+          "url": "https://www.youtube.com/watch?v=MEgTu39PqKo"
+        },
+        {
+          "handle": "شركة AR Group",
+          "title": "التعامل مع الاعتراضات.. إيه العمل لو العميل قال «غالي» أو «هفكر»؟",
+          "views": 20,
+          "url": "https://www.youtube.com/watch?v=F4G72NNuSOM"
+        },
+        {
+          "handle": "Brainstorm - عصف ذهني",
+          "title": "كيف تتعامل لو العميل قالك هفكر وأرجعك تاني ؟",
+          "views": 1300,
+          "url": "https://www.youtube.com/watch?v=R9INJX6SW7s"
+        },
+        {
+          "handle": "دقائق فارقة _Ahmed Mansour",
+          "title": "اللوجستيات مش حكر على خريجيها! العقل هو اللي بيصنع الفرق.. مش الشهادة! 👌",
+          "views": 5655,
+          "url": "https://www.youtube.com/watch?v=d6hoMNwm4HI"
+        },
+        {
+          "handle": "Spot 2000",
+          "title": "لما تبقى محتاج حد ينقذق وفجأة يطلع عميل ويلبسك هتعمل ايه ؟؟",
+          "views": 13172,
+          "url": "https://www.youtube.com/watch?v=FCabYMgLx3A"
+        },
+        {
+          "handle": "Do it",
+          "title": "انس عيد| هل العميل دائما على حق",
+          "views": 155,
+          "url": "https://www.youtube.com/watch?v=7o07LFEX57E"
+        },
+        {
+          "handle": "Eslam Salah - اسلام صلاح",
+          "title": "التعامل مع اعتراضات العميل على التسعير | السعر غالي كيف ترد",
+          "views": 1878,
+          "url": "https://www.youtube.com/watch?v=LnJ3q4FuRE8"
+        },
+        {
+          "handle": "فلوسك هتعديك",
+          "title": "كيف تقنع العميل بالشراء؟ 7 أساليب نفسية تضاعف مبيعاتك في الخليج*",
+          "views": 75,
+          "url": "https://www.youtube.com/watch?v=9RmSoEKAkr4"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "متابعة العميل بعد الرفض",
+      "top_results": [
+        {
+          "handle": "#VictoryWithAsh | Khaled Mouhoubi | #ڤكتوري_وذ_أش",
+          "title": "لا تخسر العميل بعد الرفض: أبقِ الباب مفتوحاً لعودته لاحقاً",
+          "views": 206,
+          "url": "https://www.youtube.com/watch?v=SDUm1YTRyJA"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 183963,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "عبدالله العفيفي",
+          "title": "حالة الطلب للتمويل الشخصي",
+          "views": 104284,
+          "url": "https://www.youtube.com/watch?v=So8kMjfXJQY"
+        },
+        {
+          "handle": "Matt Easton",
+          "title": "كيفية التعامل مع الرفض في مبيعات B2B",
+          "views": 154,
+          "url": "https://www.youtube.com/watch?v=7atm26JvwFo"
+        },
+        {
+          "handle": "Mohamed Nady - محمد نادي",
+          "title": "Customer Changed Their Mind Suddenly? How to Professionally Handle Delivery Refusals",
+          "views": 276,
+          "url": "https://www.youtube.com/watch?v=JFBPuqaNsl4"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تتعامل مع اعتراض (🔥سعرك مرتفع) ، كيف تبيع أي شيء دون أن تخسر عملائك - ثابت حجازي",
+          "views": 123259,
+          "url": "https://www.youtube.com/watch?v=Ehm5PUs28s0"
+        },
+        {
+          "handle": "ENG-Amir Masni ERPNEXT Specialized",
+          "title": "التحديث الجديد لبيانات العميل والفاتورة لمعالجة رفض الفواتير من هيئة الزكاة (ZATCA) في ERPNext",
+          "views": 121,
+          "url": "https://www.youtube.com/watch?v=DYPz0QKK5iE"
+        },
+        {
+          "handle": "Growth Engine",
+          "title": "سر نجاح الـ Cold Call: إزاي تقنع العميل في مكالمة واحدة؟",
+          "views": 55616,
+          "url": "https://www.youtube.com/watch?v=xVy65-gbvUk"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "اعتراض السعر",
+      "top_results": [
+        {
+          "handle": "Abdelnasser Eldeeb",
+          "title": "كيف ترد على اعتراض العميل على السعر",
+          "views": 6681,
+          "url": "https://www.youtube.com/watch?v=AQgBvFKjlO0"
+        },
+        {
+          "handle": "Tamer Salah",
+          "title": "سعرك غالي ❗️٣ خطوات مهمة للرد على اعتراض العميل على السعر ❗️",
+          "views": 15333,
+          "url": "https://www.youtube.com/watch?v=AKXjcztkqFo"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تتعامل مع اعتراض (🔥سعرك مرتفع) ، كيف تبيع أي شيء دون أن تخسر عملائك - ثابت حجازي",
+          "views": 123259,
+          "url": "https://www.youtube.com/watch?v=Ehm5PUs28s0"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "الرد على الاعتراضات وفن البيع الناجح - ثابت حجازي",
+          "views": 36453,
+          "url": "https://www.youtube.com/watch?v=40YKhxVpzOw"
+        },
+        {
+          "handle": "محمود المصري",
+          "title": "كيف ترد على اعتراض السعر غالي 2021",
+          "views": 134818,
+          "url": "https://www.youtube.com/watch?v=W-xJ67OZbD0"
+        },
+        {
+          "handle": "Waseem Maged",
+          "title": "أقوى الطرق للرد على اعتراض العميل | السعر غالي | شرح الخطوات بالترتيب | وسيم ماجد",
+          "views": 5644,
+          "url": "https://www.youtube.com/watch?v=CdmW4ymXywY"
+        },
+        {
+          "handle": "المدرب: حسام علي",
+          "title": "🔥 أقوى 9 ردود ستراتيجية على اعتراض “سعرك غالي” لتحويله إلى صفقة ناجحة | أسرار فن البيع مع #حسام_علي",
+          "views": 10548,
+          "url": "https://www.youtube.com/watch?v=QnyLC6AKb00"
+        },
+        {
+          "handle": "المدرب: حسام علي",
+          "title": "الكلمة السحرية في رد الاعتراضات الحقيقية #المدرب_حسام_علي مشروعك الذكي مفتاحك للنجاح الشمولي",
+          "views": 12041,
+          "url": "https://www.youtube.com/watch?v=LS3DzWxiKhY"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "تدريب مبيعات",
+      "top_results": [
+        {
+          "handle": "دوباميكافين Dupamicaffeine",
+          "title": "الفرق بين التسويق و المبيعات: كيف تصنع تجربة عميل ناجحة؟ - دوباميكافين",
+          "views": 1122166,
+          "url": "https://www.youtube.com/watch?v=2n1yTL-BA1Q"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "مدير مبيعات ناجح - كيف تنمي فريق المبيعات وتحافظ عليه - ثابت حجازي",
+          "views": 165756,
+          "url": "https://www.youtube.com/watch?v=y3yq2hTN4Kk"
+        },
+        {
+          "handle": "El Zatoona - الزتونة",
+          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
+          "views": 330953,
+          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تتجاوز تحديات البيع🔥 l عشرة أخطاء لا يرتكبها اي بائع محترف | ثابت حجازي",
+          "views": 145504,
+          "url": "https://www.youtube.com/watch?v=QxRvjUsovvE"
+        },
+        {
+          "handle": "بــــراء الهنـــــدي",
+          "title": "The Art of Selling | فن البيع مع صلاح أبو المجد",
+          "views": 121486,
+          "url": "https://www.youtube.com/watch?v=VNVLLP8twnY"
+        },
+        {
+          "handle": "الترقية",
+          "title": "كيف تبيع أي شيء لأي إنسان: أسرار المبيعات من أعظم بائع في التاريخ",
+          "views": 1153818,
+          "url": "https://www.youtube.com/watch?v=-KcIZixbalc"
+        },
+        {
+          "handle": "Sarah Refai",
+          "title": "كيف مهارة البيع غيّرت حياتي",
+          "views": 200575,
+          "url": "https://www.youtube.com/watch?v=Bi2LlM26xb0"
+        },
+        {
+          "handle": "Andy Elliott",
+          "title": "دورة تدريبية متكاملة في المبيعات المباشرة (ابدأ ببيع أي شخص)",
+          "views": 213323,
+          "url": "https://www.youtube.com/watch?v=PVdvwT9bTBk"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "العميل قال سيبني أفكر مبيعات",
+      "top_results": [
+        {
+          "handle": "Brainstorm - عصف ذهني",
+          "title": "كيف تتعامل لو العميل قالك هفكر وأرجعك تاني ؟",
+          "views": 1300,
+          "url": "https://www.youtube.com/watch?v=R9INJX6SW7s"
+        },
+        {
+          "handle": "Tamer Salah",
+          "title": "سعرك غالي ❗️٣ خطوات مهمة للرد على اعتراض العميل على السعر ❗️",
+          "views": 15333,
+          "url": "https://www.youtube.com/watch?v=AKXjcztkqFo"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 183963,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تتعامل مع اعتراض (🔥سعرك مرتفع) ، كيف تبيع أي شيء دون أن تخسر عملائك - ثابت حجازي",
+          "views": 123259,
+          "url": "https://www.youtube.com/watch?v=Ehm5PUs28s0"
+        },
+        {
+          "handle": "AJ+ كبريت",
+          "title": "المُخبر الاقتصادي+ | كيف تبيع أي شيء لأي شخص؟",
+          "views": 2151560,
+          "url": "https://www.youtube.com/watch?v=ahxq9OBKpbU"
+        },
+        {
+          "handle": "الترقية",
+          "title": "كيف تبيع أي شيء لأي إنسان: أسرار المبيعات من أعظم بائع في التاريخ",
+          "views": 1153818,
+          "url": "https://www.youtube.com/watch?v=-KcIZixbalc"
+        },
+        {
+          "handle": "Abdelnasser Eldeeb",
+          "title": "ثلاثة كلمات تقنع الزبون بالشراء",
+          "views": 71594,
+          "url": "https://www.youtube.com/watch?v=F84NwYZ-JtE"
+        },
+        {
+          "handle": "Mohamed Sherif محمد شريف",
+          "title": "Top 10 strategies to respond to the phrase \"Your price is expensive\" - ​​the last one is very imp...",
+          "views": 544014,
+          "url": "https://www.youtube.com/watch?v=q2jOqZR1AXY"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "handle": "ثابت حجازي",
+      "platform": "youtube",
+      "latest_upload": "2026-11-19",
+      "recent": [
+        {
+          "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
+          "views": 6804,
+          "published": "2026-11-19",
+          "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ"
+        },
+        {
+          "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
+          "views": 36628,
+          "published": "2026-07-14",
+          "url": "https://www.youtube.com/watch?v=c2inBGVsG8A"
+        },
+        {
+          "title": "جلسة استشارية تسويقية مع خبراء التسويق",
+          "views": 9850,
+          "published": "2026-07-03",
+          "url": "https://www.youtube.com/watch?v=S1PodZiiZg0"
+        },
+        {
+          "title": "الدكتور ثابت حجازي Dr. Thabit Hejazi Live Stream",
+          "views": 0,
+          "published": "2026-06-30",
+          "url": "https://www.youtube.com/watch?v=maLibFrficY"
+        },
+        {
+          "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
+          "views": 7268,
+          "published": "2026-06-20",
+          "url": "https://www.youtube.com/watch?v=ebqjG7E9_so"
+        },
+        {
+          "title": "استراتيجيتك في وادٍ والتنفيذ في وادٍ آخر... كيف تردم الفجوة بينهما؟ | ثابت حجازي",
+          "views": 21975,
+          "published": "2026-05-02",
+          "url": "https://www.youtube.com/watch?v=T9sShsJxrAU"
+        }
+      ]
+    },
+    {
+      "handle": "وسيم ماجد",
+      "platform": "youtube",
+      "latest_upload": "2026-12-03",
+      "recent": [
+        {
+          "title": "ما الفرق بين الكوتشنج و الفيدباك ؟ |وسيم ماجد",
+          "views": 309,
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/Oad-myXneO4"
+        },
+        {
+          "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
+          "views": 245,
+          "published": "2026-11-21",
+          "url": "https://www.youtube.com/shorts/u6EBssYuiLw"
+        },
+        {
+          "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
+          "views": 413,
+          "published": "2026-11-12",
+          "url": "https://www.youtube.com/shorts/FJWuiXHNafk"
+        },
+        {
+          "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
+          "views": 100,
+          "published": "2026-11-07",
+          "url": "https://www.youtube.com/shorts/woFCb6QAF6I"
+        },
+        {
+          "title": "موظف ينجز المهام بسرعة، لكن أخطاءه كثيرة… كيف تتعامل معه؟ |وسيم ماجد",
+          "views": 151,
+          "published": "2026-10-28",
+          "url": "https://www.youtube.com/watch?v=OUXEscxps1A"
+        },
+        {
+          "title": "الموظف المعترض: كيف تتعامل معه بذكاء بدون ما تخسر الفريق؟| المدير الفعال |وسيم ماجد",
+          "views": 214,
+          "published": "2026-09-29",
+          "url": "https://www.youtube.com/watch?v=azBNE7cEbHY"
+        }
+      ]
+    },
+    {
+      "handle": "مصطفى نوارج",
+      "platform": "youtube",
+      "latest_upload": "2026-12-04",
+      "recent": [
+        {
+          "title": "تعمل خصم 50% ولا قطعة وعليها قطعة هديو؟",
+          "views": 1321,
+          "published": "2026-12-04",
+          "url": "https://www.youtube.com/shorts/w8S2E3xSfLg"
+        },
+        {
+          "title": "هل افتح مشروع تاني بنفس الأسم ولا بأسم جديد؟",
+          "views": 398,
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/52LTMcc4Z9c"
+        },
+        {
+          "title": "زيادة السعر زيادة طفيفة تزيد الأرباح زيادة عنيفة!",
+          "views": 189,
+          "published": "2026-12-02",
+          "url": "https://www.youtube.com/shorts/PAHmVWkHzQ4"
+        },
+        {
+          "title": "لو معاك 100 ألف جنيه تصرفهم أزاي؟",
+          "views": 460,
+          "published": "2026-11-30",
+          "url": "https://www.youtube.com/shorts/ZSNzbzcp02Q"
+        },
+        {
+          "title": "ازاي تحسن من مهارات الـAI؟",
+          "views": 1811,
+          "published": "2026-11-28",
+          "url": "https://www.youtube.com/shorts/LspckmfKoO4"
+        },
+        {
+          "title": "3 دروس تسويقية من شركة فريش!",
+          "views": 516,
+          "published": "2026-11-27",
+          "url": "https://www.youtube.com/shorts/uII2dw7w5LQ"
+        }
+      ]
+    }
+  ],
+  "comment_themes": [
+    {
+      "theme": "التعليقات كلها مدح تقريباً: مفيش ولا واحد بيحكي عن صفقة خسرها أو سؤال عن مشكلة حقيقية",
+      "count": 23,
+      "example": "مقطع ٥ دقائق أفادني وعلّمني أكثر من دورة ساعة كاملة، شكراً من القلب",
+      "source": "40 تعليق مقروء على فيديو ثابت حجازي «كيف تتعامل مع اعتراض سعرك مرتفع» (١٢٣٢٥٩ مشاهدة)، قرأتها ٢٠٢٦-١٢-٠٦"
+    },
+    {
+      "theme": "٨ من ٤٠ تعليق أسئلة عملية: السعر لما الشركة هي اللي بتحدده، إزاي أبدأ في المبيعات، إزاي أسوّق على فيسبوك، وإزاي أفرّق بين المنفعة والقيمة",
+      "count": 8,
+      "example": "البيع المباشر الأسعار تأتي من الشركة وليس نحن من نضع الأسعار ويقولون أسعار غالية، ما العمل في هذه الحالة؟",
+      "source": "نفس الـ٤٠ تعليق، ٢٠٢٦-١٢-٠٦"
+    },
+    {
+      "theme": "انقسام على السعر: ٣ تعليقات بتقول العميل بيدور على الجودة والقيمة ويدفع، و٢ بتقول السوق بقى بيدور على الأرخص ويتنازل عن الجودة",
+      "count": 5,
+      "example": "الظروف الاقتصادية الحالية تجبر العملاء على البحث عن السعر الأرخص مع التنازل عن بعض الجودة",
+      "source": "نفس الـ٤٠ تعليق، ٢٠٢٦-١٢-٠٦"
+    }
+  ],
+  "own": [
+    {
+      "ep": "EP001",
+      "views": 73,
+      "stayed_to_watch": "4.9%",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP002",
+      "views": 15,
+      "stayed_to_watch": "40.0%",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP003",
+      "views": 59,
+      "stayed_to_watch": "5.0%",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP004",
+      "views": 108,
+      "stayed_to_watch": "4.1%",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP005",
+      "views": 0,
+      "stayed_to_watch": "no data (Studio: Not enough data)",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP006",
+      "views": 0,
+      "stayed_to_watch": "no data (Studio: Not enough data)",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    },
+    {
+      "ep": "EP007",
+      "views": 1,
+      "stayed_to_watch": "100% on n=1, not usable",
+      "source": "YouTube Studio, read 2026-12-06 02:56 EET by the video pipeline agent"
+    }
+  ],
+  "market_facts": [
+    {
+      "claim": "كورس المبيعات ٢٤ ساعة عند MTMS معروض بـ ٤٩٩٩ جنيه بدل ٦٠٠٠، والعرض لحد ٣١/١٢/٢٠٢٦",
+      "number": "MTMS «احتراف المبيعات»: ٦٠٠٠ ← ٤٩٩٩ جنيه، ٢٤ ساعة تدريبية",
+      "source_url": "https://mtms.com.eg/index.php/professional-sales-course/",
+      "read_date": "2026-12-06"
+    },
+    {
+      "claim": "الأكاديميات الدولية بتسعّر الكورس الواحد أضعاف السوق المحلي",
+      "number": "Blue Ocean Academy: ٣٠٥٩٩ جنيه للكورس الواحد (ذاتي)، وشهادة Zoho المعتمدة ٩٢٠٠٠ جنيه (الأسعار وقت كتابة الصفحة، ٢٠٢٦-١٠-٢٧)",
+      "source_url": "https://www.blueoceanacademy.com/ar/sales-and-marketing-courses-egypt/",
+      "read_date": "2026-12-06"
+    },
+    {
+      "claim": "راتب مندوب المبيعات الأساسي في مصر محدود والعمولة هي الفرق",
+      "number": "مندوب/مستشار مبيعات ٧٠٠٠–١٥٠٠٠ جنيه أساسي، مشرف أو مدير حسابات ١٥٠٠٠–٣٠٠٠٠، مدير مبيعات ٣٥٠٠٠–٨٠٠٠٠، وخدمة عملاء ٧٠٠٠–١٤٠٠٠",
+      "source_url": "https://www.blueoceanacademy.com/ar/sales-and-marketing-courses-egypt/",
+      "read_date": "2026-12-06"
+    },
+    {
+      "claim": "برامج المبيعات بقت بتتباع بنظام «مقدم صغير + عمولة» بدل سعر كامل",
+      "number": "ID Academy «البياع الذكي»: ٤٩٥ جنيه للبدء، السعر الأساسي ١٤٩٥ جنيه، وعمولة ١٠٪ على المبيعات المؤهلة",
+      "source_url": "https://idacademyeg.com/lp/smart-seller-program/",
+      "read_date": "2026-12-06"
+    },
+    {
+      "claim": "كورسات المبيعات الفردية بتتخصم عليها نسب كبيرة عشان تتباع",
+      "number": "zmedcoach «مهارات البيع الشخصية»: ٣٠٠٠ ← ٩٠٠ جنيه",
+      "source_url": "https://zmedcoach.com/courses/personal-selling-skills-course/",
+      "read_date": "2026-12-06"
+    },
+    {
+      "claim": "سعر الدولار مقابل الجنيه يوم ٢٠٢٦-١٢-٠٦",
+      "number": "١ دولار ≈ ٥٣٫٩٢ جنيه (تحديث ٢٠٢٦-١٢-٠٦ ٠٠:٠٢ UTC)",
+      "source_url": "https://open.er-api.com/v6/latest/USD",
+      "read_date": "2026-12-06"
+    }
+  ]
+}
