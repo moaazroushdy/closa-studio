@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-13T05:45:00+02:00",
+  "collected_at": "2026-12-13T05:50:00+02:00",
   "collected_by": "signals agent (daily market signals)",
   "window_days": 7,
   "queries": [
@@ -487,243 +487,269 @@
   ],
   "own": [
     {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
       "scope": "channel",
       "metric": "views_28d",
       "label_ar": "مشاهدات ٢٨ يوم",
-      "value": 6200,
-      "display": "6.2K",
-      "rounded": true
+      "value": 7233,
+      "rounded": true,
+      "display": "7.2K"
     },
     {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
       "scope": "channel",
-      "metric": "engaged_views_28d",
-      "label_ar": "مشاهدات بمشاركة ٢٨ يوم",
-      "value": 2100,
-      "display": "2.1K",
-      "rounded": true
+      "metric": "watch_time_28d_h",
+      "label_ar": "وقت مشاهدة ٢٨ يوم (ساعة)",
+      "value": 12.3,
+      "rounded": false
     },
     {
       "window_start": null,
-      "window_end": "2026-12-11",
+      "window_end": "2026-12-13",
       "window_label": "آخر ٤٨ ساعة لحد وقت القراءة",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
       "scope": "channel",
       "metric": "views_48h",
       "label_ar": "مشاهدات آخر ٤٨ ساعة",
-      "value": 211,
+      "value": 5411,
       "rounded": false,
       "note": "فترة مختلفة عن نافذة ٢٨ يوم - متتقارنش بيها ولا تتقسم عليها"
     },
     {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "channel",
-      "metric": "stayed_to_watch_pct",
-      "label_ar": "نسبة اللي كمّلوا المشاهدة",
-      "value": 31.4,
-      "rounded": false
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "channel",
-      "metric": "swiped_away_pct",
-      "label_ar": "نسبة اللي عملوا swipe",
-      "value": 68.6,
-      "rounded": false
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "channel",
-      "metric": "likes_28d",
-      "label_ar": "لايكات ٢٨ يوم",
-      "value": 45,
-      "rounded": false
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
       "scope": "channel",
       "metric": "subscribers_gained_28d",
       "label_ar": "مشتركين جداد ٢٨ يوم",
-      "value": 5,
+      "value": 6,
       "rounded": false
     },
     {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
       "scope": "channel",
-      "metric": "total_subscribers",
+      "metric": "subscribers_total",
       "label_ar": "إجمالي المشتركين",
       "value": 6,
       "rounded": false
     },
     {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "channel",
-      "metric": "watch_time_28d_h",
-      "label_ar": "وقت مشاهدة ٢٨ يوم (ساعة)",
-      "value": 9.8,
-      "rounded": false
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
       "scope": "channel",
       "metric": "monthly_audience",
       "label_ar": "جمهور الشهر",
-      "value": 1900,
+      "value": 2400,
       "rounded": false
     },
     {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "channel",
-      "metric": "traffic",
-      "label_ar": "مصادر المشاهدة",
-      "value": {
-        "shorts_feed": 96.0,
-        "youtube_search": 2.4,
-        "direct_or_unknown": 0.8,
-        "external": 0.3,
-        "channel_pages": 0.1
-      },
-      "rounded": false,
-      "note": "نسب من إجمالي المشاهدات في نفس الفترة"
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "reading",
-      "reading": "96.0% من المشاهدة جاية من فيد الشورتس، 31.4% بس كمّلوا - المشكلة في أول ثانيتين، مش في الوصول.",
-      "basis": "traffic.shorts_feed=96.0, stayed_to_watch_pct=31.4",
-      "rounded": false,
-      "note": "استنتاج من الرقمين اللي فوق، مش قياس لوحده"
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "recent_video",
-      "title": "مش الفرق بينك وبين اللى نجح إنه أذكى منك.",
-      "views": 236,
-      "average_percentage_viewed": 40,
-      "likes": 2,
-      "video_window": "first 2 days 2 hours",
-      "rounded": false,
-      "note": "This is the separate strand (pSl4GqFLfKY), not an episode. It never enters EP totals."
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "short",
-      "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف",
-      "display": "1.2K",
-      "rounded": true,
-      "note": "أرقام Studio مقرّبة بالآلاف، مش قياس دقيق"
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "short",
-      "title": "إزاي تخلي الزبون يرجعلك بعد ما «يلف لفة»؟",
-      "display": "1.1K",
-      "rounded": true,
-      "note": "أرقام Studio مقرّبة بالآلاف، مش قياس دقيق"
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "short",
-      "title": "أول ثانية بتقول اسمك؟ العميل بيصنّفك بياع",
-      "display": "1.0K",
-      "rounded": true,
-      "note": "أرقام Studio مقرّبة بالآلاف، مش قياس دقيق"
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "short",
-      "title": "إزاي ترد على «سعرك غالي» من غير ما تنزل السعر",
-      "display": "442",
-      "rounded": false,
-      "note": "أرقام Studio مقرّبة بالآلاف، مش قياس دقيق"
-    },
-    {
-      "window_start": "2026-11-12",
-      "window_end": "2026-12-09",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-11T04:29:00+02:00",
-      "source": "YouTube Studio analytics, channel @ClosaEG, config-b, 28-day period",
-      "scope": "short",
-      "title": "الرقم مش موعد: السؤال الواحد اللي بيسيب ميعاد",
-      "display": "403",
-      "rounded": false,
-      "note": "أرقام Studio مقرّبة بالآلاف، مش قياس دقيق"
-    },
-    {
-      "scope": "reading",
-      "reading": "EP013 جايب أعلى نسبة لايكات على القناة: 16 لايك على 480 مشاهدة (3.33%)، مقابل 4 لايكات على 1211 مشاهدة لـEP008 (0.33%). وEP013 كمان نسبة استمرار 48.9% ومتوسط مشاهدة 48%، بينما EP008 نسبة الاستمرار 30.3% بس. يعني المشاهدات والاستمرار مش ماشيين مع بعض.",
-      "basis": "exact views and likes: EP013 16/480=3.33%, EP008 4/1211=0.33%; Studio stayed_to_watch EP013 48.9 / EP008 30.3; average viewed EP013 48 / EP008 34, read 2026-12-11 05:31",
-      "rounded": false,
+      "window_start": "2026-11-14",
       "window_end": "2026-12-11",
-      "read_at": "2026-12-11T05:31:00+02:00",
-      "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtuUG3O3niTJ68vSbeGsErw (15 newest, exact counts)",
-      "note": "ملاحظة بأرقامها، مش قاعدة: نقطة بيانات واحدة لكل فيديو، والحكم على الفورمات محتاج قراءات أكتر"
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "channel",
+      "metric": "new_viewers_pct",
+      "label_ar": "نسبة المشاهدة الجديدة %",
+      "value": 99,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "reading",
+      "reading": "5411 مشاهدة في آخر ٤٨ ساعة من أصل 7233 في ٢٨ يوم - يعني 75% من مشاهدات الشهر حصلت في آخر يومين.",
+      "basis": "views_48h=5411, views_28d=7233 (both exact in the read)",
+      "rounded": false,
+      "note": "حساب من رقمين في نفس القراءة، مش قياس لوحده"
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "video_28d",
+      "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف | كلوزا #Shorts",
+      "views": 1211,
+      "watch_time_h": 2.3,
+      "subscribers": 0,
+      "rounded": false,
+      "note": "من جدول Studio لآخر ٢٨ يوم؛ مش إجمالي عمر الفيديو، ومش مربوط برقم حلقة"
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "video_28d",
+      "title": "إزاي تخلي الزبون يرجعلك بعد ما «يلف لفة»؟ | كلوزا #Shorts",
+      "views": 1148,
+      "watch_time_h": 2.0,
+      "subscribers": 0,
+      "rounded": false,
+      "note": "من جدول Studio لآخر ٢٨ يوم؛ مش إجمالي عمر الفيديو، ومش مربوط برقم حلقة"
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "video_28d",
+      "title": "أول ثانية بتقول اسمك؟ العميل بيصنّفك بياع | كلوزا #Shorts",
+      "views": 1024,
+      "watch_time_h": 1.7,
+      "subscribers": 1,
+      "rounded": false,
+      "note": "من جدول Studio لآخر ٢٨ يوم؛ مش إجمالي عمر الفيديو، ومش مربوط برقم حلقة"
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "video_28d",
+      "title": "Ideas don't roll. Motion does.",
+      "views": 930,
+      "watch_time_h": 2.3,
+      "subscribers": 0,
+      "rounded": false,
+      "note": "من جدول Studio لآخر ٢٨ يوم؛ مش إجمالي عمر الفيديو، ومش مربوط برقم حلقة"
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "video_28d",
+      "title": "الرقم مش موعد: السؤال الواحد اللي بيسيب ميعاد | كلوزا #Shorts",
+      "views": 478,
+      "watch_time_h": 1.1,
+      "subscribers": 2,
+      "rounded": false,
+      "note": "من جدول Studio لآخر ٢٨ يوم؛ مش إجمالي عمر الفيديو، ومش مربوط برقم حلقة"
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-11",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "video_28d",
+      "title": "إزاي ترد على «سعرك غالي» من غير ما تنزل السعر | كلوزا #Shorts",
+      "views": 439,
+      "watch_time_h": 0.4,
+      "subscribers": 0,
+      "rounded": false,
+      "note": "من جدول Studio لآخر ٢٨ يوم؛ مش إجمالي عمر الفيديو، ومش مربوط برقم حلقة"
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-13",
+      "window_label": "لقطة وقت القراءة، مش نافذة ٢٨ يوم",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "live_post",
+      "video_id": "tc9Zqcc8Qd4",
+      "title": "مين اللي بيوصل للألماظ؟",
+      "status": "public",
+      "published": "2026-12-12T21:30:22+02:00",
+      "views_at_read": 1000,
+      "views_basis": "first 8h15m, Studio recent-video card",
+      "likes": 9,
+      "rounded": false,
+      "average_percentage_viewed": 64
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-13",
+      "window_label": "لقطة وقت القراءة، مش نافذة ٢٨ يوم",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "live_post",
+      "video_id": "kJf-c9og250",
+      "title": "مين اللي بيوصل للألماظ؟ (10 s fragment)",
+      "status": "unlisted",
+      "published": "2026-12-12T14:08:00+02:00",
+      "views_at_read": 3100,
+      "views_basis": "since uploaded",
+      "likes": 13,
+      "rounded": false,
+      "average_percentage_viewed": 64.5,
+      "unlisted": true,
+      "note": "Unlisted, so its traffic is not representative and it is not an episode."
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-13",
+      "window_label": "لقطة وقت القراءة، مش نافذة ٢٨ يوم",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "live_post",
+      "video_id": "wsME6qYBUoU",
+      "title": "بلاش تشرح المنتج قبل ما تسأل",
+      "status": "public",
+      "published": "2026-12-12T12:59:13+02:00",
+      "views_at_read": 287,
+      "views_basis": "since published",
+      "likes": 4,
+      "rounded": false,
+      "average_percentage_viewed": 17.8
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-13",
+      "window_label": "لقطة وقت القراءة، مش نافذة ٢٨ يوم",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "live_post",
+      "video_id": "yvE_d1HetSQ",
+      "title": "Ideas don't roll. Motion does.",
+      "status": "public",
+      "published": "2026-12-11T16:20:49+02:00",
+      "views_at_read": 930,
+      "views_basis": "28-day table",
+      "likes": null,
+      "rounded": false,
+      "average_note": "not read this pass: the engagement card for this post was not reached",
+      "note": "average percentage viewed not read this pass"
+    },
+    {
+      "window_start": "2026-11-14",
+      "window_end": "2026-12-13",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-13T05:46:00+02:00",
+      "source": "YouTube Studio, signed-in channel (analytics overview + content table)",
+      "scope": "reading",
+      "reading": "«مين اللي بيوصل للألماظ؟» بيمسك 64% متوسط مشاهدة على 1000 مشاهدة في first 8h15m, Studio recent-video card، بينما «بلاش تشرح المنتج قبل ما تسأل» بـ17.8% على 287 مشاهدة. نفس القناة ونفس اليومين، والفارق في الاستمرار مش في الوصول.",
+      "basis": "live_posts: tc9Zqcc8Qd4 1000 views / 64% avg; wsME6qYBUoU 287 views / 17.8% avg",
+      "rounded": false,
+      "note": "ملاحظة على بوستين، مش قاعدة — نقطة بيانات واحدة لكل واحد"
     },
     {
       "ep": "EP001",
@@ -744,7 +770,8 @@
       "missing": [
         "average_percentage_viewed"
       ],
-      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`"
+      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP002",
@@ -765,7 +792,8 @@
       "missing": [
         "average_percentage_viewed"
       ],
-      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`"
+      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP003",
@@ -786,7 +814,8 @@
       "missing": [
         "average_percentage_viewed"
       ],
-      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`"
+      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP004",
@@ -807,7 +836,8 @@
       "missing": [
         "average_percentage_viewed"
       ],
-      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`"
+      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP005",
@@ -828,7 +858,8 @@
         "average_percentage_viewed",
         "stayed_to_watch_pct"
       ],
-      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`"
+      "partial_note": "read is partial, do not compare or average it against complete rows; the missing field is named in `missing`",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP006",
@@ -845,7 +876,8 @@
       "average_percentage_viewed": 37,
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 42.0,
-      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP007",
@@ -862,7 +894,8 @@
       "average_percentage_viewed": 34,
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 46.8,
-      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP008",
@@ -879,7 +912,8 @@
       "average_percentage_viewed": 34,
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 30.3,
-      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP009",
@@ -896,7 +930,8 @@
       "average_percentage_viewed": 37,
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 26.3,
-      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP010",
@@ -913,7 +948,8 @@
       "average_percentage_viewed": 35,
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 15.0,
-      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP011",
@@ -930,7 +966,8 @@
       "average_percentage_viewed": 58,
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 26.9,
-      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP012",
@@ -947,7 +984,8 @@
       "average_percentage_viewed": 41,
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 18.5,
-      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP013",
@@ -964,7 +1002,8 @@
       "average_percentage_viewed": 48,
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 48.9,
-      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31"
+      "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "STRAND-01",
@@ -984,7 +1023,8 @@
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 22.9,
       "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
-      "cross_read": "Studio channel block read 236 views and 40% average at 04:20; the engagement tab read 233 views and 41% at 2026-12-11 05:31. Different read times, both exact."
+      "cross_read": "Studio channel block read 236 views and 40% average at 04:20; the engagement tab read 233 views and 41% at 2026-12-11 05:31. Different read times, both exact.",
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
     },
     {
       "ep": "EP014",
