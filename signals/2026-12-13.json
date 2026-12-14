@@ -683,7 +683,10 @@
       "views_basis": "first 8h15m, Studio recent-video card",
       "likes": 9,
       "rounded": false,
-      "average_percentage_viewed": 64
+      "average_percentage_viewed": 64,
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-13T05:46:00+02:00"
     },
     {
       "window_start": "2026-11-14",
@@ -702,7 +705,10 @@
       "rounded": false,
       "average_percentage_viewed": 64.5,
       "unlisted": true,
-      "note": "Unlisted, so its traffic is not representative and it is not an episode."
+      "note": "Unlisted, so its traffic is not representative and it is not an episode.",
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-13T05:46:00+02:00"
     },
     {
       "window_start": "2026-11-14",
@@ -719,7 +725,11 @@
       "views_basis": "since published",
       "likes": 4,
       "rounded": false,
-      "average_percentage_viewed": 17.8
+      "average_percentage_viewed": 17.8,
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, no basis field supplied; the stayed-to-watch reads for this video that day were 18.0% and 18.5%",
+      "unestablished": true,
+      "average_percentage_viewed_note": "not established as average percentage viewed: the relay gave the label without a basis and the number sits on top of the day's stayed figures, so it is probably a stayed figure mislabelled. Do not read it as average percentage viewed",
+      "average_percentage_viewed_read_at": "2026-12-13T05:46:00+02:00"
     },
     {
       "window_start": "2026-11-14",
@@ -877,7 +887,10 @@
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 42.0,
       "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
-      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from",
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-11T05:31:00+02:00"
     },
     {
       "ep": "EP007",
@@ -895,7 +908,10 @@
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 46.8,
       "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
-      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from",
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-11T05:31:00+02:00"
     },
     {
       "ep": "EP008",
@@ -913,7 +929,10 @@
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 30.3,
       "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
-      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from",
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-11T05:31:00+02:00"
     },
     {
       "ep": "EP009",
@@ -931,7 +950,10 @@
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 26.3,
       "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
-      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from",
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-11T05:31:00+02:00"
     },
     {
       "ep": "EP010",
@@ -949,7 +971,10 @@
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 15.0,
       "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
-      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from",
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-11T05:31:00+02:00"
     },
     {
       "ep": "EP011",
@@ -967,7 +992,10 @@
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 26.9,
       "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
-      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from",
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-11T05:31:00+02:00"
     },
     {
       "ep": "EP012",
@@ -985,7 +1013,10 @@
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 18.5,
       "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
-      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from",
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-11T05:31:00+02:00"
     },
     {
       "ep": "EP013",
@@ -1003,7 +1034,10 @@
       "average_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "stayed_to_watch_pct": 48.9,
       "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
-      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from",
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-11T05:31:00+02:00"
     },
     {
       "ep": "STRAND-01",
@@ -1024,7 +1058,10 @@
       "stayed_to_watch_pct": 22.9,
       "stayed_source": "Studio Engagement tab, since published, read 2026-12-11 05:31",
       "cross_read": "Studio channel block read 236 views and 40% average at 04:20; the engagement tab read 233 views and 41% at 2026-12-11 05:31. Different read times, both exact.",
-      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from"
+      "stale_note": "not refreshed this pass: the morning Studio relay has no per-episode block, so this row keeps the read it came from",
+      "average_percentage_viewed_basis": "relay live_posts[].average_percentage_viewed, label as supplied by the relay",
+      "average_percentage_viewed_note": "label taken from the relay without a separate basis field",
+      "average_percentage_viewed_read_at": "2026-12-11T05:31:00+02:00"
     },
     {
       "ep": "EP014",
