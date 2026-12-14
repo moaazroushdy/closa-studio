@@ -20,6 +20,14 @@
 
 The editor needs the exact voice start, the stem boundaries and the bed level per window.
 
+## Emotional voice storytelling (2026-12-14, mandatory)
+`skills/emotional-voice-storytelling/SKILL.md` — the voice reacts with
+feeling while telling the story: emotion-arc mapping per beat,
+character-emotion description while speaking (inner state, body, breath,
+pace, pitch, volume, pauses, emphasis), a voice-direction sheet per film,
+brain-immersion mechanics and 7/7 QC. No audio artifact is signed without
+its voice-direction sheet and declared emotion arc (one peak, real contrast).
+
 ## Signed, not draft
 
 Signed when the voice is intelligible with the text off, the loudness is measured on the delivered file, no window is bed-only, and every boundary is in the manifest.
