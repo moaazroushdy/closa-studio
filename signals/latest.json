@@ -631,7 +631,11 @@
       "watch_time_h": 5.8,
       "subscribers": 1,
       "average_percentage_viewed": 148.9,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "unestablished": true,
+      "average_percentage_viewed_note": "above 100 cannot be an average percentage viewed, so this number is not established as that metric - do not read it as one"
     },
     {
       "window_start": "2026-11-15",
@@ -649,7 +653,9 @@
       "watch_time_h": 4.4,
       "subscribers": 0,
       "average_percentage_viewed": 64.7,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -667,7 +673,9 @@
       "watch_time_h": 2.8,
       "subscribers": 1,
       "average_percentage_viewed": 64.3,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -685,7 +693,9 @@
       "watch_time_h": 2.3,
       "subscribers": 0,
       "average_percentage_viewed": 35.4,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -703,7 +713,9 @@
       "watch_time_h": 2.0,
       "subscribers": 0,
       "average_percentage_viewed": 34.6,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -721,7 +733,9 @@
       "watch_time_h": 1.7,
       "subscribers": 1,
       "average_percentage_viewed": 38.0,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -739,7 +753,9 @@
       "watch_time_h": 1.1,
       "subscribers": 2,
       "average_percentage_viewed": 48.4,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -757,7 +773,9 @@
       "watch_time_h": 0.9,
       "subscribers": 2,
       "average_percentage_viewed": 72.6,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -775,7 +793,9 @@
       "watch_time_h": 0.4,
       "subscribers": 0,
       "average_percentage_viewed": 37.4,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -793,7 +813,9 @@
       "watch_time_h": 0.3,
       "subscribers": 0,
       "average_percentage_viewed": 40.7,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -811,7 +833,9 @@
       "watch_time_h": 0.3,
       "subscribers": 0,
       "average_percentage_viewed": 44.1,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -829,7 +853,9 @@
       "watch_time_h": 0.2,
       "subscribers": 0,
       "average_percentage_viewed": 41.5,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -847,7 +873,9 @@
       "watch_time_h": 0.2,
       "subscribers": 0,
       "average_percentage_viewed": 38.6,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -865,7 +893,9 @@
       "watch_time_h": 0.1,
       "subscribers": 0,
       "average_percentage_viewed": 35.6,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -883,7 +913,9 @@
       "watch_time_h": 0.0,
       "subscribers": 0,
       "average_percentage_viewed": 59.3,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -901,7 +933,9 @@
       "watch_time_h": 0.0,
       "subscribers": 0,
       "average_percentage_viewed": 40.6,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -919,7 +953,9 @@
       "watch_time_h": 0.0,
       "subscribers": 0,
       "average_percentage_viewed": 42.1,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -937,7 +973,9 @@
       "watch_time_h": 0.0,
       "subscribers": 0,
       "average_percentage_viewed": 40.9,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": "2026-11-15",
@@ -955,7 +993,9 @@
       "watch_time_h": 0.0,
       "subscribers": 0,
       "average_percentage_viewed": 24.1,
-      "rounded": false
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
+      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
     },
     {
       "window_start": null,
@@ -1000,7 +1040,9 @@
       "episode_total_excluded": true,
       "uploaded_date": "2026-12-12",
       "note": "Unlisted. Exclude from public episode totals.",
-      "rounded": false
+      "rounded": false,
+      "unestablished": true,
+      "average_percentage_viewed_note": "above 100 cannot be an average percentage viewed, so this number is not established as that metric - do not read it as one"
     },
     {
       "window_start": null,
