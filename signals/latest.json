@@ -1,329 +1,329 @@
 {
-  "collected_at": "2026-12-14T05:50:00+02:00",
+  "collected_at": "2026-12-15T05:45:00+02:00",
   "collected_by": "signals agent (daily market signals)",
   "window_days": 7,
   "queries": [
     {
       "platform": "youtube",
-      "query": "أصحاب المصلحة في قرار الشراء",
+      "query": "العميل بيقول لازم أستشير مديري",
       "top_results": [
         {
-          "handle": "تطوير الحقائب التدريبية",
-          "title": "تحليل وتحديد أصحاب المصالح",
-          "views": 66,
-          "url": "https://www.youtube.com/watch?v=vKwWFYkKhwk"
+          "handle": "روتانا خليجية",
+          "title": "مسلسل شباب البومب 10 - الحلقه الرابعة والعشرون \" العميل أولا \" 4K",
+          "views": 24026728,
+          "url": "https://www.youtube.com/watch?v=V1EHSDrhcno"
         },
-        {
-          "handle": "bandr alhdethe",
-          "title": "محاضرة ٧ PMP v6",
-          "views": 1830,
-          "url": "https://www.youtube.com/watch?v=3uZL7djlwYk"
-        },
-        {
-          "handle": "Doroob",
-          "title": "│ إدارة المشتريات وأصحاب مصلحة المشروع#جلسة_تدريبية",
-          "views": 91334,
-          "url": "https://www.youtube.com/watch?v=Ib3_FLlDWNY"
-        },
-        {
-          "handle": "المجلة الادارية",
-          "title": "18 - الادارة الاستراتيجية :   استراتيجيات التشكيلة ( الاندماج - الشراء - المشروعات المشتركة )",
-          "views": 217,
-          "url": "https://www.youtube.com/watch?v=oFOriioUXnM"
-        },
-        {
-          "handle": "يحدث في مصر",
-          "title": "المستشار القانوني أحمد فوزي :التصالح يكون من أي صاحب مصلحة فى العقار",
-          "views": 611,
-          "url": "https://www.youtube.com/watch?v=suxwqXHrNCo"
-        },
-        {
-          "handle": "Milestone Training Center",
-          "title": "Make-or-Buy Analysis | 1Min PMP",
-          "views": 359,
-          "url": "https://www.youtube.com/watch?v=IT8Je3UNU1o"
-        },
-        {
-          "handle": "The Procurement Coach",
-          "title": "1.4.1 · Defining Stakeholders Explained | CIPS L4M1",
-          "views": 3,
-          "url": "https://www.youtube.com/watch?v=Nlui9Jx67UY"
-        },
-        {
-          "handle": "Dr. Ahmed Hassan",
-          "title": "Ch. 11 - 11.6 Implement Risk Responses & 11.7 Monitor Risks",
-          "views": 477,
-          "url": "https://www.youtube.com/watch?v=T61yMnWNcnw"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "العميل بياخد رأي حد تاني قبل ما يشتري",
-      "top_results": [
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
           "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
-          "views": 185863,
+          "views": 186118,
           "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
         },
         {
-          "handle": "الشيخ مصطفى العدوي",
-          "title": "Is it Permissible to Accept Tips and Commissions from Clients Without the Company's Knowledge? - ...",
-          "views": 9830,
-          "url": "https://www.youtube.com/watch?v=-Txniu68CDk"
+          "handle": "سوق العمل",
+          "title": "لكل مدير جديد هاقولك علي 7 نصايح و تريكات هتفرق معاك في سنة اولي ادارة #سوق_العمل #نصائح #عمل #tips",
+          "views": 246992,
+          "url": "https://www.youtube.com/watch?v=3g0ADss8cdQ"
         },
         {
-          "handle": "العلامة الدكتور صالح الفوزان",
-          "title": "1669 - حكم أخذ عمولة مقابل جلب الزبون للبائع - الشيخ صالح الفوزان",
-          "views": 274588,
-          "url": "https://www.youtube.com/watch?v=bXdQpnNWykM"
+          "handle": "Ahmed Ramadan",
+          "title": "Build AI Project Manager Agent with N8n: Gmail, WhatsApp & Airtable إنشاء مدير مشاريع ذكي باستخدام",
+          "views": 20643,
+          "url": "https://www.youtube.com/watch?v=_q393vY8VXM"
         },
         {
-          "handle": "Alresalah",
-          "title": "حكم من اشترى سلعة لغيره بثمن أقل من السعر المعروف وأخذ فارق الثمن لنفسه.. مع الشيخ د. سعد الخثلان",
-          "views": 107414,
-          "url": "https://www.youtube.com/watch?v=Jdsvw_mfT-k"
+          "handle": "Mostafa Attia",
+          "title": "The Confidentiality Dilemma in Corporate Coaching",
+          "views": 83,
+          "url": "https://www.youtube.com/watch?v=QliBv7WOJWQ"
         },
         {
-          "handle": "قناة الندى الفضائية",
-          "title": "هل يجوز للشخص شراء سلعة بالتقسيط ثم بيعها نقدًا لشخص آخر ؟ | الشيخ مصطفى العدوي",
-          "views": 92750,
-          "url": "https://www.youtube.com/watch?v=K32slLtWX8M"
+          "handle": "MoviesRoom 🍿",
+          "title": "عميل سري سابق بيحارب اخطر عصابات في العالم علشان ينتقم لبنته ويحاول يرجعها تاني ملخص مسلسل",
+          "views": 1249882,
+          "url": "https://www.youtube.com/watch?v=1hH5iSZ38mw"
+        },
+        {
+          "handle": "شباب البومب",
+          "title": "مسلسل شباب البومب 10 حلقة - العميل أولا",
+          "views": 1133747,
+          "url": "https://www.youtube.com/watch?v=sVEhCEIsGv4"
+        },
+        {
+          "handle": "soso _alemdar",
+          "title": "مراد علمدار يضرب العميل الامريكي مشهد من الجزء السادس",
+          "views": 380022,
+          "url": "https://www.youtube.com/watch?v=7KoVNkQlio0"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "البيع لفريق مش لشخص واحد",
+      "top_results": [
+        {
+          "handle": "El Zatoona - الزتونة",
+          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
+          "views": 335616,
+          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
+        },
+        {
+          "handle": "دوباميكافين Dupamicaffeine",
+          "title": "الفرق بين التسويق و المبيعات: كيف تصنع تجربة عميل ناجحة؟ - دوباميكافين",
+          "views": 1140684,
+          "url": "https://www.youtube.com/watch?v=2n1yTL-BA1Q"
+        },
+        {
+          "handle": "سوق العمل",
+          "title": "لكل مدير جديد هاقولك علي 7 نصايح و تريكات هتفرق معاك في سنة اولي ادارة #سوق_العمل #نصائح #عمل #tips",
+          "views": 246992,
+          "url": "https://www.youtube.com/watch?v=3g0ADss8cdQ"
+        },
+        {
+          "handle": "Saed Younes",
+          "title": "سر الإقناع الفوري | طريقة سحرية لتقنع أي شخص بما تريد وإغواء الآخرين",
+          "views": 478736,
+          "url": "https://www.youtube.com/watch?v=AeoN_22EYLg"
+        },
+        {
+          "handle": "الذكاء الاصطناعي مع سامر حداد",
+          "title": "دليلك لتحديثات كلود ديسكتوب في ٤٤ دقيقة | مشاريع ووكلاء وتطبيقات",
+          "views": 8103,
+          "url": "https://www.youtube.com/watch?v=kLbl_R-Q3SI"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 186118,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "فارس | Faris",
+          "title": "اشتريت منتجات ممنوعة من البيع ( ايفون يستخدم للعرض !!)",
+          "views": 3010438,
+          "url": "https://www.youtube.com/watch?v=K-Foy5EQ7IE"
+        },
+        {
+          "handle": "GTalks",
+          "title": "قصة ٥٩ أحمد طارق - جزء ١ | البداية من الصفر بتاعي بداية من غير حجج",
+          "views": 1756453,
+          "url": "https://www.youtube.com/watch?v=Izdf8guwjFs"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "إزاي تتعامل مع أكثر من طرف في الصفقة",
+      "top_results": [
+        {
+          "handle": "Matt Easton",
+          "title": "كيفية إبرام الصفقات مع العديد من صناع القرار",
+          "views": 81,
+          "url": "https://www.youtube.com/watch?v=c6k4zepHUS8"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "الرد على الاعتراضات وفن البيع الناجح - ثابت حجازي",
+          "views": 37074,
+          "url": "https://www.youtube.com/watch?v=40YKhxVpzOw"
+        },
+        {
+          "handle": "El Zatoona - الزتونة",
+          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
+          "views": 335616,
+          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
+        },
+        {
+          "handle": "أسرار المال",
+          "title": "كيف تقنع الزبون بالشراء : 5 أسرار تجعلك بائعًا ساحراً",
+          "views": 2043028,
+          "url": "https://www.youtube.com/watch?v=qqYvFgc23Oc"
+        },
+        {
+          "handle": "د.محمد الخالدي | Dr.Mohammed Alkhaldi",
+          "title": "#جسور | خمس قواعد للإقناع الخارق                                               المستشار محمد الخالدي",
+          "views": 354226,
+          "url": "https://www.youtube.com/watch?v=qG1CN_Agw7U"
         },
         {
           "handle": "Dr. Othman Alkamees - الشيخ الدكتور عثمان الخميس",
-          "title": "413 - حكم شراء سلعة وبيعها بنفس السوق بسعر أعلى - عثمان الخميس",
-          "views": 108226,
-          "url": "https://www.youtube.com/watch?v=0ZrxuYpLuYU"
+          "title": "نصيحة لكل من يدخل في تجارة مع شريك الشيخ د.عثمان الخميس",
+          "views": 181715,
+          "url": "https://www.youtube.com/watch?v=1t_5rAigTKI"
         },
         {
-          "handle": "أ.د خالد المصلح",
-          "title": "أخذ زيادة على سعر السلعة يختلف حكمه حسب حالة المعاملة (بيع السلعة بأعلى من سعر قيمتها)",
-          "views": 27481,
-          "url": "https://www.youtube.com/watch?v=3aoUjaDevK0"
+          "handle": "Abdelnasser Eldeeb",
+          "title": "كيفية اقناع العميل عبر الهاتف",
+          "views": 152302,
+          "url": "https://www.youtube.com/watch?v=r75v-UZSSig"
         },
         {
-          "handle": "قناة الندى الفضائية",
-          "title": "شخص طلب مني شيء اشتريه له فاشتريتها بسعر ارخص فهل يجوز لي أن اعطيها بسعر السوق",
-          "views": 52586,
-          "url": "https://www.youtube.com/watch?v=qGVwJvNWjbU"
+          "handle": "Matt Leighton",
+          "title": "ما هو التمثيل المزدوج في العقارات؟ ولماذا يجب عليك ألا تستعين بوكيل تمثيل مزدوج أبداً",
+          "views": 2023,
+          "url": "https://www.youtube.com/watch?v=7mKGaOmOYKw"
         }
       ]
     },
     {
       "platform": "youtube",
-      "query": "مين بيعترض على الصفقة جوه الشركة",
+      "query": "الاعتراض على السعر من أكثر من طرف",
       "top_results": [
         {
-          "handle": "صفقة B2B",
-          "title": "7 اعتراضات هتسمعهم في كل صفقة B2B والرد على كل واحد",
-          "views": 5,
-          "url": "https://www.youtube.com/watch?v=l9KcXlNbJXg"
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "الرد على الاعتراضات وفن البيع الناجح - ثابت حجازي",
+          "views": 37074,
+          "url": "https://www.youtube.com/watch?v=40YKhxVpzOw"
         },
         {
-          "handle": "Shark Tank Egypt",
-          "title": "ما كل واحد براحته! الشاركس بيتخانقوا على ال deal. | شارك تانك مصر",
-          "views": 100806,
-          "url": "https://www.youtube.com/watch?v=F1NkHp237TY"
+          "handle": "مجموعة صالح المقبل للمحاماة",
+          "title": "الاعتراض على تقدير نجم للحادث",
+          "views": 40754,
+          "url": "https://www.youtube.com/watch?v=CqbzbjTiq80"
         },
         {
-          "handle": "KFOR Oklahoma's News 4",
-          "title": "مشرعون ينقلون احتجاجاتهم على الموافقة على صفقة OG&E مع Google إلى المحكمة العليا في أوكلاهوما",
-          "views": 5755,
-          "url": "https://www.youtube.com/watch?v=Jwucxelcz9Q"
+          "handle": "فتاوى وأذكار",
+          "title": "ما حكم رفع السعر بعد الاتفاق على بيع سلعة بسعر محدد ثم الاعتذار؟ 💸🤔 فتوى الشيخ مصطفى العدوي ⚖️",
+          "views": 587,
+          "url": "https://www.youtube.com/watch?v=QVBujEi2K1I"
         },
         {
-          "handle": "شاهد لتعرف",
-          "title": "Saudi towers \"ignited once again\" and the Houthis target the British fleet... in Bab el-Mandeb!!",
-          "views": 114319,
-          "url": "https://www.youtube.com/watch?v=A9xa1sYgWUg"
+          "handle": "Management Courses - Mike Clayton",
+          "title": "معالجة الاعتراضات على البيع [عملية البيع الجزء 7 من 9]",
+          "views": 728,
+          "url": "https://www.youtube.com/watch?v=S6JFm46Gfso"
         },
         {
-          "handle": "قرش | قصص الأموال الكبرى",
-          "title": "جوردن كان عايز أديداس… وجزمته بقت بـ7 مليار",
-          "views": 20,
-          "url": "https://www.youtube.com/watch?v=8IgFNZMcCjE"
+          "handle": "Alresalah",
+          "title": "عند البيع والشراء.. هل يأثم من يتراجع عن الاتفاق؟- الشيخ د. سعد الخثلان #يستفتونك",
+          "views": 50807,
+          "url": "https://www.youtube.com/watch?v=g5DhEHuVhMQ"
         },
         {
-          "handle": "CBC Egypt",
-          "title": "الاستثمار الأكبر منذ بداية الموسم.. الـ SHARKS قدموا له عروض استثمار لكن هو كان ليه رأي تاني",
-          "views": 2592993,
-          "url": "https://www.youtube.com/watch?v=ScyYbiIYZss"
+          "handle": "‫اخبار التربية والتعليم _ Education News‬‎",
+          "title": "عاجل🔥الان انفتح الاعتراض توضيح بالتفصيل اشلون تقدمون اعتراض طلاب ٢٠٢٦ سادس اعدادي",
+          "views": 14617,
+          "url": "https://www.youtube.com/watch?v=TZy_HycmMU8"
         },
         {
-          "handle": "77 Motors",
-          "title": "حظر السيارات الصينية اصطدم بحائط مسدود.. ومرسيدس هي السبب!",
-          "views": 116,
-          "url": "https://www.youtube.com/watch?v=Jcz5ZOKBsIs"
+          "handle": "شركة إبراهيم المهيزع للمحاماة",
+          "title": "أفضل طريقة لنقض تقرير الخبير |",
+          "views": 9089,
+          "url": "https://www.youtube.com/watch?v=fmblT3ioLjc"
         },
         {
-          "handle": "الصفقة",
-          "title": "Omar Talaat Moustafa: Heir to the Empire or its New Architect?",
-          "views": 3740,
-          "url": "https://www.youtube.com/watch?v=hcNS1hYlwEE"
+          "handle": "Steve Richards",
+          "title": "Presenting the Numbers and Handling the Market Adjustment Price Objection - with Full Transparency",
+          "views": 302,
+          "url": "https://www.youtube.com/watch?v=olCtGjpOSDc"
         }
       ]
     },
     {
       "platform": "youtube",
-      "query": "مشتريات الشركات إزاي بتاخد قرارها",
+      "query": "إزاي تعرف ميزانية العميل قبل العرض",
       "top_results": [
         {
-          "handle": "Hossam Gadallah - حسام جادالله",
-          "title": "شرح كامل لإدارة المشتريات procurement خطوة بخطوة",
-          "views": 13777,
-          "url": "https://www.youtube.com/watch?v=sZvUGjoUyJg"
+          "handle": "Alresalah",
+          "title": "#تواصل_الرسالة | أحرص على معرفة ميزانية العميل قبل قبول مشاريع التصميم الداخلي - أمجاد السعيدان",
+          "views": 95,
+          "url": "https://www.youtube.com/watch?v=oD6Y4Ze1TGo"
         },
         {
-          "handle": "Ismail Nassar",
-          "title": "المشتريات - ازاي تتعامل الموردين",
-          "views": 15126,
-          "url": "https://www.youtube.com/watch?v=TzilZgmilH8"
+          "handle": "The Futur and Chris Do",
+          "title": "كيف تجعل العميل يكشف عن ميزانيته الحقيقية",
+          "views": 146844,
+          "url": "https://www.youtube.com/watch?v=t_Zqh7EflhI"
         },
         {
-          "handle": "Supply Chain بالعربي | Khaled Ramadan",
-          "title": "Procurement #07 Purchasing Committee لجنة المشتريات",
-          "views": 60,
-          "url": "https://www.youtube.com/watch?v=ym2OGjFFzKQ"
+          "handle": "AMS للمحاسبة و الضرائب",
+          "title": "ازاي تقفل ميزانية أي شركة؟",
+          "views": 71381,
+          "url": "https://www.youtube.com/watch?v=ADsRgowu8b8"
         },
         {
-          "handle": "Teradix",
-          "title": "كيف تنجح في أول 90 يوم كمدير لإدارة المشتريات | أدهم سالم | Procurement Lounge",
-          "views": 11193,
-          "url": "https://www.youtube.com/watch?v=ABAyUaEcFss"
+          "handle": "Ayman Rabiie | Marketing Growth Consultant",
+          "title": "كيف تحدد الميزانية الاعلانية بشكل صحيح؟",
+          "views": 24761,
+          "url": "https://www.youtube.com/watch?v=SabokMcG4AU"
         },
         {
-          "handle": "Ismail Nassar",
-          "title": "تفاصيل ومهام موظف المشتريات Procurement Specialist",
-          "views": 76263,
-          "url": "https://www.youtube.com/watch?v=cgIVpEveGPo"
+          "handle": "Evan Carmichael",
+          "title": "القاعدة رقم 1: الأغنياء يعرفون ما يغفل عنه معظم الناس | روبرت كيوساكي",
+          "views": 69082,
+          "url": "https://www.youtube.com/watch?v=K0xf3UYCtos"
         },
         {
-          "handle": "رحلتي",
-          "title": "مقابلة موظف مشتريات",
-          "views": 34927,
-          "url": "https://www.youtube.com/watch?v=YB9QZW36SUE"
+          "handle": "Mo al-Hakeem |  محمد الحكيم",
+          "title": "كيف تسعّر خدماتك بالقيمة | مثال عملي لعرض سعر احترافي",
+          "views": 3969,
+          "url": "https://www.youtube.com/watch?v=P6K3Ne5XaGQ"
         },
         {
-          "handle": "Mostafa Hoseiny - مصطفي حسيني",
-          "title": "كورس إدارة المشتريات من الصفر إلي الإحتراف - الحلقة 11",
-          "views": 274,
-          "url": "https://www.youtube.com/watch?v=If7__GTg-KQ"
+          "handle": "إسلام | ورقة وقلم",
+          "title": "أساسيات التسويق (2/7): إزاي تحدد ميزانية إعلانك؟",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=WeBZeGbDtPg"
         },
         {
-          "handle": "عمارة",
-          "title": "#عمارة #نصائح #مهندسين #مشتريات #procurement #engineers",
-          "views": 130,
-          "url": "https://www.youtube.com/watch?v=L8BKfu9a7dw"
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "لا تبدأ البيع قبل أن تقرر السعر الصحيح ! - أهم ما يجب معرفته عن التسعير -  ثابت حجازي",
+          "views": 304919,
+          "url": "https://www.youtube.com/watch?v=JaFyEMh44gQ"
         }
       ]
     },
     {
       "platform": "youtube",
-      "query": "إزاي تكسب الشامبيون في الصفقة",
+      "query": "الزيارة التانية للعميل",
       "top_results": [
         {
-          "handle": "علاء أيمن ALaa Ayman",
-          "title": "تعليم التداول كامل على الموبايل 📱 فقط",
-          "views": 167438,
-          "url": "https://www.youtube.com/watch?v=vxM-udNmSwA"
+          "handle": "Dealing",
+          "title": "أول ٣٠ ثانية في زيارة العميل: تبدأ إزاي صح؟ | نصايح مبيعات ٤",
+          "views": 15,
+          "url": "https://www.youtube.com/watch?v=qYq4uaN45pc"
         },
         {
-          "handle": "Khaled Dego Tube",
-          "title": "شرح Division Rivals و FUT Champions في FC26 | ازاي تتأهل وتجيب أفضل جوائز ؟ 🔥",
-          "views": 6511,
-          "url": "https://www.youtube.com/watch?v=r7gjw2TGbPw"
+          "handle": "مهارات المبيعات كأسلوب حياة",
+          "title": "Sales skills visit customers حلمي الدينه زيارة  العميل",
+          "views": 96,
+          "url": "https://www.youtube.com/watch?v=1JvEqsklMxU"
         },
         {
-          "handle": "GAMING CORNER",
-          "title": "🔥 The best champions to learn: OTP or MAIN, to easily climb the ranks 🔥 and build your own career...",
-          "views": 35923,
-          "url": "https://www.youtube.com/watch?v=VNhfIxamOLg"
+          "handle": "منصة نوادينا",
+          "title": "كيف تتأكد إن زيارة العميل نشطة",
+          "views": 4,
+          "url": "https://www.youtube.com/watch?v=dwdlJOU0oXE"
         },
         {
-          "handle": "Mr Zar3a",
-          "title": "قيمت كل تشامبيونات البوت لين في اللعبة⚡🔥 | League of legends Tier List",
-          "views": 7249,
-          "url": "https://www.youtube.com/watch?v=OUET5AZyNRg"
+          "handle": "بارتنرز للتدريب",
+          "title": "زيارة المندوب للعميل",
+          "views": 285,
+          "url": "https://www.youtube.com/watch?v=oKGLTFXMxBQ"
         },
         {
-          "handle": "Ahmed A R X",
-          "title": "How to get a guaranteed Showtime player for free? 😱 eFootball 2027",
-          "views": 35507,
-          "url": "https://www.youtube.com/watch?v=TF5aXnzADGc"
+          "handle": "Origen Realty",
+          "title": "كيف غيرت نظرة ثانية كل شيء لعميلنا السيد آر. كيه. تانيجا | The Oryza: قصص الثقة",
+          "views": 57677,
+          "url": "https://www.youtube.com/watch?v=echx4_dzVNE"
         },
         {
-          "handle": "We11y l وائل",
-          "title": "كابوس الصفر #4 - أول فوت من الصفر = أول 0-15؟ (الحظ انفجججررر) 🤯🔥 / FC27",
-          "views": 322470,
-          "url": "https://www.youtube.com/watch?v=Z3YhrAEWFuU"
+          "handle": "المطور السوداني",
+          "title": "اهم الاخطاء التي يقع فيها مندوب المبيعات عند زيارة العميل",
+          "views": 9926,
+          "url": "https://www.youtube.com/watch?v=3Fc3KGwqLfc"
         },
         {
-          "handle": "PS Tricks",
-          "title": "🚛طريقه فتح جميع الشخصيات والسيارات والعجلات لعبه كراش سيارات على PS4 المعدل 🚐Crash Team Racing 🚐",
-          "views": 84442,
-          "url": "https://www.youtube.com/watch?v=r1yJoQoUWM8"
+          "handle": "LEAP Academy",
+          "title": "Secrets of the sales call: How to make your first call to the client",
+          "views": 60923,
+          "url": "https://www.youtube.com/watch?v=4xcTvFfwj4I"
         },
         {
-          "handle": "X-Game Freak",
-          "title": "Act 7.4.6 Kang Boss fight | Easiest solo | Best counter (cheat code) | Marvels Contest of Champions",
-          "views": 72919,
-          "url": "https://www.youtube.com/watch?v=c2QV2zm-qdA"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "البيع للمدير المالي CFO",
-      "top_results": [
-        {
-          "handle": "البوصلة - مع الاستشاري أنور جنبي",
-          "title": "كيف تقنع المدير المالي (CFO) بصفقاتك؟ | بودكاست جنبيات",
-          "views": 138,
-          "url": "https://www.youtube.com/watch?v=_xQ9yrUvbWY"
-        },
-        {
-          "handle": "محاسبة أونلاين",
-          "title": "How to Become a CFO | From Accountant to Financial Manager - Lecture 1",
-          "views": 2663,
-          "url": "https://www.youtube.com/watch?v=Nm0Dj1X0RyA"
-        },
-        {
-          "handle": "أكاديمية الذكاء الأصطناعى للتعليم - AI EDUCATION",
-          "title": "كيف تقنع المدير المالي (CFO) بميزانية التسويق؟ | المحركات الثلاثة للقيمة المالية 📈",
-          "views": 18,
-          "url": "https://www.youtube.com/watch?v=UPuSnjG-7RY"
-        },
-        {
-          "handle": "MONTE TALKS",
-          "title": "الـ CFO مش مجرد أرقام.. إزاي القرارات المالية بتصنع نجاح الشركات؟ 📊 | أحمد علام | MONTE TALKS EP.02",
-          "views": 352,
-          "url": "https://www.youtube.com/watch?v=5P69Rv62VTc"
-        },
-        {
-          "handle": "The Financial Controller",
-          "title": "المدير المالي، يوم في حياة رئيس القسم المالي",
-          "views": 122632,
-          "url": "https://www.youtube.com/watch?v=Lgq8WXXNRps"
-        },
-        {
-          "handle": "Kenaz - كِنـــاز",
-          "title": "كيف يقود المدير المالي الشركات الناشئة والناضجة ؟ | أ. يوسف سالم | بودكاست كِنـــاز",
-          "views": 29896,
-          "url": "https://www.youtube.com/watch?v=4hnV_hbPNkc"
-        },
-        {
-          "handle": "إذاعة مختلف",
-          "title": "أسرار المدير المالي لشركة بـ 25 مليار: هكذا تبيع القصة للمستثمرين | بودكاست بترولي",
-          "views": 16316,
-          "url": "https://www.youtube.com/watch?v=CGtoeNQm1n4"
-        },
-        {
-          "handle": "طريقك من محاسب لمدير مالي - Assem Mostafa",
-          "title": "How to Create a Professional Monthly Financial Report",
-          "views": 33664,
-          "url": "https://www.youtube.com/watch?v=hUZVmeN5yOc"
+          "handle": "dr mohamed Talha",
+          "title": "فن البيع المستوى الاول - زيارة العميل",
+          "views": 63,
+          "url": "https://www.youtube.com/watch?v=OJurUfqqRAg"
         }
       ]
     }
@@ -336,19 +336,19 @@
       "recent": [
         {
           "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
-          "views": 7084,
+          "views": 7131,
           "published": "2026-11-19",
           "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ"
         },
         {
           "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
-          "views": 37661,
+          "views": 37824,
           "published": "2026-07-14",
           "url": "https://www.youtube.com/watch?v=c2inBGVsG8A"
         },
         {
           "title": "جلسة استشارية تسويقية مع خبراء التسويق",
-          "views": 9924,
+          "views": 9925,
           "published": "2026-07-03",
           "url": "https://www.youtube.com/watch?v=S1PodZiiZg0"
         },
@@ -360,13 +360,13 @@
         },
         {
           "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
-          "views": 7300,
+          "views": 7302,
           "published": "2026-06-20",
           "url": "https://www.youtube.com/watch?v=ebqjG7E9_so"
         },
         {
           "title": "استراتيجيتك في وادٍ والتنفيذ في وادٍ آخر... كيف تردم الفجوة بينهما؟ | ثابت حجازي",
-          "views": 22122,
+          "views": 22134,
           "published": "2026-05-02",
           "url": "https://www.youtube.com/watch?v=T9sShsJxrAU"
         }
@@ -422,25 +422,25 @@
       "recent": [
         {
           "title": "#مصطفى_نوارج #حواديت_تسويقية #بيع #تسويق",
-          "views": 99,
+          "views": 216,
           "published": "2026-12-13",
           "url": "https://www.youtube.com/shorts/uh7LJtxlQIs"
         },
         {
           "title": "العروض والإعلانات والمبيعات الفورية!",
-          "views": 121,
+          "views": 137,
           "published": "2026-12-12",
           "url": "https://www.youtube.com/shorts/-TZuXjc3mQs"
         },
         {
           "title": "التسويق والفكرة المبدعة!!",
-          "views": 556,
+          "views": 557,
           "published": "2026-12-09",
           "url": "https://www.youtube.com/shorts/7Sdnl9QHLdY"
         },
         {
           "title": "البائع الناجح هو اللي بيسمع كتير!",
-          "views": 1387,
+          "views": 1396,
           "published": "2026-12-08",
           "url": "https://www.youtube.com/shorts/XyFpfsUZ2RQ"
         },
@@ -452,7 +452,7 @@
         },
         {
           "title": "تعمل خصم 50% ولا قطعة وعليها قطعة هديو؟",
-          "views": 2022,
+          "views": 2029,
           "published": "2026-12-04",
           "url": "https://www.youtube.com/shorts/w8S2E3xSfLg"
         }
@@ -461,166 +461,192 @@
   ],
   "comment_themes": [
     {
-      "theme": "٣ من ٩ تعليق بيطلبوا سلايدات الشرح أو الماتيريال نفسه — طلب عملي متكرر مش مدح",
-      "count": 3,
-      "example": "مرحبا ممكن ملف الشرح بوربوينت ؟",
-      "source": "٩ تعليقات مقروءة على «شرح كامل لإدارة المشتريات procurement خطوة بخطوة» (١٣٧٧٧ مشاهدة)، قرأتها ٢٠٢٦-١٢-١٤"
+      "theme": "٤ من ٥٨ قالوا إنهم هيبدأوا يسألوا عن الميزانية بدري بعد الفيديو — اعتراف بإنهم كانوا بيخبوا ورا الإيميلات",
+      "count": 4,
+      "example": "I used to hide behind emails when talking about price. Definitely going to try bringing up the budget earlier on calls now.",
+      "source": "٥٨ تعليق مقروء على «How To Get A Client To Reveal Their Real Budget» (١٤٦٨٤٤ مشاهدة) — فيديو بالإنجليزي لجمهور عالمي مش مصري، قرأته ٢٠٢٦-١٢-١٥"
     },
     {
-      "theme": "٢ من ٩ بيسألوا إزاي يدخلوا مجال المشتريات أو إزاي يتكلموا مع مدير المشتريات — سؤال البائع جوه فيديو عن جانب المشتري",
-      "count": 2,
-      "example": "شكرا جزيلا استاذ مجال عملي استيراد وتصدير ممكن نصيحة كيف اتقن مهارة التواصل مع مدير المشتريات سواء اذا كان هناك كورسات بهذا المجال او غيره متخصص",
-      "source": "نفس الـ٩ تعليقات، ٢٠٢٦-١٢-١٤"
+      "theme": "٤ من ٥٨ شايفين الأسلوب ضغط وتلاعب وممكن يخسّر العميل بدل ما يكسبه",
+      "count": 4,
+      "example": "bruh, gaslight 101... the tech is downsizing your client aggressively so the get mad and tell you the truth, it may stick to people with no idea to project the confidence but its really abrasive",
+      "source": "نفس الـ٥٨ تعليق، ٢٠٢٦-١٢-١٥"
+    },
+    {
+      "theme": "٤ من ٥٨ بيحكوا قاعدتهم الخاصة اللي بيستخدموها في شغلهم بدل ما ياخدوا الأسلوب زي ما هو",
+      "count": 4,
+      "example": "As a contractor, I first ask if the potential client has a certain amount of money set aside to do the project, then if they have a design already or not",
+      "source": "نفس الـ٥٨ تعليق، ٢٠٢٦-١٢-١٥"
     }
   ],
   "own": [
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
       "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "scope": "channel",
       "metric": "views_28d",
       "label_ar": "مشاهدات ٢٨ يوم",
-      "value": 12098,
+      "value": 16610,
       "rounded": false,
-      "display": "12,098"
+      "display": "16,610"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
       "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "scope": "channel",
       "metric": "watch_time_28d_h",
       "label_ar": "وقت المشاهدة ٢٨ يوم (ساعة)",
-      "value": 23.3,
+      "value": 36.7,
       "rounded": false
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
       "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "scope": "channel",
       "metric": "subscribers_gained_28d",
       "label_ar": "صافي المشتركين ٢٨ يوم",
-      "value": 7,
-      "rounded": false
-    },
-    {
-      "window_start": null,
-      "window_end": "2026-12-14",
-      "window_label": "At read time",
-      "read_at": "2026-12-14T05:11:35+02:00",
-      "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_overview",
-      "scope": "channel",
-      "metric": "total_subscribers",
-      "label_ar": "إجمالي المشتركين",
       "value": 14,
       "rounded": false
     },
     {
-      "window_start": "2026-12-12",
-      "window_end": "2026-12-14",
+      "window_start": null,
+      "window_end": "2026-12-15",
+      "window_label": "At read time",
+      "read_at": "2026-12-15T05:11:25+02:00",
+      "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_overview",
+      "scope": "channel",
+      "metric": "total_subscribers",
+      "label_ar": "إجمالي المشتركين",
+      "value": 15,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-12-13",
+      "window_end": "2026-12-15",
       "window_label": "Rolling 48 hours through read time",
-      "read_at": "2026-12-14T05:11:35+02:00",
+      "read_at": "2026-12-15T05:11:25+02:00",
       "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_overview",
       "scope": "channel",
       "metric": "views_48h",
       "label_ar": "مشاهدات آخر ٤٨ ساعة",
-      "value": 9360,
+      "value": 6152,
       "rounded": false
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:11:35+02:00",
+      "read_at": "2026-12-15T05:11:25+02:00",
       "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_overview",
       "scope": "channel",
       "metric": "monthly_audience",
       "label_ar": "الجمهور الشهري",
-      "value": 4300,
+      "value": 6500,
       "rounded": true,
-      "display": "4.3K"
+      "display": "6.5K"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:11:35+02:00",
+      "read_at": "2026-12-15T05:11:25+02:00",
       "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content",
       "scope": "channel",
       "metric": "engaged_views_28d",
       "label_ar": "مشاهدات بمشاركة ٢٨ يوم",
-      "value": 4500,
+      "value": 6900,
       "rounded": true,
-      "display": "4.5K"
+      "display": "6.9K"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:11:35+02:00",
+      "read_at": "2026-12-15T05:11:25+02:00",
       "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content",
       "scope": "channel",
       "metric": "likes_28d",
       "label_ar": "إعجابات ٢٨ يوم",
-      "value": 94,
+      "value": 136,
       "rounded": false
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days, Shorts",
-      "read_at": "2026-12-14T05:11:35+02:00",
+      "read_at": "2026-12-15T05:11:25+02:00",
       "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content",
       "scope": "channel",
       "metric": "stayed_to_watch_pct",
       "label_ar": "نسبة اللي كمّلوا المشاهدة",
-      "value": 41.4,
+      "value": 46.0,
       "rounded": false
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days, Shorts",
-      "read_at": "2026-12-14T05:11:35+02:00",
+      "read_at": "2026-12-15T05:11:25+02:00",
       "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content",
       "scope": "channel",
       "metric": "swiped_away_pct",
       "label_ar": "نسبة اللي عدّوا الفيديو",
-      "value": 58.6,
+      "value": 54.0,
       "rounded": false
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days, Shorts views, visible sources",
-      "read_at": "2026-12-14T05:11:35+02:00",
+      "read_at": "2026-12-15T05:11:25+02:00",
       "source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content",
       "scope": "channel",
       "metric": "traffic",
       "label_ar": "مصادر مشاهدات الشورتس",
       "value": {
-        "shorts_feed": 96.8,
-        "youtube_search": 2.1,
-        "direct_or_unknown": 0.5,
-        "channel_pages": 0.2,
-        "other_youtube_features": 0.2
+        "shorts_feed": 97.0,
+        "youtube_search": 2.2,
+        "direct_or_unknown": 0.3,
+        "channel_pages": 0.1,
+        "other_youtube_features": 0.1
       },
       "rounded": false
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
+      "scope": "short",
+      "video_id": "tc9Zqcc8Qd4",
+      "title": "مين اللي بيوصل للألماظ؟",
+      "duration_display": "0:33",
+      "status": "public",
+      "episode_total_excluded": true,
+      "views": 3664,
+      "watch_time_h": 13.0,
+      "subscribers": 1,
+      "average_percentage_viewed": 65.8,
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
+    },
+    {
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "kJf-c9og250",
       "title": "مين اللي بيوصل للألماظ؟",
@@ -632,57 +658,57 @@
       "subscribers": 1,
       "average_percentage_viewed": 148.9,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "unestablished": true,
       "average_percentage_viewed_note": "above 100 cannot be an average percentage viewed, so this number is not established as that metric - do not read it as one"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
-      "scope": "short",
-      "video_id": "tc9Zqcc8Qd4",
-      "title": "مين اللي بيوصل للألماظ؟",
-      "duration_display": "0:33",
-      "status": "public",
-      "episode_total_excluded": true,
-      "views": 1280,
-      "watch_time_h": 4.4,
-      "subscribers": 0,
-      "average_percentage_viewed": 64.7,
-      "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
-    },
-    {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "yvE_d1HetSQ",
       "title": "Ideas don't roll. Motion does.",
       "duration_display": "0:26",
       "status": "public",
       "episode_total_excluded": true,
-      "views": 1074,
+      "views": 1075,
       "watch_time_h": 2.8,
       "subscribers": 1,
       "average_percentage_viewed": 64.3,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
+      "scope": "short",
+      "video_id": "rufUiVior2w",
+      "title": "بلاش تبيع للشخص الغلط.. وقتك بيروح",
+      "duration_display": "0:31",
+      "status": "public",
+      "episode_total_excluded": false,
+      "views": 1250,
+      "watch_time_h": 2.5,
+      "subscribers": 5,
+      "average_percentage_viewed": 41.8,
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
+    },
+    {
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "3xHj4YjFp9c",
       "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف | كلوزا #Shorts",
@@ -694,15 +720,35 @@
       "subscribers": 0,
       "average_percentage_viewed": 35.4,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
+      "scope": "short",
+      "video_id": "DJDCk28WkTg",
+      "title": "بلاش تقول «كلمني لما تقرر».. العميل مش هيرجع",
+      "duration_display": "0:33",
+      "status": "public",
+      "episode_total_excluded": false,
+      "views": 852,
+      "watch_time_h": 2.2,
+      "subscribers": 3,
+      "average_percentage_viewed": 52.8,
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
+    },
+    {
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "eG2NHNgZU3I",
       "title": "إزاي تخلي الزبون يرجعلك بعد ما «يلف لفة»؟ | كلوزا #Shorts",
@@ -714,15 +760,15 @@
       "subscribers": 0,
       "average_percentage_viewed": 34.6,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "j-Za9xmuVXQ",
       "title": "أول ثانية بتقول اسمك؟ العميل بيصنّفك بياع | كلوزا #Shorts",
@@ -734,15 +780,15 @@
       "subscribers": 1,
       "average_percentage_viewed": 38.0,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "bkFb6si43Rk",
       "title": "الرقم مش موعد: السؤال الواحد اللي بيسيب ميعاد | كلوزا #Shorts",
@@ -754,15 +800,15 @@
       "subscribers": 2,
       "average_percentage_viewed": 48.4,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "Gq0oYuDN3F8",
       "title": "الرقم مش موعد: السؤال الواحد اللي بيسيب ميعاد | كلوزا #Shorts",
@@ -774,15 +820,15 @@
       "subscribers": 2,
       "average_percentage_viewed": 72.6,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "5YPaA4aFU-s",
       "title": "إزاي ترد على «سعرك غالي» من غير ما تنزل السعر | كلوزا #Shorts",
@@ -794,15 +840,35 @@
       "subscribers": 0,
       "average_percentage_viewed": 37.4,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
+      "scope": "short",
+      "video_id": "wsME6qYBUoU",
+      "title": "بلاش تشرح المنتج قبل ما تسأل",
+      "duration_display": "0:32",
+      "status": "public",
+      "episode_total_excluded": false,
+      "views": 313,
+      "watch_time_h": 0.3,
+      "subscribers": 0,
+      "average_percentage_viewed": 42.7,
+      "rounded": false,
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
+    },
+    {
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "pSl4GqFLfKY",
       "title": "مش الفرق بينك وبين اللى نجح إنه أذكى منك.",
@@ -814,35 +880,15 @@
       "subscribers": 0,
       "average_percentage_viewed": 40.7,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
-      "scope": "short",
-      "video_id": "wsME6qYBUoU",
-      "title": "بلاش تشرح المنتج قبل ما تسأل",
-      "duration_display": "0:32",
-      "status": "public",
-      "episode_total_excluded": false,
-      "views": 288,
-      "watch_time_h": 0.3,
-      "subscribers": 0,
-      "average_percentage_viewed": 44.1,
-      "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
-    },
-    {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "W_YUfOwDpww",
       "title": "سيبلي رقمك وأنا هكلمك: الغلطة اللي بتضيع الصفقة",
@@ -854,15 +900,15 @@
       "subscribers": 0,
       "average_percentage_viewed": 41.5,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "GyGr8aircDc",
       "title": "إزاي تعرف إن العميل جاهز يشتري من غير ما تسأله؟ | كلوزا #Shorts",
@@ -874,15 +920,15 @@
       "subscribers": 0,
       "average_percentage_viewed": 38.6,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "I7Bg6cGORtU",
       "title": "الرد الصح لما العميل يسأل عن السعر على واتساب | كلوزا #Shorts",
@@ -894,15 +940,15 @@
       "subscribers": 0,
       "average_percentage_viewed": 35.6,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "P5S8t1etA5c",
       "title": "التعامل مع اعتراض \"غالي\" في المبيعات: متنزلش السعر قبل ما تعمل كده | كلوزا #Shorts",
@@ -914,15 +960,15 @@
       "subscribers": 0,
       "average_percentage_viewed": 59.3,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "XdfebL0vsGg",
       "title": "العميل قال \"هفكر\"؟ إزاي ترد من غير ما تخسر الصفقة | فن البيع بالمصري #Shorts",
@@ -934,15 +980,15 @@
       "subscribers": 0,
       "average_percentage_viewed": 40.6,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "LWs3CGk6xmg",
       "title": "أنت بياع بجد ولا مجرد كاشير؟",
@@ -954,15 +1000,15 @@
       "subscribers": 0,
       "average_percentage_viewed": 42.1,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "ShpIcn0mfrY",
       "title": "اتعلم تقفّل صفقتك في ٤٥ ثانية | كلوزا #Shorts",
@@ -974,15 +1020,15 @@
       "subscribers": 0,
       "average_percentage_viewed": 40.9,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-14T05:12:05+02:00",
-      "source": "Studio 28-day content table, read 2026-12-14T05:12:05+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio 28-day content table, read 2026-12-15T05:11:26+02:00",
       "scope": "short",
       "video_id": "HBX52dw6g_4",
       "title": "فن البيع في مصر: أول ٥ دقايق في الاجتماع بتقفل الصفقة | كلوزا #Shorts",
@@ -994,25 +1040,47 @@
       "subscribers": 0,
       "average_percentage_viewed": 24.1,
       "rounded": false,
-      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-15..2026-12-12",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00"
+      "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
+      "scope": "live_post",
+      "video_id": "td3ChagDJ9M",
+      "title": "عجلة مربعة ولا عجلة مدورة؟",
+      "status": "public",
+      "views": 1178,
+      "views_rounded": false,
+      "views_basis": "Studio Content table, not 28-day window",
+      "average_percentage_viewed": 84,
+      "average_percentage_viewed_basis": "Recent video performance: first 15h 45m; video retention curve not ready",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:25+02:00",
+      "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_overview",
+      "duration_display": "0:17",
+      "episode_total_excluded": true,
+      "published_date": "2026-12-14",
+      "rounded": false
+    },
+    {
+      "window_start": null,
+      "window_end": "2026-12-15",
+      "window_label": "Studio Content view count at read time",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "tc9Zqcc8Qd4",
       "title": "مين اللي بيوصل للألماظ؟",
       "status": "public",
-      "views": 3661,
+      "views": 3665,
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
-      "average_percentage_viewed": 64.0,
+      "average_percentage_viewed": 65.0,
       "average_percentage_viewed_basis": "Since published, retention card",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:46+02:00",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:38+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/video/tc9Zqcc8Qd4/analytics/hub_engagement",
       "duration_display": "0:33",
       "episode_total_excluded": true,
@@ -1021,10 +1089,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "kJf-c9og250",
       "title": "مين اللي بيوصل للألماظ؟",
@@ -1033,8 +1101,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 148.9,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:11",
       "episode_total_excluded": true,
@@ -1046,20 +1114,20 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "yvE_d1HetSQ",
       "title": "Ideas don't roll. Motion does.",
       "status": "public",
-      "views": 1073,
+      "views": 1072,
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 64.0,
       "average_percentage_viewed_basis": "Since published, retention card",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:46+02:00",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:39+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/video/yvE_d1HetSQ/analytics/hub_engagement",
       "duration_display": "0:26",
       "episode_total_excluded": true,
@@ -1068,10 +1136,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "pSl4GqFLfKY",
       "title": "مش الفرق بينك وبين اللى نجح إنه أذكى منك.",
@@ -1080,8 +1148,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 40.7,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:43",
       "episode_total_excluded": true,
@@ -1090,10 +1158,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "Gq0oYuDN3F8",
       "title": "الرقم مش موعد: السؤال الواحد اللي بيسيب ميعاد | كلوزا #Shorts",
@@ -1102,8 +1170,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 72.6,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:31",
       "episode_total_excluded": true,
@@ -1113,32 +1181,32 @@
     },
     {
       "scope": "reading",
-      "reading": "96.8% من المشاهدة جاية من فيد الشورتس، 41.4% بس كمّلوا - المشكلة في أول ثانيتين، مش في الوصول.",
-      "basis": "traffic.shorts_feed=96.8, stayed_to_watch_pct=41.4",
+      "reading": "97.0% من المشاهدة جاية من فيد الشورتس، 46.0% بس كمّلوا - المشكلة في أول ثانيتين، مش في الوصول.",
+      "basis": "traffic.shorts_feed=97.0, stayed_to_watch_pct=46.0",
       "rounded": false,
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
-      "read_at": "2026-12-14T05:12:46+02:00",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
+      "read_at": "2026-12-15T05:11:39+02:00",
       "source": "Closa own-channel relay",
       "note": "استنتاج من الرقمين اللي فوق، مش قياس لوحده"
     },
     {
       "scope": "reading",
-      "reading": "9360 مشاهدة في آخر ٤٨ ساعة من أصل 12098 في ٢٨ يوم - يعني 77% من مشاهدات الشهر في آخر يومين.",
-      "basis": "views_48h=9360, views_28d=12098 (both exact in the read)",
+      "reading": "6152 مشاهدة في آخر ٤٨ ساعة من أصل 16610 في ٢٨ يوم - يعني 37% من مشاهدات الشهر في آخر يومين.",
+      "basis": "views_48h=6152, views_28d=16610 (both exact in the read)",
       "rounded": false,
-      "window_start": "2026-11-15",
-      "window_end": "2026-12-12",
-      "read_at": "2026-12-14T05:12:46+02:00",
+      "window_start": "2026-11-16",
+      "window_end": "2026-12-13",
+      "read_at": "2026-12-15T05:11:39+02:00",
       "source": "Closa own-channel relay",
       "note": "حساب من رقمين في نفس القراءة، مش قياس لوحده"
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "HBX52dw6g_4",
       "title": "فن البيع في مصر: أول ٥ دقايق في الاجتماع بتقفل الصفقة | كلوزا #Shorts",
@@ -1147,8 +1215,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 24.1,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:31",
       "episode_total_excluded": false,
@@ -1158,10 +1226,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "P5S8t1etA5c",
       "title": "التعامل مع اعتراض \"غالي\" في المبيعات: متنزلش السعر قبل ما تعمل كده | كلوزا #Shorts",
@@ -1170,8 +1238,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 59.3,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:30",
       "episode_total_excluded": false,
@@ -1181,10 +1249,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "ShpIcn0mfrY",
       "title": "اتعلم تقفّل صفقتك في ٤٥ ثانية | كلوزا #Shorts",
@@ -1193,8 +1261,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 40.9,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:47",
       "episode_total_excluded": false,
@@ -1204,10 +1272,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "XdfebL0vsGg",
       "title": "العميل قال \"هفكر\"؟ إزاي ترد من غير ما تخسر الصفقة | فن البيع بالمصري #Shorts",
@@ -1216,8 +1284,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 40.6,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:28",
       "episode_total_excluded": false,
@@ -1227,10 +1295,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "5YPaA4aFU-s",
       "title": "إزاي ترد على «سعرك غالي» من غير ما تنزل السعر | كلوزا #Shorts",
@@ -1239,8 +1307,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 37.4,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:28",
       "episode_total_excluded": false,
@@ -1250,10 +1318,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "j-Za9xmuVXQ",
       "title": "أول ثانية بتقول اسمك؟ العميل بيصنّفك بياع | كلوزا #Shorts",
@@ -1262,8 +1330,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 38.0,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:29",
       "episode_total_excluded": false,
@@ -1273,10 +1341,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "eG2NHNgZU3I",
       "title": "إزاي تخلي الزبون يرجعلك بعد ما «يلف لفة»؟ | كلوزا #Shorts",
@@ -1285,8 +1353,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 34.6,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:31",
       "episode_total_excluded": false,
@@ -1296,10 +1364,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "3xHj4YjFp9c",
       "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف | كلوزا #Shorts",
@@ -1308,8 +1376,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 35.4,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:45",
       "episode_total_excluded": false,
@@ -1319,10 +1387,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "GyGr8aircDc",
       "title": "إزاي تعرف إن العميل جاهز يشتري من غير ما تسأله؟ | كلوزا #Shorts",
@@ -1331,8 +1399,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 38.6,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:30",
       "episode_total_excluded": false,
@@ -1342,20 +1410,20 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "I7Bg6cGORtU",
       "title": "الرد الصح لما العميل يسأل عن السعر على واتساب | كلوزا #Shorts",
       "status": "public",
-      "views": 158,
+      "views": 160,
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 35.6,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:28",
       "episode_total_excluded": false,
@@ -1365,10 +1433,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "LWs3CGk6xmg",
       "title": "أنت بياع بجد ولا مجرد كاشير؟",
@@ -1377,8 +1445,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 42.1,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:30",
       "episode_total_excluded": false,
@@ -1388,10 +1456,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "W_YUfOwDpww",
       "title": "سيبلي رقمك وأنا هكلمك: الغلطة اللي بتضيع الصفقة",
@@ -1400,8 +1468,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 41.5,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:31",
       "episode_total_excluded": false,
@@ -1411,10 +1479,10 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "bkFb6si43Rk",
       "title": "الرقم مش موعد: السؤال الواحد اللي بيسيب ميعاد | كلوزا #Shorts",
@@ -1423,8 +1491,8 @@
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
       "average_percentage_viewed": 48.4,
-      "average_percentage_viewed_basis": "Last 28 days through Dec 12 (Studio cutoff)",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:05+02:00",
+      "average_percentage_viewed_basis": "Last 28 days through Dec 13 (Studio cutoff)",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_content/explore?entity_type=CHANNEL&entity_id=UCtuUG3O3niTJ68vSbeGsErw&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=AVERAGE_WATCH_PERCENTAGE&granularity=DAY&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC",
       "duration_display": "0:31",
       "episode_total_excluded": false,
@@ -1434,20 +1502,20 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "wsME6qYBUoU",
       "title": "بلاش تشرح المنتج قبل ما تسأل",
       "status": "public",
-      "views": 313,
+      "views": 314,
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
-      "average_percentage_viewed": 44.0,
+      "average_percentage_viewed": 42.0,
       "average_percentage_viewed_basis": "Since published, retention card",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:46+02:00",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:38+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/video/wsME6qYBUoU/analytics/hub_engagement",
       "duration_display": "0:32",
       "episode_total_excluded": false,
@@ -1457,20 +1525,20 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "DJDCk28WkTg",
       "title": "بلاش تقول «كلمني لما تقرر».. العميل مش هيرجع",
       "status": "public",
-      "views": 789,
+      "views": 916,
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
-      "average_percentage_viewed": null,
-      "average_percentage_viewed_basis": "Since published, audience retention not ready",
-      "average_percentage_viewed_read_at": "2026-12-14T05:12:45+02:00",
+      "average_percentage_viewed": 52.0,
+      "average_percentage_viewed_basis": "Since published, retention card",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:38+02:00",
       "average_percentage_viewed_source": "https://studio.youtube.com/video/DJDCk28WkTg/analytics/hub_engagement",
       "duration_display": "0:33",
       "episode_total_excluded": false,
@@ -1480,21 +1548,21 @@
     },
     {
       "window_start": null,
-      "window_end": "2026-12-14",
+      "window_end": "2026-12-15",
       "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-14T05:12:39+02:00",
-      "source": "Studio Content list, read 2026-12-14T05:12:39+02:00",
+      "read_at": "2026-12-15T05:11:26+02:00",
+      "source": "Studio Content list, read 2026-12-15T05:11:26+02:00",
       "scope": "live_post",
       "video_id": "rufUiVior2w",
       "title": "بلاش تبيع للشخص الغلط.. وقتك بيروح",
       "status": "public",
-      "views": 1248,
+      "views": 1254,
       "views_rounded": false,
       "views_basis": "Studio Content table, not 28-day window",
-      "average_percentage_viewed": 41,
-      "average_percentage_viewed_basis": "Recent video performance, first 11h 9m",
-      "average_percentage_viewed_read_at": "2026-12-14T05:11:35+02:00",
-      "average_percentage_viewed_source": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_overview",
+      "average_percentage_viewed": 41.0,
+      "average_percentage_viewed_basis": "Since published, retention card",
+      "average_percentage_viewed_read_at": "2026-12-15T05:11:39+02:00",
+      "average_percentage_viewed_source": "https://studio.youtube.com/video/rufUiVior2w/analytics/hub_engagement",
       "duration_display": "0:31",
       "episode_total_excluded": false,
       "published_date": "2026-12-13",
@@ -1504,34 +1572,28 @@
   ],
   "market_facts": [
     {
-      "claim": "APEX أول مرة أقرأ شروط الاسترداد والإلغاء بالتفصيل — أهم من السعر نفسه لأي حد بيقارن تدريب",
-      "number": "البرنامج ١٢٩٠٠ جنيه، ٨ أيام يوم واحد أسبوعيًا × ٥ ساعات = ٤٠ ساعة، و٣ جلسات فردية ٣٠ دقيقة لكل متدرب؛ استرداد كامل خلال أول ٤ أيام تدريب للجولات العامة؛ إلغاء قبل ٧ أيام كامل، وبعد كده ٨٠٪ و٢٠٪ محتجزة",
-      "source_url": "https://apexbusinessltd.com/masterclass-ar",
-      "read_date": "2026-12-14"
-    },
-    {
-      "claim": "سعر الدولار زي ما هو — المزوّد لسه منشورش تحديث النهاردة وقت القراءة",
-      "number": "١ دولار = ٥٤٫٢٤٢١٩٤ جنيه، وده نفس رقم قراءة ٢٠٢٦-١٢-١٣؛ آخر تحديث منشور من المزوّد ٢٠٢٦-١٢-١٣ ٠٠:٠٢ UTC، يعني مفيش تحديث جديد النهاردة لحد ٠٥:٤٣",
+      "claim": "الجنيه قوي شوية مقابل الدولار بعد ٤ أيام صعود",
+      "number": "١ دولار = ٥٤٫٠٩١٨٤٢ جنيه (تحديث المزوّد ٢٠٢٦-١٢-١٤ ٠٠:٠٢ UTC) مقابل ٥٤٫٢٤٢١٩٤ في ٢٠٢٦-١٢-١٣ — نزل ٠٫١٥ جنيه يعني ٠٫٢٨٪",
       "source_url": "https://open.er-api.com/v6/latest/USD",
-      "read_date": "2026-12-14"
+      "read_date": "2026-12-15"
     },
     {
-      "claim": "سعر كورس مهارات البيع الشخصية (zmedcoach) ثابت لليوم الثالث على التوالي، والصفحة بتقول إنها متحدّثة النهاردة",
-      "number": "آخر تحديث على الصفحة: ديسمبر ١٤ ٢٠٢٦؛ ٧٠٧٦ جنيه سعر أصلي و٢١٢٣ جنيه سعر حالي — نفس الرقمين في قراءات ٢٠٢٦-١٢-١٠ و١١ و١٣ و١٤",
+      "claim": "سعر كورس مهارات البيع الشخصية (zmedcoach) ثابت لليوم الخامس، والصفحة بتقول إنها متحدّثة النهاردة",
+      "number": "آخر تحديث: ديسمبر ١٥ ٢٠٢٦؛ ٧٠٧٦ جنيه أصلي و٢١٢٣ جنيه حالي — نفس الرقمين من ٢٠٢٦-١٢-١٠ لحد النهاردة",
       "source_url": "https://www.zmedcoach.com/courses/personal-selling-skills-course/",
-      "read_date": "2026-12-14"
+      "read_date": "2026-12-15"
     },
     {
-      "claim": "مصطلحات فريق القرار في البيع مش موجودة بالعربي على يوتيوب — البحث بيرجّع حاجات تانية خالص",
-      "number": "«إزاي تكسب الشامبيون في الصفقة» رجّع محتوى ألعاب (شامبيون = شخصية في لعبة)؛ «مين بيعترض على الصفقة جوه الشركة» أقوى نتيجة تدريب B2B بـ٥ مشاهدات؛ اللي بينجح فعلًا محتوى المشتريات من ناحية المشتري: ١٣٧٧٧ و١٥١٢٦ و٩١٣٣٤ مشاهدة",
-      "source_url": "https://www.youtube.com/results?search_query=%D8%A5%D8%B2%D8%A7%D9%8A+%D8%AA%D9%83%D8%B3%D8%A8+%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D8%A8%D9%8A%D9%88%D9%86+%D9%81%D9%8A+%D8%A7%D9%84%D8%B5%D9%81%D9%82%D8%A9",
-      "read_date": "2026-12-14"
+      "claim": "موضوع معرفة ميزانية العميل وزيارة تانية للعميل شبه فاضي بالعربي — اللي بيخدمه محتوى إنجليزي",
+      "number": "«إزاي تعرف ميزانية العميل قبل العرض»: أقوى نتيجة عربية ٩٥ مشاهدة، مقابل فيديو إنجليزي ١٤٦٨٤٤ مشاهدة؛ «الزيارة التانية للعميل»: أقوى ٣ نتايج ١٥ و٩٦ و٤ مشاهدات؛ «إزاي تتعامل مع أكثر من طرف في الصفقة»: فيديو إنجليزي بـ٨١ مشاهدة مقابل محتوى عربي عام",
+      "source_url": "https://www.youtube.com/results?search_query=%D8%A5%D8%B2%D8%A7%D9%8A+%D8%AA%D8%B9%D8%B1%D9%81+%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9+%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%84+%D9%82%D8%A8%D9%84+%D8%A7%D9%84%D8%B9%D8%B1%D8%B6",
+      "read_date": "2026-12-15"
     },
     {
       "claim": "حركة المنافسين النهاردة",
-      "number": "ثابت حجازي: ٧٠٨٤ مشاهدة (كان ٧٠٤٦ أمس، +٣٨ في ٢٤ ساعة). مصطفى نوارج: فيديو ٢٠٢٦-١٢-١٣ بـ٩٩ مشاهدة، وفيديو ٢٠٢٦-١٢-١٢ عند ١٢٣ مشاهدة. وسيم ماجد: ٣٣١ زي ما هو لليوم التالت",
-      "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCg3VK2Qwa45kd9ckMwNzq3g",
-      "read_date": "2026-12-14"
+      "number": "ثابت حجازي: ٧١٣١ مشاهدة (كان ٧٠٨٤ أمس، +٤٧ في ٢٤ ساعة). مصطفى نوارج: فيديو ٢٠٢٦-١٢-١٣ وصل ٢١٦ مشاهدة (كان ٩٩ أمس، +١١٧). وسيم ماجد: ٣٣١ لليوم الرابع",
+      "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCpDIFXURfWOqIHuVcqR06BA",
+      "read_date": "2026-12-15"
     }
   ]
 }
