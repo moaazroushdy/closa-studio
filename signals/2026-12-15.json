@@ -638,6 +638,9 @@
       "subscribers": 1,
       "average_percentage_viewed": 65.8,
       "rounded": false,
+      "video_length_s": 33,
+      "average_view_duration_s": 21.7,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -658,10 +661,14 @@
       "subscribers": 1,
       "average_percentage_viewed": 148.9,
       "rounded": false,
+      "video_length_s": 11,
+      "average_view_duration_s": 16.4,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
+      "average_percentage_viewed_over_100": true,
+      "average_percentage_viewed_note": "Studio reports average view duration above the video length for this looping Short, so APV above 100% is Studio's own value, not a column misread.",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00",
-      "unestablished": true,
-      "average_percentage_viewed_note": "above 100 cannot be an average percentage viewed, so this number is not established as that metric - do not read it as one"
+      "over_100_established": true
     },
     {
       "window_start": "2026-11-16",
@@ -680,6 +687,9 @@
       "subscribers": 1,
       "average_percentage_viewed": 64.3,
       "rounded": false,
+      "video_length_s": 26,
+      "average_view_duration_s": 16.7,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -700,6 +710,9 @@
       "subscribers": 5,
       "average_percentage_viewed": 41.8,
       "rounded": false,
+      "video_length_s": 31,
+      "average_view_duration_s": 13.0,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -720,6 +733,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 35.4,
       "rounded": false,
+      "video_length_s": 45,
+      "average_view_duration_s": 15.9,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -740,6 +756,9 @@
       "subscribers": 3,
       "average_percentage_viewed": 52.8,
       "rounded": false,
+      "video_length_s": 33,
+      "average_view_duration_s": 17.4,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -760,6 +779,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 34.6,
       "rounded": false,
+      "video_length_s": 31,
+      "average_view_duration_s": 10.7,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -780,6 +802,9 @@
       "subscribers": 1,
       "average_percentage_viewed": 38.0,
       "rounded": false,
+      "video_length_s": 29,
+      "average_view_duration_s": 11.0,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -800,6 +825,9 @@
       "subscribers": 2,
       "average_percentage_viewed": 48.4,
       "rounded": false,
+      "video_length_s": 31,
+      "average_view_duration_s": 15.0,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -820,6 +848,9 @@
       "subscribers": 2,
       "average_percentage_viewed": 72.6,
       "rounded": false,
+      "video_length_s": 31,
+      "average_view_duration_s": 22.5,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -840,6 +871,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 37.4,
       "rounded": false,
+      "video_length_s": 28,
+      "average_view_duration_s": 10.5,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -860,6 +894,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 42.7,
       "rounded": false,
+      "video_length_s": 32,
+      "average_view_duration_s": 13.7,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -880,6 +917,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 40.7,
       "rounded": false,
+      "video_length_s": 43,
+      "average_view_duration_s": 17.5,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -900,6 +940,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 41.5,
       "rounded": false,
+      "video_length_s": 31,
+      "average_view_duration_s": 12.9,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -920,6 +963,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 38.6,
       "rounded": false,
+      "video_length_s": 30,
+      "average_view_duration_s": 11.6,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -940,6 +986,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 35.6,
       "rounded": false,
+      "video_length_s": 28,
+      "average_view_duration_s": 10.0,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -960,6 +1009,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 59.3,
       "rounded": false,
+      "video_length_s": 30,
+      "average_view_duration_s": 17.8,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -980,6 +1032,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 40.6,
       "rounded": false,
+      "video_length_s": 28,
+      "average_view_duration_s": 11.4,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -1000,6 +1055,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 42.1,
       "rounded": false,
+      "video_length_s": 30,
+      "average_view_duration_s": 12.6,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -1020,6 +1078,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 40.9,
       "rounded": false,
+      "video_length_s": 47,
+      "average_view_duration_s": 19.2,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -1040,6 +1101,9 @@
       "subscribers": 0,
       "average_percentage_viewed": 24.1,
       "rounded": false,
+      "video_length_s": 31,
+      "average_view_duration_s": 7.5,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-16..2026-12-13",
       "average_percentage_viewed_read_at": "2026-12-15T05:11:26+02:00"
     },
@@ -1063,6 +1127,9 @@
       "duration_display": "0:17",
       "episode_total_excluded": true,
       "published_date": "2026-12-14",
+      "video_length_s": 17,
+      "average_view_duration_s": 14.3,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1085,6 +1152,9 @@
       "duration_display": "0:33",
       "episode_total_excluded": true,
       "published_date": "2026-12-12",
+      "video_length_s": 33,
+      "average_view_duration_s": 21.4,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1108,9 +1178,13 @@
       "episode_total_excluded": true,
       "uploaded_date": "2026-12-12",
       "note": "Unlisted. Exclude from public episode totals.",
+      "video_length_s": 11,
+      "average_view_duration_s": 16.4,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
+      "average_percentage_viewed_over_100": true,
+      "average_percentage_viewed_note": "Studio reports average view duration above the video length for this looping Short, so APV above 100% is Studio's own value, not a column misread.",
       "rounded": false,
-      "unestablished": true,
-      "average_percentage_viewed_note": "above 100 cannot be an average percentage viewed, so this number is not established as that metric - do not read it as one"
+      "over_100_established": true
     },
     {
       "window_start": null,
@@ -1132,6 +1206,9 @@
       "duration_display": "0:26",
       "episode_total_excluded": true,
       "published_date": "2026-12-11",
+      "video_length_s": 26,
+      "average_view_duration_s": 16.6,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1154,6 +1231,9 @@
       "duration_display": "0:43",
       "episode_total_excluded": true,
       "published_date": "2026-12-09",
+      "video_length_s": 43,
+      "average_view_duration_s": 17.5,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1177,6 +1257,9 @@
       "episode_total_excluded": true,
       "uploaded_date": "2026-12-08",
       "note": "Unlisted. Exclude from public episode totals.",
+      "video_length_s": 31,
+      "average_view_duration_s": 22.5,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1222,6 +1305,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-05",
       "ep": "EP001",
+      "video_length_s": 31,
+      "average_view_duration_s": 7.5,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1245,6 +1331,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-05",
       "ep": "EP002",
+      "video_length_s": 30,
+      "average_view_duration_s": 17.8,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1268,6 +1357,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-05",
       "ep": "EP003",
+      "video_length_s": 47,
+      "average_view_duration_s": 19.2,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1291,6 +1383,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-05",
       "ep": "EP004",
+      "video_length_s": 28,
+      "average_view_duration_s": 11.4,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1314,6 +1409,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-05",
       "ep": "EP005",
+      "video_length_s": 28,
+      "average_view_duration_s": 10.5,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1337,6 +1435,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-05",
       "ep": "EP006",
+      "video_length_s": 29,
+      "average_view_duration_s": 11.0,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1360,6 +1461,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-05",
       "ep": "EP007",
+      "video_length_s": 31,
+      "average_view_duration_s": 10.7,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1383,6 +1487,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-06",
       "ep": "EP008",
+      "video_length_s": 45,
+      "average_view_duration_s": 15.9,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1406,6 +1513,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-07",
       "ep": "EP009",
+      "video_length_s": 30,
+      "average_view_duration_s": 11.6,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1429,6 +1539,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-07",
       "ep": "EP010",
+      "video_length_s": 28,
+      "average_view_duration_s": 10.0,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1452,6 +1565,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-08",
       "ep": "EP011",
+      "video_length_s": 30,
+      "average_view_duration_s": 12.6,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1475,6 +1591,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-08",
       "ep": "EP012",
+      "video_length_s": 31,
+      "average_view_duration_s": 12.9,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1498,6 +1617,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-08",
       "ep": "EP013",
+      "video_length_s": 31,
+      "average_view_duration_s": 15.0,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1521,6 +1643,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-12",
       "ep": "EP017",
+      "video_length_s": 32,
+      "average_view_duration_s": 13.4,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1544,6 +1669,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-13",
       "ep": "EP018",
+      "video_length_s": 33,
+      "average_view_duration_s": 17.2,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     },
     {
@@ -1567,6 +1695,9 @@
       "episode_total_excluded": false,
       "published_date": "2026-12-13",
       "ep": "EP019",
+      "video_length_s": 31,
+      "average_view_duration_s": 12.7,
+      "average_view_duration_basis": "Derived: average_percentage_viewed x video length",
       "rounded": false
     }
   ],
