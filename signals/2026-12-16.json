@@ -1,0 +1,509 @@
+{
+  "collected_at": "2026-12-16T05:45:00+02:00",
+  "collected_by": "signals agent (daily market signals)",
+  "window_days": 7,
+  "queries": [
+    {
+      "platform": "youtube",
+      "query": "العميل مهتم بمصلحته مش بمنتجك",
+      "top_results": [
+        {
+          "handle": "Growth Engine",
+          "title": "الأسئلة المؤهلة: سر البائع المحترف لإقناع العميل",
+          "views": 12623,
+          "url": "https://www.youtube.com/watch?v=8a-HIhwuaOI"
+        },
+        {
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
+          "views": 260991,
+          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
+        },
+        {
+          "handle": "Growth Engine",
+          "title": "إزاي تحول اعتراض العميل لفرصة مبيعات ناجحة؟",
+          "views": 13563,
+          "url": "https://www.youtube.com/watch?v=OIasM21rrgQ"
+        },
+        {
+          "handle": "Push By Salma",
+          "title": "ليه البيزنس بتاعك مش بيبيع؟ المشكلة مش دايماً في التسويق!",
+          "views": 9,
+          "url": "https://www.youtube.com/watch?v=YpY12mXK05A"
+        },
+        {
+          "handle": "GenehDigital - حسن النحاس",
+          "title": "Where Do I Find Clients? 🤔 Lead Generation Made Simple",
+          "views": 2526,
+          "url": "https://www.youtube.com/watch?v=k4hvM8uSZ6E"
+        },
+        {
+          "handle": "فلوسك هتعديك",
+          "title": "«5 طرق لإقناع أي زبون بالشراء حتى لو كان رافض!»#إزاي_تقنع_الزبون#أسرار_البيع#فن_الإقناع",
+          "views": 35201,
+          "url": "https://www.youtube.com/watch?v=t3sFsrfhAW0"
+        },
+        {
+          "handle": "Mohammad Yusuf - الإدارة الاحترافية",
+          "title": "العميل طلب منك حاجة .. هل ده معناه إنه فعلًا محتاجها؟! | افهم البيزنس - الحلقة الخامسة",
+          "views": 43,
+          "url": "https://www.youtube.com/watch?v=wwzQBB7Hv-A"
+        },
+        {
+          "handle": "هناء ابو مسلم",
+          "title": "بضاعتك مش بتتباع؟ المشكلة ممكن تكون في طريقة عرضها!",
+          "views": 21,
+          "url": "https://www.youtube.com/watch?v=uisJbjiKZnU"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "إزاي تتكلم بلغة نتيجة العميل",
+      "top_results": [
+        {
+          "handle": "Khaled Alnajjar | خالد النجار",
+          "title": "How to Control Your Speaking Speed | Stuttering | How to Overcome Stuttering | Body Language | Wi...",
+          "views": 290710,
+          "url": "https://www.youtube.com/watch?v=2FMiBF8jex0"
+        },
+        {
+          "handle": "صفقة مهندس - Engineer's Deal",
+          "title": "إزاي تسمع العميل وتسأل صح؟ مهارات التواصل وفهم سلوك العملاء",
+          "views": 94,
+          "url": "https://www.youtube.com/watch?v=tfe9xpcbSq0"
+        },
+        {
+          "handle": "Codezilla",
+          "title": "في ٢٠ دقيقة هتبني مساعد AI شخصي شغال 24/7 وبتكلمه من موبايلك | Hermes Agent",
+          "views": 161157,
+          "url": "https://www.youtube.com/watch?v=SUgSe35f3UE"
+        },
+        {
+          "handle": "Nayef Nayef",
+          "title": "ستيف كوفمان متعدد اللغات (Polyglot) يتحدث عن أسهل طريقة لتعلم لغة جديدة",
+          "views": 709943,
+          "url": "https://www.youtube.com/watch?v=K_EX6NGYkFw"
+        },
+        {
+          "handle": "Business English - Sir Amr Hadid",
+          "title": "How I Mastered English on My Own in 50 Days - Try the Challenge Yourself (100% Guaranteed Results)",
+          "views": 1674,
+          "url": "https://www.youtube.com/watch?v=Oj3NkD2rzg4"
+        },
+        {
+          "handle": "أسامة الكلثمي - ذكاء اصطناعي",
+          "title": "كيف تبني اول وكيل ذكاء اصطناعي لك",
+          "views": 44634,
+          "url": "https://www.youtube.com/watch?v=jljydMqOfo0"
+        },
+        {
+          "handle": "El Zatoona - الزتونة",
+          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
+          "views": 336167,
+          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
+        },
+        {
+          "handle": "دليلك للانجليزي",
+          "title": "كيف تتكلم انجليزي بطلاقة؟ 8 خطوات تخلصك من الترجمة بمخك",
+          "views": 243319,
+          "url": "https://www.youtube.com/watch?v=-bLTifwgqis"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "العميل بيسأل هستفيد إيه",
+      "top_results": [
+        {
+          "handle": "خمس دقايق",
+          "title": "ليه العميل بيسأل بكام وبعدين بيختفي؟ 🤔 | خمس دقايق",
+          "views": 2,
+          "url": "https://www.youtube.com/watch?v=bdzNK18gqX8"
+        },
+        {
+          "handle": "Yehia Daoud",
+          "title": "Client Asked \"How Much?\" and Ghosted You? Here's Why and How to Respond Correctly",
+          "views": 66,
+          "url": "https://www.youtube.com/watch?v=WjTpshzlQgg"
+        },
+        {
+          "handle": "AI من الصفر للاحتراف",
+          "title": "ازاي تقنع العميل بالسعر؟ الرد على ليه أدفعلك والأداة مجانية | AI من الصفر للاحتراف",
+          "views": 350,
+          "url": "https://www.youtube.com/watch?v=L66w7a7fcis"
+        },
+        {
+          "handle": "English Castle",
+          "title": "الحلقة 4 – كول سنتر: سؤال العميل عن طلبه | Asking How You Can Help",
+          "views": 4,
+          "url": "https://www.youtube.com/watch?v=i0t-CKo514c"
+        },
+        {
+          "handle": "@AhmedHiklMarketing",
+          "title": "إزاي تكتب عرض لمشروعك يخلي العميل يقول أيوه؟ | 6 خطوات بسيطة",
+          "views": 4,
+          "url": "https://www.youtube.com/watch?v=m41-9rzoSRU"
+        },
+        {
+          "handle": "من الصفر للاحتراف: ذكاء اصطناعي وبرمجة",
+          "title": "جوجل أضافت كلود لوكيل جيمناي للشركات؟ إيه اللي اتغيّر؟",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=Q5jKlccKaYM"
+        },
+        {
+          "handle": "حكاوي الليل",
+          "title": "مساعد ذكاء اصطناعي يشتغل بدالي 24 ساعة؟ إيه اللي يقدر يعمله فعلاً 🤖",
+          "views": 6,
+          "url": "https://www.youtube.com/watch?v=BZqKlUO1ENE"
+        },
+        {
+          "handle": "تبسيط العلوم بالعربي",
+          "title": "الحلقة ١ | الوكيل الذكي (AI Agent): إيه هو وإزاي بيختلف عن الشات بوت | كورس AI Agents من الصفر",
+          "views": 10,
+          "url": "https://www.youtube.com/watch?v=Y7zlvNf3U7A"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "تحويل خصائص المنتج لفوائد للعميل",
+      "top_results": [
+        {
+          "handle": "Ahmed Harigy",
+          "title": "خطوات تحويل خصائص أى منتج أو خدمة لفوائد تعلق في ذهن العميل",
+          "views": 90,
+          "url": "https://www.youtube.com/watch?v=pXUYy5RMGKU"
+        },
+        {
+          "handle": "MASH Biz",
+          "title": "لماذا لا يشتري العملاء منتجك؟ تعلّم Feature-to-Benefit وحوّل المميزات إلى فوائد",
+          "views": 28,
+          "url": "https://www.youtube.com/watch?v=NrGvk4RQZ7c"
+        },
+        {
+          "handle": "The Learning Studio",
+          "title": "كيف تعمل توصيات الذكاء الاصطناعي في التجارة الإلكترونية",
+          "views": 47,
+          "url": "https://www.youtube.com/watch?v=JnoWV3x8Hak"
+        },
+        {
+          "handle": "Marketing91",
+          "title": "علامة الخدمات التجارية - الفرق بين العلامة التجارية للمنتجات والعلامة التجارية للخدمات",
+          "views": 2040,
+          "url": "https://www.youtube.com/watch?v=w91LHz0vhAM"
+        },
+        {
+          "handle": "Dr. Travis Zigler",
+          "title": "جلسة تدريبية مباشرة حول خدمات أمازون FBA وأمازون PPC: مراجعة استراتيجية تحسين قوائم المنتجات واست...",
+          "views": 513,
+          "url": "https://www.youtube.com/watch?v=zS8ZNhO0yUA"
+        },
+        {
+          "handle": "Dr.Sarmad Alshammary",
+          "title": "Service Features",
+          "views": 413,
+          "url": "https://www.youtube.com/watch?v=Jtw2hIcbQ88"
+        },
+        {
+          "handle": "Modiway Business Academy",
+          "title": "علكات SHIFT LIFE | التدريب الكامل للمنتج | المناعة، الاسترخاء والنوم، تعزيز الفيتامينات | 5 نوفمبر",
+          "views": 1560,
+          "url": "https://www.youtube.com/watch?v=eQPLEC_Rgjg"
+        },
+        {
+          "handle": "Egyptian Council",
+          "title": "الفرق بين المميزات والمواصفات في مجال البيع - ECTD",
+          "views": 90,
+          "url": "https://www.youtube.com/watch?v=Xvje3MK-DiY"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "إزاي تعرف اللي في دماغ العميل",
+      "top_results": [
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 186366,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "أنت الخطر",
+          "title": "The Intelligence Agency Method: How to Read People and Analyze Their Personality in the First Min...",
+          "views": 789659,
+          "url": "https://www.youtube.com/watch?v=HZeqerkvmCc"
+        },
+        {
+          "handle": "Growth Engine",
+          "title": "أسرار فهم سلوك العميل لتحقيق أفضل مبيعات",
+          "views": 8253,
+          "url": "https://www.youtube.com/watch?v=KJmcOr4gwAg"
+        },
+        {
+          "handle": "Omar Saied | عمر سعيد",
+          "title": "افهم دماغ العميل في الأعياد | علم نفس البيع",
+          "views": 1004,
+          "url": "https://www.youtube.com/watch?v=KIx1fkwB9-E"
+        },
+        {
+          "handle": "Businessawy",
+          "title": "ازاي تخلي اعلاناتك تعلم في دماغ العميل بتاعك !؟؟!",
+          "views": 243,
+          "url": "https://www.youtube.com/watch?v=M1J9FVXLUJ8"
+        },
+        {
+          "handle": "عندي كاريزما",
+          "title": "شرح طريقة المخابرات: كيف تقرأ الناس وتحلل شخصيتهم من أول دقيقة؟",
+          "views": 683812,
+          "url": "https://www.youtube.com/watch?v=AmXlvPv9NFQ"
+        },
+        {
+          "handle": "Ahmad Ramadan",
+          "title": "أنا مصمم - أتعامل ازاي مع العميل؟ - Top Tips for designers to deal with clients",
+          "views": 15210,
+          "url": "https://www.youtube.com/watch?v=ce2ACzrzEvA"
+        },
+        {
+          "handle": "Kasem",
+          "title": "كيف تقرأ لغة الجسد لتكشف اسرار الناس | قاسم",
+          "views": 2152356,
+          "url": "https://www.youtube.com/watch?v=zgNFTqXb82c"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "العميل بيفكر في إيه قبل ما يشتري",
+      "top_results": [
+        {
+          "handle": "باش محاسب",
+          "title": "السلوك الشرائي للمستهلك 🛒 | إزاي بيفكر العميل قبل ما يشتري؟ | Consumer Buying Behavior Explained",
+          "views": 23,
+          "url": "https://www.youtube.com/watch?v=Z9BrsPosnLc"
+        },
+        {
+          "handle": "Master Marketing",
+          "title": "لو عرفت العميل بيفكر إزاي، هتعرف تبيع له أي حاجة!",
+          "views": 31,
+          "url": "https://www.youtube.com/watch?v=1D8_Q4W-jf8"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 186366,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "Omar Saied | عمر سعيد",
+          "title": "سيكولوجية العميل في البيع والتفاوض | كيف يفكر العميل قبل قرار الشراء؟",
+          "views": 8708,
+          "url": "https://www.youtube.com/watch?v=HfsgihpToRk"
+        },
+        {
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
+          "views": 260991,
+          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
+        },
+        {
+          "handle": "Bassem Taha | باسم طه",
+          "title": "إزاي تقنع عقل العميل يشتري قبل ما يفكر؟ | ملخص كتاب Marketing 7.0",
+          "views": 72,
+          "url": "https://www.youtube.com/watch?v=Lc33rMcM-Pw"
+        },
+        {
+          "handle": "أربعة",
+          "title": "سيكولوجية التسويق: كيف تؤثر في عقول العملاء",
+          "views": 54798,
+          "url": "https://www.youtube.com/watch?v=glAw6-dJSsE"
+        },
+        {
+          "handle": "Aus Property Investors",
+          "title": "🏘🏡 وكلاء المشتري الذين لا ينبغي أن تثق بهم - Steve Palise 🤝 - 05/08/2026 - عقارات أستراليا - Joe ...",
+          "views": 285,
+          "url": "https://www.youtube.com/watch?v=VOaXL8ZiI4c"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "handle": "ثابت حجازي",
+      "platform": "youtube",
+      "latest_upload": "2026-12-15",
+      "recent": [
+        {
+          "title": "أنت تتحدث عن منتجك... لكن عميلك يفكر في شيء آخر تماماً! | ثابت حجازي",
+          "views": 4821,
+          "published": "2026-12-15",
+          "url": "https://www.youtube.com/watch?v=h1zphu5j4wQ"
+        },
+        {
+          "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
+          "views": 7197,
+          "published": "2026-11-19",
+          "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ"
+        },
+        {
+          "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
+          "views": 37993,
+          "published": "2026-07-14",
+          "url": "https://www.youtube.com/watch?v=c2inBGVsG8A"
+        },
+        {
+          "title": "جلسة استشارية تسويقية مع خبراء التسويق",
+          "views": 9927,
+          "published": "2026-07-03",
+          "url": "https://www.youtube.com/watch?v=S1PodZiiZg0"
+        },
+        {
+          "title": "الدكتور ثابت حجازي Dr. Thabit Hejazi Live Stream",
+          "views": 0,
+          "published": "2026-06-30",
+          "url": "https://www.youtube.com/watch?v=maLibFrficY"
+        },
+        {
+          "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
+          "views": 7307,
+          "published": "2026-06-20",
+          "url": "https://www.youtube.com/watch?v=ebqjG7E9_so"
+        }
+      ]
+    },
+    {
+      "handle": "وسيم ماجد",
+      "platform": "youtube",
+      "latest_upload": "2026-12-03",
+      "recent": [
+        {
+          "title": "ما الفرق بين الكوتشنج و الفيدباك ؟ |وسيم ماجد",
+          "views": 331,
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/Oad-myXneO4"
+        },
+        {
+          "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
+          "views": 284,
+          "published": "2026-11-21",
+          "url": "https://www.youtube.com/shorts/u6EBssYuiLw"
+        },
+        {
+          "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
+          "views": 427,
+          "published": "2026-11-12",
+          "url": "https://www.youtube.com/shorts/FJWuiXHNafk"
+        },
+        {
+          "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
+          "views": 109,
+          "published": "2026-11-07",
+          "url": "https://www.youtube.com/shorts/woFCb6QAF6I"
+        },
+        {
+          "title": "موظف ينجز المهام بسرعة، لكن أخطاءه كثيرة… كيف تتعامل معه؟ |وسيم ماجد",
+          "views": 152,
+          "published": "2026-10-28",
+          "url": "https://www.youtube.com/watch?v=OUXEscxps1A"
+        },
+        {
+          "title": "الموظف المعترض: كيف تتعامل معه بذكاء بدون ما تخسر الفريق؟| المدير الفعال |وسيم ماجد",
+          "views": 220,
+          "published": "2026-09-29",
+          "url": "https://www.youtube.com/watch?v=azBNE7cEbHY"
+        }
+      ]
+    },
+    {
+      "handle": "مصطفى نوارج",
+      "platform": "youtube",
+      "latest_upload": "2026-12-15",
+      "recent": [
+        {
+          "title": "معنديش خبرة فالتسويق!!!",
+          "views": 227,
+          "published": "2026-12-15",
+          "url": "https://www.youtube.com/shorts/jXNm0AODWhI"
+        },
+        {
+          "title": "#مصطفى_نوارج #حواديت_تسويقية #بيع #تسويق",
+          "views": 262,
+          "published": "2026-12-13",
+          "url": "https://www.youtube.com/shorts/uh7LJtxlQIs"
+        },
+        {
+          "title": "العروض والإعلانات والمبيعات الفورية!",
+          "views": 143,
+          "published": "2026-12-12",
+          "url": "https://www.youtube.com/shorts/-TZuXjc3mQs"
+        },
+        {
+          "title": "التسويق والفكرة المبدعة!!",
+          "views": 562,
+          "published": "2026-12-09",
+          "url": "https://www.youtube.com/shorts/7Sdnl9QHLdY"
+        },
+        {
+          "title": "البائع الناجح هو اللي بيسمع كتير!",
+          "views": 1414,
+          "published": "2026-12-08",
+          "url": "https://www.youtube.com/shorts/XyFpfsUZ2RQ"
+        },
+        {
+          "title": "شغل زي الفل بس من غير سيستم!!",
+          "views": 1550,
+          "published": "2026-12-06",
+          "url": "https://www.youtube.com/shorts/WEGHh5KWuBQ"
+        }
+      ]
+    }
+  ],
+  "comment_themes": [
+    {
+      "theme": "٣ من ٨ تعليقات على فيديو حجازي الجديد لسه تحيات ومدح عام، وفيها واحد بيعلّق على غيابه ٥ شهور — مفيش أسئلة عن الموضوع نفسه بعد أول يوم",
+      "count": 3,
+      "example": "من طول الغيبات جاب الغنايم ماشاء الله فديو دسم ومفيد وعميق ينفع كل من يعمل في السوق وكل شخص طموح. بعد 5 اشهر من غيابك عن تنزيل الفديوهات",
+      "source": "٨ تعليقات مقروءة على «أنت تتحدث عن منتجك... لكن عميلك يفكر في شيء آخر تماماً!» لثابت حجازي (٤٨٢١ مشاهدة في أول يوم)، قرأتها ٢٠٢٦-١٢-١٦"
+    }
+  ],
+  "own": [
+    {
+      "scope": "reading",
+      "reading": "مفيش ريلاي من Studio النهاردة: الريلاي اليومي بيوصل من main حوالي ٠٥:١٠-٠٥:٣٠، ومافيش ملف وصل لحد ٠٥:٤٥، فالقسم ده فاضي بقصد ومش فيه أرقام من إمبارح متقاسة على إنها النهاردة.",
+      "basis": "checked /downloads for own-channel-daily-*.json at 2026-12-16 05:43 Cairo; newest file is dated 2026-12-15 05:17",
+      "rounded": false,
+      "window_end": "2026-12-16",
+      "window_label": "مفيش قراءة النهاردة",
+      "read_at": "2026-12-16T05:45:00+02:00",
+      "source": "own check by the signals agent",
+      "note": "لو الريلاي وصل قبل ١٠:١٥ هعمل re-cut للفايل؛ غير كده أول أرقام جديدة هتكون في ملف ٢٠٢٦-١٢-١٧"
+    }
+  ],
+  "market_facts": [
+    {
+      "claim": "الدولار رجع يطلع تاني بعد نزوله يوم واحد",
+      "number": "١ دولار = ٥٤٫٢٥٧٧٠٢ جنيه (تحديث المزوّد ٢٠٢٦-١٢-١٥ ٠٠:٠٢ UTC) مقابل ٥٤٫٠٩١٨٤٢ في ٢٠٢٦-١٢-١٤ — زيادة ٠٫١٦٦ جنيه (٠٫٣١٪)",
+      "source_url": "https://open.er-api.com/v6/latest/USD",
+      "read_date": "2026-12-16"
+    },
+    {
+      "claim": "حجازي نزّل فيديو جديد أول مرة من ١٩ نوفمبر، ونوارج نزّل نفس اليوم — أول مرة الاتنين ينزلوا في نفس اليوم من أسبوعين",
+      "number": "حجازي: «أنت تتحدث عن منتجك... لكن عميلك يفكر في شيء آخر تماماً!» ١٥ ديسمبر، ٤٨٢١ مشاهدة في أول يوم (وفيديو ١٩ نوفمبر وصل ٧١٩٧ بعد شهر). نوارج: «معنديش خبرة فالتسويق!!!» ١٥ ديسمبر، ٢٢٧ مشاهدة في أول يوم",
+      "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCg3VK2Qwa45kd9ckMwNzq3g",
+      "read_date": "2026-12-16"
+    },
+    {
+      "claim": "موضوع «حوّل خصائص المنتج لفوائد» و«العميل هستفيد إيه» شبه فاضي بالعربي — الأرقام كلها تحت ٣٥٠ مشاهدة",
+      "number": "«تحويل خصائص المنتج لفوائد للعميل»: ٩٠ و٢٨ و٤٧ مشاهدة؛ «العميل بيسأل هستفيد إيه»: ٢ و٦٦ و٣٥٠؛ «العميل بيفكر في إيه قبل ما يشتري»: ٢٣ و٣١؛ مقابل فيديو «كيف تقنع العميل بالشراء» العام بـ١٨٦٣٦٦ مشاهدة",
+      "source_url": "https://www.youtube.com/results?search_query=%D8%AA%D8%AD%D9%88%D9%8A%D9%84+%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5+%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC+%D9%84%D9%81%D9%88%D8%A7%D8%A6%D8%AF+%D9%84%D9%84%D8%B9%D9%85%D9%8A%D9%84",
+      "read_date": "2026-12-16"
+    },
+    {
+      "claim": "أسعار التدريب اللي قريتها النهاردة — كلها زي ما هي",
+      "number": "MTMS احتراف المبيعات ٦٠٠٠ ← ٤٩٩٩ جنيه والعرض لحد ٣١/١٢/٢٠٢٦ (فاضل ١٥ يوم)؛ House of Management تفاوض ٢٥٥٠ جنيه ليومين؛ الديوان B2B ٥٠٠ جنيه بدل ١٢٠٠ (خصم ٥٨٪)؛ البياع الذكي ٤٩٥ للبدء و١٤٩٥ أساسي وعمولة ١٠٪",
+      "source_url": "https://mtms.com.eg/index.php/professional-sales-course/",
+      "read_date": "2026-12-16"
+    }
+  ]
+}
