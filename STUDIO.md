@@ -94,6 +94,9 @@ A department writes inside its own stage folder, and nowhere else. The only file
 - The dated file, `signals/YYYY-MM-DD.json`, is the source of truth.
 - `signals/latest.json` is a copy for convenience. When the two disagree, the dated file wins and the copy is stale, not evidence.
 - No studio department edits anything in `signals/`. The researcher stage reads it; nobody writes it.
+- `signals/keywords/YYYY-MM-DD.json` is the keyword and demand record, written by the `keyword-trends` skill (`00-brief/skills/keyword-trends/`). It holds what Google's YouTube autocomplete offers, what Google Trends says about those terms on the YouTube Search property, and what Studio's Research showed, each with its own `read_at`. The dated file wins and `latest.json` is a copy, the same rule as the signals file.
+- The researcher reads it when it picks the topic, and the writer reads it when it writes the title and the hook. Neither reads a stale copy.
+- No source in that file may be replaced by an estimate. A source that could not be read is recorded as `not_measured` with its reason, and the brief repeats that.
 
 ## The write path, and its one trap
 
