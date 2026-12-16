@@ -9,6 +9,10 @@
 - The hook line, written out.
 - Format and length: duration, frame size, fps, language, caption style.
 - The must-say facts, each with a source line. No unsourced number survives a signature.
+- The demand evidence: the phrase the episode is about, the pull file and its date, the evidence
+  rows, one line on why the episode can pay that phrase off, and the phrase the title leads with.
+  `## Demand` in the brief, per `skills/search-demand`. No pull, or a pull older than 7 days, is a
+  draft: the lesson can still be one sentence and the brief is still not ready.
 - The character-bible version the episode is built against.
 - What is out of scope.
 - The state: held, active, or dead.
@@ -16,6 +20,12 @@
 ## What the next stage needs from it
 
 The lesson sentence, the hook, the beat budget, the must-say facts with their sources, and the tone. A writer who has to invent any of those is working without a brief.
+
+## The demand rule, in one line
+
+A phrase the episode cannot deliver is the wrong phrase however high it ranks: the title promises it
+and the first frame has to start paying. Keywords do not make a film get watched; the opening second
+does. Both sentences travel together, and both belong in the brief.
 
 ## Signed, not draft
 
