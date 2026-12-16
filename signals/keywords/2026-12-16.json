@@ -1,0 +1,3165 @@
+{
+  "schema": "keyword-trends v1",
+  "collected_at": "2026-12-16T12:36:05+02:00",
+  "collected_by": "keyword-trends skill (pull.py)",
+  "market": {
+    "geos": [
+      "EG",
+      "SA"
+    ],
+    "seeds": {
+      "ar": [
+        "البيع",
+        "اقناع العميل",
+        "ازاي ابيع",
+        "التسويق",
+        "كورس مبيعات",
+        "التعامل مع العميل",
+        "اعتراضات العملاء",
+        "اسئلة العميل"
+      ],
+      "en": [
+        "sales training",
+        "how to sell",
+        "objection handling"
+      ]
+    }
+  },
+  "niche": {
+    "terms": [
+      "بيع",
+      "مبيعات",
+      "سيلز",
+      "عميل",
+      "تسويق",
+      "اقناع",
+      "اعتراض",
+      "كورس",
+      "خدمه العملاء",
+      "البائع",
+      "مندوب"
+    ],
+    "exclude": [
+      "امازون",
+      "بالعموله",
+      "عقاري",
+      "عقارات",
+      "ملابس",
+      "شحن",
+      "وظائف",
+      "توظيف",
+      "دروبشيبينج",
+      "كريبتو",
+      "فوركس",
+      "تداول",
+      "نون",
+      "بيس"
+    ]
+  },
+  "sources": [
+    {
+      "id": "youtube_autocomplete",
+      "status": "measured",
+      "endpoint": "suggestqueries.google.com/complete/search?client=chrome&ds=yt",
+      "what_it_measures": "the queries Google's YouTube search box offers for a seed, in Google's own order, with Google's suggestrelevance score for each",
+      "what_it_does_not_measure": "how many times anything was searched; there is no volume here",
+      "read_at": "2026-12-16T12:36:11+02:00",
+      "requests": 11,
+      "per_lang_status": {
+        "ar/EG": "measured",
+        "en/US": "measured"
+      }
+    },
+    {
+      "id": "trends_explore_youtube",
+      "status": "rate_limited",
+      "geo": "EG",
+      "timeframe": "now 7-d",
+      "property": "youtube",
+      "batches": [
+        {
+          "keywords": [
+            "objection handling in sales",
+            "اعتراضات العملاء وكيفية الرد عليها",
+            "البيع على امازون مصر",
+            "التسويق الالكتروني",
+            "التعامل مع العميل الغاضب"
+          ],
+          "http": 429,
+          "status": "failed"
+        },
+        {
+          "keywords": [
+            "كورس مبيعات كامل",
+            "التسويق بالعمولة",
+            "البيع على امازون"
+          ],
+          "http": 429,
+          "status": "failed"
+        }
+      ],
+      "what_it_measures": "relative interest 0-100 inside the compared set, plus related and rising queries, on the YouTube Search property",
+      "what_it_does_not_measure": "absolute search counts: 100 means the busiest term in this comparison, not a number of searches",
+      "read_at": "2026-12-16T12:36:36+02:00"
+    },
+    {
+      "id": "trends_browser_read",
+      "status": "measured",
+      "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+      "read_at": "2026-12-16T12:34:07+02:00",
+      "what_it_measures": "Google Trends relative interest 0-100 inside each compared set, YouTube Search property, Egypt, past 7 days (169 hourly points). Read in the signed-in cloud browser from the page's own explore and widgetdata responses; two comparisons of five terms each.",
+      "what_it_does_not_measure": "absolute search counts",
+      "rows_merged": 9
+    },
+    {
+      "id": "studio_research",
+      "status": "measured",
+      "source_url": "https://studio.youtube.com/channel/UCtuUG3O3niTJ68vSbeGsErw/analytics/hub_research?search_query=%D8%A7%D9%84%D8%A8%D9%8A%D8%B9",
+      "read_at": "2026-12-16T12:35:28+02:00",
+      "what_it_measures": "YouTube Studio > Research, searched for the term with the Shorts filter and the outlier view: the videos in and around this channel's niche for that search, with channel, subscriber count, views and age as Studio showed them.",
+      "what_it_does_not_measure": "how many people search the term. Studio's Research here ranks existing videos; it is not a search-volume table.",
+      "rows": [
+        {
+          "query": "البيع",
+          "outliers": [
+            {
+              "title": "فن البيع",
+              "channel": "لونـار",
+              "subscribers": "4.15M",
+              "views": "7.3M",
+              "age": "1 year ago"
+            },
+            {
+              "title": "مهارة المبيعات",
+              "channel": "Fouad Sidky - دروس في الفلوس",
+              "subscribers": "130K",
+              "views": "223K",
+              "age": "3 years ago"
+            },
+            {
+              "title": "طريقة البيع بالاقناع النفسى",
+              "channel": "Muhammad Gawish - محمد جاويش",
+              "subscribers": "265K",
+              "views": "69K",
+              "age": "1 year ago"
+            },
+            {
+              "title": "البيع مش مهارة او موهبة",
+              "channel": "Salah Abo Al-Majd",
+              "subscribers": "13.1K",
+              "views": "13K",
+              "age": "1 year ago"
+            },
+            {
+              "title": "The 7-Step Sales Process",
+              "channel": "Brian Tracy",
+              "subscribers": "1.98M",
+              "views": "1.3M",
+              "age": "2 years ago"
+            },
+            {
+              "title": "طريقة البيع مع عميل مش قادر على السعر",
+              "channel": "Muhammad Gawish - محمد جاويش",
+              "subscribers": "265K",
+              "views": "411K",
+              "age": "3 years ago"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trends_rss",
+      "status": "measured",
+      "endpoint": "trends.google.com/trending/rss?geo=<country>",
+      "what_it_measures": "Google's own daily trending-search list per country, with Google's approximate traffic bucket",
+      "what_it_does_not_measure": "an exact count; Google labels the traffic approximate and this file repeats it as approximate",
+      "read_at": "2026-12-16T12:36:40+02:00",
+      "feeds": [
+        {
+          "status": "measured",
+          "http": 200,
+          "items": [
+            {
+              "query": "صحة",
+              "approx_traffic": "500+",
+              "pub_date": "Wed, 16 Dec 2026 00:50:00 -0800"
+            },
+            {
+              "query": "vox",
+              "approx_traffic": "100+",
+              "pub_date": "Wed, 16 Dec 2026 00:50:00 -0800"
+            },
+            {
+              "query": "ضبطية قضائية",
+              "approx_traffic": "100+",
+              "pub_date": "Wed, 16 Dec 2026 00:30:00 -0800"
+            },
+            {
+              "query": "حديقة حيوان",
+              "approx_traffic": "200+",
+              "pub_date": "Tue, 15 Dec 2026 23:50:00 -0800"
+            },
+            {
+              "query": "محمود أبو زيد",
+              "approx_traffic": "10000+",
+              "pub_date": "Tue, 15 Dec 2026 23:10:00 -0800"
+            },
+            {
+              "query": "السعودية",
+              "approx_traffic": "2000+",
+              "pub_date": "Tue, 15 Dec 2026 23:10:00 -0800"
+            },
+            {
+              "query": "فيلم avengers doomsday",
+              "approx_traffic": "200+",
+              "pub_date": "Tue, 15 Dec 2026 23:10:00 -0800"
+            },
+            {
+              "query": "عقد الإيجار",
+              "approx_traffic": "1000+",
+              "pub_date": "Tue, 15 Dec 2026 22:50:00 -0800"
+            },
+            {
+              "query": "علم الأرصاد الجوية",
+              "approx_traffic": "200000+",
+              "pub_date": "Tue, 15 Dec 2026 22:00:00 -0800"
+            },
+            {
+              "query": "حقن",
+              "approx_traffic": "1000+",
+              "pub_date": "Tue, 15 Dec 2026 21:40:00 -0800"
+            }
+          ],
+          "geo": "EG",
+          "read_at": "2026-12-16T12:36:36+02:00"
+        },
+        {
+          "status": "measured",
+          "http": 200,
+          "items": [
+            {
+              "query": "india national cricket team vs sri lanka national cricket team",
+              "approx_traffic": "10000+",
+              "pub_date": "Wed, 16 Dec 2026 02:10:00 -0800"
+            },
+            {
+              "query": "حافز",
+              "approx_traffic": "200+",
+              "pub_date": "Wed, 16 Dec 2026 02:00:00 -0800"
+            },
+            {
+              "query": "adelaide strikers vs sydney thunder",
+              "approx_traffic": "100+",
+              "pub_date": "Wed, 16 Dec 2026 01:40:00 -0800"
+            },
+            {
+              "query": "washington sundar",
+              "approx_traffic": "100+",
+              "pub_date": "Wed, 16 Dec 2026 01:40:00 -0800"
+            },
+            {
+              "query": "persija jakarta vs madura united",
+              "approx_traffic": "100+",
+              "pub_date": "Wed, 16 Dec 2026 01:30:00 -0800"
+            },
+            {
+              "query": "نيسان سكايلاين",
+              "approx_traffic": "100+",
+              "pub_date": "Wed, 16 Dec 2026 01:20:00 -0800"
+            },
+            {
+              "query": "ওয়াকার-উজ-জামান",
+              "approx_traffic": "100+",
+              "pub_date": "Wed, 16 Dec 2026 01:10:00 -0800"
+            },
+            {
+              "query": "icc",
+              "approx_traffic": "200+",
+              "pub_date": "Wed, 16 Dec 2026 01:00:00 -0800"
+            },
+            {
+              "query": "rohit sharma",
+              "approx_traffic": "1000+",
+              "pub_date": "Wed, 16 Dec 2026 00:50:00 -0800"
+            },
+            {
+              "query": "cricket live",
+              "approx_traffic": "200+",
+              "pub_date": "Wed, 16 Dec 2026 00:50:00 -0800"
+            }
+          ],
+          "geo": "SA",
+          "read_at": "2026-12-16T12:36:38+02:00"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "query": "البيع",
+      "autocomplete": [],
+      "autocomplete_best": null,
+      "autocomplete_seeds": 0,
+      "trends": {
+        "geo": "EG",
+        "timeframe": "now 7-d",
+        "property": "youtube",
+        "mean_interest": 6.5,
+        "peak_interest": 70,
+        "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+        "read_at": "2026-12-16T12:34:07+02:00"
+      },
+      "related": [
+        {
+          "query": "عقد البيع",
+          "value": 100
+        },
+        {
+          "query": "البيع على امازون",
+          "value": 99
+        },
+        {
+          "query": "البيع على امازون مصر",
+          "value": 66
+        },
+        {
+          "query": "فن البيع",
+          "value": 48
+        },
+        {
+          "query": "مهارات البيع",
+          "value": 43
+        }
+      ],
+      "rising": [
+        {
+          "query": "عقد البيع",
+          "formatted": "+60%"
+        },
+        {
+          "query": "البيع على امازون مصر",
+          "formatted": "+60%"
+        }
+      ],
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 1,
+      "rank_basis": "Google Trends relative interest, mean 6.5 over now 7-d on the YouTube property (EG), read in the browser; tie-broken by Google's autocomplete score"
+    },
+    {
+      "query": "التعامل مع العميل الغاضب",
+      "autocomplete": [
+        {
+          "seed": "التعامل مع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 1250
+        }
+      ],
+      "autocomplete_best": 1250,
+      "autocomplete_seeds": 1,
+      "trends": {
+        "geo": "EG",
+        "timeframe": "now 7-d",
+        "property": "youtube",
+        "mean_interest": 1.1,
+        "peak_interest": 100,
+        "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+        "read_at": "2026-12-16T12:34:07+02:00"
+      },
+      "niche_terms": [
+        "عميل"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 2,
+      "rank_basis": "Google Trends relative interest, mean 1.1 over now 7-d on the YouTube property (EG), read in the browser; tie-broken by Google's autocomplete score"
+    },
+    {
+      "query": "مبيعات",
+      "autocomplete": [],
+      "autocomplete_best": null,
+      "autocomplete_seeds": 0,
+      "trends": {
+        "geo": "EG",
+        "timeframe": "now 7-d",
+        "property": "youtube",
+        "mean_interest": 1.1,
+        "peak_interest": 100,
+        "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+        "read_at": "2026-12-16T12:34:07+02:00"
+      },
+      "related": [
+        {
+          "query": "مندوب مبيعات",
+          "value": 100
+        }
+      ],
+      "niche_terms": [
+        "بيع",
+        "مبيعات"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 3,
+      "rank_basis": "Google Trends relative interest, mean 1.1 over now 7-d on the YouTube property (EG), read in the browser; tie-broken by Google's autocomplete score"
+    },
+    {
+      "query": "ازاي ابيع",
+      "autocomplete": [],
+      "autocomplete_best": null,
+      "autocomplete_seeds": 0,
+      "trends": {
+        "geo": "EG",
+        "timeframe": "now 7-d",
+        "property": "youtube",
+        "mean_interest": 0.4,
+        "peak_interest": 15,
+        "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+        "read_at": "2026-12-16T12:34:07+02:00"
+      },
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 4,
+      "rank_basis": "Google Trends relative interest, mean 0.4 over now 7-d on the YouTube property (EG), read in the browser; tie-broken by Google's autocomplete score"
+    },
+    {
+      "query": "اقناع العميل بالشراء",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 601
+        }
+      ],
+      "autocomplete_best": 601,
+      "autocomplete_seeds": 1,
+      "trends": {
+        "geo": "EG",
+        "timeframe": "now 7-d",
+        "property": "youtube",
+        "mean_interest": 0.3,
+        "peak_interest": 50,
+        "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+        "read_at": "2026-12-16T12:34:07+02:00"
+      },
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 5,
+      "rank_basis": "Google Trends relative interest, mean 0.3 over now 7-d on the YouTube property (EG), read in the browser; tie-broken by Google's autocomplete score"
+    },
+    {
+      "query": "اعتراضات العملاء وكيفية الرد عليها",
+      "autocomplete": [
+        {
+          "seed": "اعتراضات العملاء",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 1250
+        }
+      ],
+      "autocomplete_best": 1250,
+      "autocomplete_seeds": 1,
+      "trends": {
+        "geo": "EG",
+        "timeframe": "now 7-d",
+        "property": "youtube",
+        "mean_interest": 0.0,
+        "peak_interest": 0,
+        "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+        "read_at": "2026-12-16T12:34:07+02:00"
+      },
+      "niche_terms": [
+        "اعتراض"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 6,
+      "rank_basis": "Google Trends relative interest, mean 0.0 over now 7-d on the YouTube property (EG), read in the browser; tie-broken by Google's autocomplete score"
+    },
+    {
+      "query": "التسويق الالكتروني",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 1250
+        }
+      ],
+      "autocomplete_best": 1250,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 7,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 1250 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات كامل",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 1250
+        }
+      ],
+      "autocomplete_best": 1250,
+      "autocomplete_seeds": 1,
+      "trends": {
+        "geo": "EG",
+        "timeframe": "now 7-d",
+        "property": "youtube",
+        "mean_interest": 0.0,
+        "peak_interest": 0,
+        "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+        "read_at": "2026-12-16T12:34:07+02:00"
+      },
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 8,
+      "rank_basis": "Google Trends relative interest, mean 0.0 over now 7-d on the YouTube property (EG), read in the browser; tie-broken by Google's autocomplete score"
+    },
+    {
+      "query": "التسويق الرقمي",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 650
+        }
+      ],
+      "autocomplete_best": 650,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 9,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 650 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات صلاح ابو المجد",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 650
+        }
+      ],
+      "autocomplete_best": 650,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 10,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 650 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التعامل مع العميل الوقح",
+      "autocomplete": [
+        {
+          "seed": "التعامل مع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 601
+        }
+      ],
+      "autocomplete_best": 601,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 11,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 601 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات وتسويق",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 601
+        }
+      ],
+      "autocomplete_best": 601,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "تسويق",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 12,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 601 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "اعتراضات العميل",
+      "autocomplete": [
+        {
+          "seed": "اعتراضات العملاء",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اعتراض"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 13,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "اقناع العميل بشراء منتج",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 14,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع اون لاين",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 15,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق الالكتروني للمبتدئين",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 16,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التعامل مع اعتراضات العميل",
+      "autocomplete": [
+        {
+          "seed": "التعامل مع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اعتراض"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 17,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات b2b",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 18,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع اللعيبه في فيفا",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 562
+        }
+      ],
+      "autocomplete_best": 562,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 19,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 562 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع عربيه في جي تي اي 5",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 561
+        }
+      ],
+      "autocomplete_best": 561,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 20,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 561 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع منتجات اونلاين",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 560
+        }
+      ],
+      "autocomplete_best": 560,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 21,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 560 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع بالتقسيط",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 560
+        }
+      ],
+      "autocomplete_best": 560,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 22,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 560 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع لاعب في فيفا موبايل",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 559
+        }
+      ],
+      "autocomplete_best": 559,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 23,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 559 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "اقناع العميل بالخدمة",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 558
+        }
+      ],
+      "autocomplete_best": 558,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 24,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 558 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع الفاسد",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 558
+        }
+      ],
+      "autocomplete_best": 558,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 25,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 558 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق بالمحتوى",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 558
+        }
+      ],
+      "autocomplete_best": 558,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 26,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 558 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات اون لاين",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 558
+        }
+      ],
+      "autocomplete_best": 558,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 27,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 558 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع لاعب في دريم ليج 2026",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 557
+        }
+      ],
+      "autocomplete_best": 557,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 28,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 557 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع المباشر",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 557
+        }
+      ],
+      "autocomplete_best": 557,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 29,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 557 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق الالكتروني بالذكاء الاصطناعي",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 557
+        }
+      ],
+      "autocomplete_best": 557,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 30,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 557 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "فن اقناع العميل",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 557
+        }
+      ],
+      "autocomplete_best": 557,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 31,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 557 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات من الصفر",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 557
+        }
+      ],
+      "autocomplete_best": 557,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 32,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 557 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع اون لاين",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 556
+        }
+      ],
+      "autocomplete_best": 556,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 33,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 556 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع صلاح ابو المجد",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 556
+        }
+      ],
+      "autocomplete_best": 556,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 34,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 556 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "طريقة اقناع العميل بالمنتج",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 556
+        }
+      ],
+      "autocomplete_best": 556,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 35,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 556 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات مجاني",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 556
+        }
+      ],
+      "autocomplete_best": 556,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 36,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 556 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع الفاسد فقه حنفي تانيه ثانوي",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 555
+        }
+      ],
+      "autocomplete_best": 555,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 37,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 555 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق الشبكي",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 555
+        }
+      ],
+      "autocomplete_best": 555,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 38,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 555 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات السيارات",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 555
+        }
+      ],
+      "autocomplete_best": 555,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 39,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 555 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كيفية اقناع العميل بشراء المنتج",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 555
+        }
+      ],
+      "autocomplete_best": 555,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 40,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 555 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع على جوميا مصر",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 554
+        }
+      ],
+      "autocomplete_best": 554,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 41,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 554 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق دوباميكافين",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 554
+        }
+      ],
+      "autocomplete_best": 554,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 42,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 554 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "بودكاست اقناع العميل",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 554
+        }
+      ],
+      "autocomplete_best": 554,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 43,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 554 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات سيارات",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 554
+        }
+      ],
+      "autocomplete_best": 554,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 44,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 554 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كيفية التعامل مع العميل",
+      "autocomplete": [
+        {
+          "seed": "التعامل مع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 554
+        }
+      ],
+      "autocomplete_best": 554,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 45,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 554 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع اللعيبه في دريم ليج 2026",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 553
+        }
+      ],
+      "autocomplete_best": 553,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 46,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 553 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق على السوشيال ميديا",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 553
+        }
+      ],
+      "autocomplete_best": 553,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 47,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 553 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "طرق اقناع العميل بالمنتج",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 553
+        }
+      ],
+      "autocomplete_best": 553,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 48,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 553 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كيفية التعامل مع العميل الغاضب",
+      "autocomplete": [
+        {
+          "seed": "التعامل مع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 553
+        }
+      ],
+      "autocomplete_best": 553,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 49,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 553 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع الاسهم في ثاندر",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 552
+        }
+      ],
+      "autocomplete_best": 552,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 50,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 552 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع بالقسط حلال ام حرام",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 552
+        }
+      ],
+      "autocomplete_best": 552,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 51,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 552 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات للمبتدئين",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 552
+        }
+      ],
+      "autocomplete_best": 552,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 52,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 552 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كيفية اقناع العميل عبر الهاتف",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 552
+        }
+      ],
+      "autocomplete_best": 552,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 53,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 552 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كيفية التعامل مع العميل المتردد",
+      "autocomplete": [
+        {
+          "seed": "التعامل مع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 552
+        }
+      ],
+      "autocomplete_best": 552,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 54,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 552 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "طريقة التعامل مع العميل",
+      "autocomplete": [
+        {
+          "seed": "التعامل مع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 551
+        }
+      ],
+      "autocomplete_best": 551,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 55,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 551 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات ادوية",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 551
+        }
+      ],
+      "autocomplete_best": 551,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 56,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 551 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كيفية اقناع العميل",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 551
+        }
+      ],
+      "autocomplete_best": 551,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 57,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 551 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع حسابي في فيفا موبايل",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 550
+        }
+      ],
+      "autocomplete_best": 550,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 58,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 550 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "اساليب اقناع العميل",
+      "autocomplete": [
+        {
+          "seed": "اقناع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 550
+        }
+      ],
+      "autocomplete_best": 550,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 59,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 550 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع على جوميا",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 550
+        }
+      ],
+      "autocomplete_best": 550,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 60,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 550 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق الشخصي",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 550
+        }
+      ],
+      "autocomplete_best": 550,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 61,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 550 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التعامل مع مدفوعات العميل",
+      "autocomplete": [
+        {
+          "seed": "التعامل مع العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 550
+        }
+      ],
+      "autocomplete_best": 550,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "عميل"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 62,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 550 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات ai",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 550
+        }
+      ],
+      "autocomplete_best": 550,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 63,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 550 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "اقناع العميل",
+      "autocomplete": [],
+      "autocomplete_best": null,
+      "autocomplete_seeds": 0,
+      "trends": {
+        "geo": "EG",
+        "timeframe": "now 7-d",
+        "property": "youtube",
+        "mean_interest": 0.0,
+        "peak_interest": 0,
+        "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+        "read_at": "2026-12-16T12:34:07+02:00"
+      },
+      "niche_terms": [
+        "عميل",
+        "اقناع"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 64,
+      "rank_basis": "Google Trends relative interest, mean 0.0 over now 7-d on the YouTube property (EG), read in the browser; tie-broken by Google's autocomplete score"
+    },
+    {
+      "query": "التعامل مع العميل",
+      "autocomplete": [],
+      "autocomplete_best": null,
+      "autocomplete_seeds": 0,
+      "trends": {
+        "geo": "EG",
+        "timeframe": "now 7-d",
+        "property": "youtube",
+        "mean_interest": 0.0,
+        "peak_interest": 0,
+        "source_url": "https://trends.google.com/trends/explore?date=now%207-d&geo=EG&gprop=youtube",
+        "read_at": "2026-12-16T12:34:07+02:00"
+      },
+      "niche_terms": [
+        "عميل"
+      ],
+      "off_niche_terms": [],
+      "in_niche": true,
+      "rank": 65,
+      "rank_basis": "Google Trends relative interest, mean 0.0 over now 7-d on the YouTube property (EG), read in the browser; tie-broken by Google's autocomplete score"
+    },
+    {
+      "query": "objection handling in sales",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 1250
+        }
+      ],
+      "autocomplete_best": 1250,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 66,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 1250 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع على امازون مصر",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 1250
+        }
+      ],
+      "autocomplete_best": 1250,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "امازون"
+      ],
+      "in_niche": false,
+      "rank": 67,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 1250 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق بالعمولة",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 1100
+        }
+      ],
+      "autocomplete_best": 1100,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [
+        "بالعموله"
+      ],
+      "in_niche": false,
+      "rank": 68,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 1100 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع على امازون",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 700
+        }
+      ],
+      "autocomplete_best": 700,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "امازون"
+      ],
+      "in_niche": false,
+      "rank": 69,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 700 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling in life insurance",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 602
+        }
+      ],
+      "autocomplete_best": 602,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 70,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 602 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell on ebay",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 601
+        }
+      ],
+      "autocomplete_best": 601,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 71,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 601 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling car sales",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 601
+        }
+      ],
+      "autocomplete_best": 601,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 72,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 601 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training for beginners",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 601
+        }
+      ],
+      "autocomplete_best": 601,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 73,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 601 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع اللعيبه في بيس",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 601
+        }
+      ],
+      "autocomplete_best": 601,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "بيس"
+      ],
+      "in_niche": false,
+      "rank": 74,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 601 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع على نون",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 601
+        }
+      ],
+      "autocomplete_best": 601,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "نون"
+      ],
+      "in_niche": false,
+      "rank": 75,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 601 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق العقاري",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 601
+        }
+      ],
+      "autocomplete_best": 601,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [
+        "عقاري"
+      ],
+      "in_niche": false,
+      "rank": 76,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 601 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell on amazon",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 77,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling real estate",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 78,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training alex hormozi",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 79,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع على امازون",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "امازون"
+      ],
+      "in_niche": false,
+      "rank": 80,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "اسئلة الانترڤيو",
+      "autocomplete": [
+        {
+          "seed": "اسئلة العميل",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 600
+        }
+      ],
+      "autocomplete_best": 600,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 81,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 600 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell on depop",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 562
+        }
+      ],
+      "autocomplete_best": 562,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 82,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 562 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training techniques",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 562
+        }
+      ],
+      "autocomplete_best": 562,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 83,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 562 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell items on roblox",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 561
+        }
+      ],
+      "autocomplete_best": 561,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 84,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 561 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training videos",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 561
+        }
+      ],
+      "autocomplete_best": 561,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 85,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 561 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell on vinted",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 560
+        }
+      ],
+      "autocomplete_best": 560,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 86,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 560 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling high ticket sales",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 560
+        }
+      ],
+      "autocomplete_best": 560,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 87,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 560 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training andy elliott",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 560
+        }
+      ],
+      "autocomplete_best": 560,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 88,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 560 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات عقارات",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 560
+        }
+      ],
+      "autocomplete_best": 560,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [
+        "عقارات"
+      ],
+      "in_niche": false,
+      "rank": 89,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 560 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell on whatnot",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 559
+        }
+      ],
+      "autocomplete_best": 559,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 90,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 559 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling cold calling",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 559
+        }
+      ],
+      "autocomplete_best": 559,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 91,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 559 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training jeremy miner",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 559
+        }
+      ],
+      "autocomplete_best": 559,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 92,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 559 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع على نون مصر",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 559
+        }
+      ],
+      "autocomplete_best": 559,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "نون"
+      ],
+      "in_niche": false,
+      "rank": 93,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 559 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق بالعمولة امازون",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 559
+        }
+      ],
+      "autocomplete_best": 559,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [
+        "امازون",
+        "بالعموله"
+      ],
+      "in_niche": false,
+      "rank": 94,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 559 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات العقارات",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 559
+        }
+      ],
+      "autocomplete_best": 559,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [
+        "عقارات"
+      ],
+      "in_niche": false,
+      "rank": 95,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 559 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell on tiktok shop",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 558
+        }
+      ],
+      "autocomplete_best": 558,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 96,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 558 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling alex hormozi",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 558
+        }
+      ],
+      "autocomplete_best": 558,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 97,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 558 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training for women",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 558
+        }
+      ],
+      "autocomplete_best": 558,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 98,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 558 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع منتجات علي امازون",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 558
+        }
+      ],
+      "autocomplete_best": 558,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "امازون"
+      ],
+      "in_niche": false,
+      "rank": 99,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 558 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell cars in gta 6",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 557
+        }
+      ],
+      "autocomplete_best": 557,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 100,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 557 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling andy elliott",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 557
+        }
+      ],
+      "autocomplete_best": 557,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 101,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 557 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training grant cardone",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 557
+        }
+      ],
+      "autocomplete_best": 557,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 102,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 557 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell on facebook marketplace",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 556
+        }
+      ],
+      "autocomplete_best": 556,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 103,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 556 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling solar",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 556
+        }
+      ],
+      "autocomplete_best": 556,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 104,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 556 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training jordan belfort",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 556
+        }
+      ],
+      "autocomplete_best": 556,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 105,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 556 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق بالعمولة نون مصر",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 556
+        }
+      ],
+      "autocomplete_best": 556,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [
+        "بالعموله",
+        "نون"
+      ],
+      "in_niche": false,
+      "rank": 106,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 556 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell your avatar in roblox",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 555
+        }
+      ],
+      "autocomplete_best": 555,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 107,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 555 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling door to door sales",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 555
+        }
+      ],
+      "autocomplete_best": 555,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 108,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 555 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training door to door",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 555
+        }
+      ],
+      "autocomplete_best": 555,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 109,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 555 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع حساب بيس",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 555
+        }
+      ],
+      "autocomplete_best": 555,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "بيس"
+      ],
+      "in_niche": false,
+      "rank": 110,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 555 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell on etsy",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 554
+        }
+      ],
+      "autocomplete_best": 554,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 111,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 554 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling in b2b sales",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 554
+        }
+      ],
+      "autocomplete_best": 554,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 112,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 554 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training cold calling",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 554
+        }
+      ],
+      "autocomplete_best": 554,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 113,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 554 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع ملابس اون لاين",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 554
+        }
+      ],
+      "autocomplete_best": 554,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "ملابس"
+      ],
+      "in_niche": false,
+      "rank": 114,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 554 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell players in fc mobile",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 553
+        }
+      ],
+      "autocomplete_best": 553,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 115,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 553 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling jeremy miner",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 553
+        }
+      ],
+      "autocomplete_best": 553,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 116,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 553 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training cars",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 553
+        }
+      ],
+      "autocomplete_best": 553,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 117,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 553 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع على امازون امريكا",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 553
+        }
+      ],
+      "autocomplete_best": 553,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "امازون"
+      ],
+      "in_niche": false,
+      "rank": 118,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 553 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "كورس مبيعات عقارية",
+      "autocomplete": [
+        {
+          "seed": "كورس مبيعات",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 553
+        }
+      ],
+      "autocomplete_best": 553,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع",
+        "مبيعات",
+        "كورس"
+      ],
+      "off_niche_terms": [
+        "عقاري"
+      ],
+      "in_niche": false,
+      "rank": 119,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 553 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell digital products online",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 552
+        }
+      ],
+      "autocomplete_best": 552,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 120,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 552 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling matt ryder",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 552
+        }
+      ],
+      "autocomplete_best": 552,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 121,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 552 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training for insurance",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 552
+        }
+      ],
+      "autocomplete_best": 552,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 122,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 552 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق العقاري للمبتدئين",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 552
+        }
+      ],
+      "autocomplete_best": 552,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [
+        "عقاري"
+      ],
+      "in_niche": false,
+      "rank": 123,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 552 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell websites to local businesses",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 551
+        }
+      ],
+      "autocomplete_best": 551,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 124,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 551 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling shorts",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 551
+        }
+      ],
+      "autocomplete_best": 551,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 125,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 551 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training for contractors",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 551
+        }
+      ],
+      "autocomplete_best": 551,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 126,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 551 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "ازاي ابيع منتج علي امازون",
+      "autocomplete": [
+        {
+          "seed": "ازاي ابيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 551
+        }
+      ],
+      "autocomplete_best": 551,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "امازون"
+      ],
+      "in_niche": false,
+      "rank": 127,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 551 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "البيع بالعمولة",
+      "autocomplete": [
+        {
+          "seed": "البيع",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 551
+        }
+      ],
+      "autocomplete_best": 551,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "بيع"
+      ],
+      "off_niche_terms": [
+        "بالعموله"
+      ],
+      "in_niche": false,
+      "rank": 128,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 551 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "التسويق بالعمولة مع نون",
+      "autocomplete": [
+        {
+          "seed": "التسويق",
+          "lang": "ar",
+          "geo": "EG",
+          "suggest_relevance": 551
+        }
+      ],
+      "autocomplete_best": 551,
+      "autocomplete_seeds": 1,
+      "niche_terms": [
+        "تسويق"
+      ],
+      "off_niche_terms": [
+        "بالعموله",
+        "نون"
+      ],
+      "in_niche": false,
+      "rank": 129,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 551 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "how to sell cars in gta 5",
+      "autocomplete": [
+        {
+          "seed": "how to sell",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 550
+        }
+      ],
+      "autocomplete_best": 550,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 130,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 550 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "objection handling in insurance sales",
+      "autocomplete": [
+        {
+          "seed": "objection handling",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 550
+        }
+      ],
+      "autocomplete_best": 550,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 131,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 550 from 1 seed(s); no trend measurement for this term this run"
+    },
+    {
+      "query": "sales training for plumbers",
+      "autocomplete": [
+        {
+          "seed": "sales training",
+          "lang": "en",
+          "geo": "US",
+          "suggest_relevance": 550
+        }
+      ],
+      "autocomplete_best": 550,
+      "autocomplete_seeds": 1,
+      "niche_terms": [],
+      "off_niche_terms": [],
+      "in_niche": false,
+      "rank": 132,
+      "rank_basis": "Google autocomplete only: best suggestrelevance 550 from 1 seed(s); no trend measurement for this term this run"
+    }
+  ],
+  "keywords_in_niche": [
+    "البيع",
+    "التعامل مع العميل الغاضب",
+    "مبيعات",
+    "ازاي ابيع",
+    "اقناع العميل بالشراء",
+    "اعتراضات العملاء وكيفية الرد عليها",
+    "التسويق الالكتروني",
+    "كورس مبيعات كامل",
+    "التسويق الرقمي",
+    "كورس مبيعات صلاح ابو المجد",
+    "التعامل مع العميل الوقح",
+    "كورس مبيعات وتسويق",
+    "اعتراضات العميل",
+    "اقناع العميل بشراء منتج",
+    "البيع اون لاين",
+    "التسويق الالكتروني للمبتدئين",
+    "التعامل مع اعتراضات العميل",
+    "كورس مبيعات b2b",
+    "ازاي ابيع اللعيبه في فيفا",
+    "ازاي ابيع عربيه في جي تي اي 5",
+    "ازاي ابيع منتجات اونلاين",
+    "البيع بالتقسيط",
+    "ازاي ابيع لاعب في فيفا موبايل",
+    "اقناع العميل بالخدمة",
+    "البيع الفاسد",
+    "التسويق بالمحتوى",
+    "كورس مبيعات اون لاين",
+    "ازاي ابيع لاعب في دريم ليج 2026",
+    "البيع المباشر",
+    "التسويق الالكتروني بالذكاء الاصطناعي",
+    "فن اقناع العميل",
+    "كورس مبيعات من الصفر",
+    "ازاي ابيع اون لاين",
+    "البيع صلاح ابو المجد",
+    "طريقة اقناع العميل بالمنتج",
+    "كورس مبيعات مجاني",
+    "البيع الفاسد فقه حنفي تانيه ثانوي",
+    "التسويق الشبكي",
+    "كورس مبيعات السيارات",
+    "كيفية اقناع العميل بشراء المنتج",
+    "البيع على جوميا مصر",
+    "التسويق دوباميكافين",
+    "بودكاست اقناع العميل",
+    "كورس مبيعات سيارات",
+    "كيفية التعامل مع العميل",
+    "ازاي ابيع اللعيبه في دريم ليج 2026",
+    "التسويق على السوشيال ميديا",
+    "طرق اقناع العميل بالمنتج",
+    "كيفية التعامل مع العميل الغاضب",
+    "ازاي ابيع الاسهم في ثاندر",
+    "البيع بالقسط حلال ام حرام",
+    "كورس مبيعات للمبتدئين",
+    "كيفية اقناع العميل عبر الهاتف",
+    "كيفية التعامل مع العميل المتردد",
+    "طريقة التعامل مع العميل",
+    "كورس مبيعات ادوية",
+    "كيفية اقناع العميل",
+    "ازاي ابيع حسابي في فيفا موبايل",
+    "اساليب اقناع العميل",
+    "البيع على جوميا",
+    "التسويق الشخصي",
+    "التعامل مع مدفوعات العميل",
+    "كورس مبيعات ai",
+    "اقناع العميل",
+    "التعامل مع العميل"
+  ],
+  "keywords_off_niche": [
+    "objection handling in sales",
+    "البيع على امازون مصر",
+    "التسويق بالعمولة",
+    "البيع على امازون",
+    "objection handling in life insurance",
+    "how to sell on ebay",
+    "objection handling car sales",
+    "sales training for beginners",
+    "ازاي ابيع اللعيبه في بيس",
+    "البيع على نون",
+    "التسويق العقاري",
+    "how to sell on amazon",
+    "objection handling real estate",
+    "sales training alex hormozi",
+    "ازاي ابيع على امازون",
+    "اسئلة الانترڤيو",
+    "how to sell on depop",
+    "sales training techniques",
+    "how to sell items on roblox",
+    "sales training videos",
+    "how to sell on vinted",
+    "objection handling high ticket sales",
+    "sales training andy elliott",
+    "كورس مبيعات عقارات",
+    "how to sell on whatnot",
+    "objection handling cold calling",
+    "sales training jeremy miner",
+    "البيع على نون مصر",
+    "التسويق بالعمولة امازون",
+    "كورس مبيعات العقارات",
+    "how to sell on tiktok shop",
+    "objection handling alex hormozi",
+    "sales training for women",
+    "ازاي ابيع منتجات علي امازون",
+    "how to sell cars in gta 6",
+    "objection handling andy elliott",
+    "sales training grant cardone",
+    "how to sell on facebook marketplace",
+    "objection handling solar",
+    "sales training jordan belfort",
+    "التسويق بالعمولة نون مصر",
+    "how to sell your avatar in roblox",
+    "objection handling door to door sales",
+    "sales training door to door",
+    "ازاي ابيع حساب بيس",
+    "how to sell on etsy",
+    "objection handling in b2b sales",
+    "sales training cold calling",
+    "ازاي ابيع ملابس اون لاين",
+    "how to sell players in fc mobile",
+    "objection handling jeremy miner",
+    "sales training cars",
+    "البيع على امازون امريكا",
+    "كورس مبيعات عقارية",
+    "how to sell digital products online",
+    "objection handling matt ryder",
+    "sales training for insurance",
+    "التسويق العقاري للمبتدئين",
+    "how to sell websites to local businesses",
+    "objection handling shorts",
+    "sales training for contractors",
+    "ازاي ابيع منتج علي امازون",
+    "البيع بالعمولة",
+    "التسويق بالعمولة مع نون",
+    "how to sell cars in gta 5",
+    "objection handling in insurance sales",
+    "sales training for plumbers"
+  ],
+  "caveats": [
+    "Google Trends explore returned no relative-interest data this run (HTTP 429). Do not state a trend position from this file; read it in the cloud browser and pass it back in with --supplement.",
+    "Ranks are ordinal. Two terms can sit next to each other and differ by less than the measurement can see.",
+    "A missing term proves nothing about volume: autocomplete only offers what Google chooses to offer."
+  ],
+  "how_to_use": "Pick the topic from the top in-niche terms, then use the keyword exactly as it is spelled here in the title, the hook and the caption. Cite this file and the source read_at in the brief."
+}
