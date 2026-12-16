@@ -9,23 +9,20 @@
 - The hook line, written out.
 - Format and length: duration, frame size, fps, language, caption style.
 - The must-say facts, each with a source line. No unsourced number survives a signature.
-- The demand evidence: the phrase the episode is about, the pull file and its date, the evidence
-  rows, one line on why the episode can pay that phrase off, and the phrase the title leads with.
-  `## Demand` in the brief, per `skills/search-demand`. No pull, or a pull older than 7 days, is a
-  draft: the lesson can still be one sentence and the brief is still not ready.
 - The character-bible version the episode is built against.
 - What is out of scope.
 - The state: held, active, or dead.
 
+## Demand, from the keyword file
+
+- The topic is chosen from the newest `signals/keywords/YYYY-MM-DD.json`, not from a hunch. The brief carries a `## Demand` block: the keyword, the source id it came from, the value that source gave, and the `read_at`.
+- The keyword is spelled exactly as the file spells it. That spelling goes into the title and the hook, and the writer does not paraphrase it.
+- A brief with a topic and no Demand block is a draft. If every source in the file came back `not_measured` that day, the block says so in one line and the brief can still be signed: an unmeasured demand is written down, never estimated.
+- The skill behind the file is `skills/keyword-trends/SKILL.md` in this folder. It names what each source measures and what it cannot.
+
 ## What the next stage needs from it
 
 The lesson sentence, the hook, the beat budget, the must-say facts with their sources, and the tone. A writer who has to invent any of those is working without a brief.
-
-## The demand rule, in one line
-
-A phrase the episode cannot deliver is the wrong phrase however high it ranks: the title promises it
-and the first frame has to start paying. Keywords do not make a film get watched; the opening second
-does. Both sentences travel together, and both belong in the brief.
 
 ## Signed, not draft
 
