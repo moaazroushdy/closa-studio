@@ -31,3 +31,9 @@ its voice-direction sheet and declared emotion arc (one peak, real contrast).
 ## Signed, not draft
 
 Signed when the voice is intelligible with the text off, the loudness is measured on the delivered file, no window is bed-only, and every boundary is in the manifest.
+
+## Closa Sync voice casting (2026-12-17, mandatory)
+`../04-shots/skills/closa-sync/SKILL.md` — woman character =
+woman voice, man = man voice, narrator distinct; age/tone match
+the character bible; never pitch-shift to fake gender; hardest
+line audition + transcribe-back; garbled Arabic = veto.

@@ -21,3 +21,11 @@ Signed when every beat maps to a script line, no two consecutive beats share the
 ## Blocked
 
 A beat the material cannot carry is recorded here before it is rendered. Say what exists, what it can reach, and what it cannot.
+
+## Closa Sync (2026-12-17, mandatory)
+`skills/closa-sync/SKILL.md` — camera transitions land ON dialogue
+beats/speaker changes, never mid-word; dialogue shot >=2.0s,
+reaction >=1.2s; whips <=3 per 30s, no whip chains; settle hold
+>=40% of each shot. Fast rhythm from dialogue/edit, not camera
+chaos (user feedback on objection v2: transitions too fast and
+confusing). No shot list is signed without the sync timing table.

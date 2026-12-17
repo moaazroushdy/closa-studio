@@ -21,3 +21,9 @@ Two roles, one folder. The **editor** decides where the cut lands. The **assembl
 ## Signed, not draft
 
 Signed when the master matches the beat list, the cuts land on the voice, the captions are inside the box on every frame, the loudness target is met, and the output md5 is recorded.
+
+## Closa Sync edit (2026-12-17, mandatory)
+`../04-shots/skills/closa-sync/SKILL.md` — cuts only on beats/
+speaker changes/reactions, captions word-by-word in sync (gold
+current word, safe zone), silence = no caption + visible tension,
+whoosh only on real rationed transitions.

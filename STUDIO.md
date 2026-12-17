@@ -57,10 +57,10 @@ signed_at:
 | 01-script | It reads naturally aloud, every line has a visual beat and every beat has a line, captions fit the character limit, and the voice style is named. |
 | 02-sets | Every beat has a location, every plate is licensed and logged with its source URL, and the palette matches the bible. |
 | 03-wardrobe | The character prompt block matches the bible exactly, with no unexplained variation between beats. |
-| 04-shots | Every beat maps to a script line, no two consecutive beats share setup and framing (that is a jump cut), the caption safe box is respected, and the QA frame times are named. |
-| 05-sound | The voice is intelligible with the text off, loudness is measured against the target, no window is bed-only, and every phrase boundary is recorded. |
-| 06-edit | The master matches the beat list, cuts land on the voice, captions are inside the safe box, loudness is met, and the build is reproducible from the manifest. |
-| 07-qa | The gate returns PASS on the exact md5 that would publish, and every override is named with frame evidence. |
+| 04-shots | Every beat maps to a script line, no two consecutive beats share setup and framing (that is a jump cut), the caption safe box is respected, the QA frame times are named, and the closa-sync timing table passes (cuts on beats, dialogue >=2.0s, reaction >=1.2s, whips <=3/30s). |
+| 05-sound | The voice is intelligible with the text off, loudness is measured against the target, no window is bed-only, every phrase boundary is recorded, and closa-sync voice casting matches each character (woman=woman voice, man=man voice, narrator distinct). |
+| 06-edit | The master matches the beat list, cuts land on the voice per closa-sync, captions are word-synced inside the safe box, loudness is met, and the build is reproducible from the manifest. |
+| 07-qa | The gate returns PASS on the exact md5 that would publish, the closa-sync checklist (skill section 7) passes, and every override is named with frame evidence. |
 
 ## Two characters, two tiers, two bibles
 

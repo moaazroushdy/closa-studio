@@ -19,3 +19,9 @@
 ## Signed, not draft
 
 Signed when the gate returns PASS on that md5, every override is documented with evidence, and the director's office has seen the frame strip.
+
+## Closa Sync gate (2026-12-17, mandatory)
+`../04-shots/skills/closa-sync/SKILL.md` section 7 checklist is
+part of the gate: shot-length floors, whip rationing, voice
+gender match, caption word-sync, muted confusion test. A sync
+FAIL names the stage that owns the fix (04/05/06).
