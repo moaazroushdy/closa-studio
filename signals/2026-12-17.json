@@ -1,0 +1,515 @@
+{
+  "collected_at": "2026-12-17T05:45:00+02:00",
+  "collected_by": "signals agent (daily market signals)",
+  "window_days": 7,
+  "queries": [
+    {
+      "platform": "youtube",
+      "query": "إزاي تخلي العميل يحكي مشاكله",
+      "top_results": [
+        {
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
+          "views": 261936,
+          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
+        },
+        {
+          "handle": "Tamer Salah",
+          "title": "سعرك غالي ❗️٣ خطوات مهمة للرد على اعتراض العميل على السعر ❗️",
+          "views": 15394,
+          "url": "https://www.youtube.com/watch?v=AKXjcztkqFo"
+        },
+        {
+          "handle": "Saed Younes",
+          "title": "سر الإقناع الفوري | طريقة سحرية لتقنع أي شخص بما تريد وإغواء الآخرين",
+          "views": 479167,
+          "url": "https://www.youtube.com/watch?v=AeoN_22EYLg"
+        },
+        {
+          "handle": "أسامة الكلثمي - ذكاء اصطناعي",
+          "title": "كيف تبني اول وكيل ذكاء اصطناعي لك",
+          "views": 45131,
+          "url": "https://www.youtube.com/watch?v=jljydMqOfo0"
+        },
+        {
+          "handle": "زمبقولك كده - يوسف مجدي",
+          "title": "Discover the best ways to improve your speech",
+          "views": 569664,
+          "url": "https://www.youtube.com/watch?v=IGNJ3ZUF-uU"
+        },
+        {
+          "handle": "محمد عبدالعال_Mohamed Abd el aal",
+          "title": "اذكي طريقة نفسية تجعله مهوسا بك اذا كنت في علاقة عن بعد",
+          "views": 893856,
+          "url": "https://www.youtube.com/watch?v=C0tDW3g0J6Y"
+        },
+        {
+          "handle": "د.محمد الخالدي | Dr.Mohammed Alkhaldi",
+          "title": "#جسور | خمس قواعد للإقناع الخارق                                               المستشار محمد الخالدي",
+          "views": 354537,
+          "url": "https://www.youtube.com/watch?v=qG1CN_Agw7U"
+        },
+        {
+          "handle": "Sanaa rj Channel",
+          "title": "Secrets to a Successful Marriage with Dr. Ahmed Emara and How to Deal with a Hot-Tempered Husband",
+          "views": 232760,
+          "url": "https://www.youtube.com/watch?v=lJuWs0Q1kgo"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "الفرق بين الحاجة والرغبة في البيع",
+      "top_results": [
+        {
+          "handle": "عمرو الشوبكي - Amr Elshobaky",
+          "title": "الفرق بين الاحتياجات و الرغبات | ماذا يريد العميل ؟ | كورس أساسيات التسويق ٧ | عمرو الشوبكي",
+          "views": 39473,
+          "url": "https://www.youtube.com/watch?v=7BDkV0dBlAs"
+        },
+        {
+          "handle": "Dr. Osama Soliman",
+          "title": "Needs, Wants, and Demand",
+          "views": 1036,
+          "url": "https://www.youtube.com/watch?v=ExSmJSLiJPM"
+        },
+        {
+          "handle": "Mohamed Hamouda",
+          "title": "ماهو الفرق بين الحاجة والرغبة والطلب؟ - أسئلة التسويق",
+          "views": 7669,
+          "url": "https://www.youtube.com/watch?v=4O3xsQLoOCk"
+        },
+        {
+          "handle": "commbh",
+          "title": "الفرق بين الحاجة والرغبة #معلومة_تجارية",
+          "views": 10252,
+          "url": "https://www.youtube.com/watch?v=hlGbF3bZOhg"
+        },
+        {
+          "handle": "رائد التسويق - Market Pioneer",
+          "title": "الفرق بين الحاجة والرغبة وأهميته في التسويق #marketing #new #needsvswants",
+          "views": 95,
+          "url": "https://www.youtube.com/watch?v=7Et7PgbCBnM"
+        },
+        {
+          "handle": "اتعلم ادارة - Et3lm Edara",
+          "title": "الفرق بين الحاجة والرغبة والطلب- needs, wants and demands of customers",
+          "views": 3846,
+          "url": "https://www.youtube.com/watch?v=ebcCWVtKiT4"
+        },
+        {
+          "handle": "مهارات حقيقية Real Skills",
+          "title": "الفرق بين الرغبة والاحتياج والطلب | مهارات حقيقية",
+          "views": 2237,
+          "url": "https://www.youtube.com/watch?v=DiE4G2pc7DQ"
+        },
+        {
+          "handle": "احمد نشوان - Ahmed Nashwan",
+          "title": "مالفرق بين الحاجة والرغبة؟ وعلاقة هرم ماسلو للاحتياجات بعلم التسويق",
+          "views": 451,
+          "url": "https://www.youtube.com/watch?v=mn-CyuaXIn8"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "الدافع الحقيقي للشراء عند العميل",
+      "top_results": [
+        {
+          "handle": "علي عصام | التسويق التعليمي وهندسة الأكاديميات",
+          "title": "لن يشتري منك العميل... حتى تفهم دوافع قراره.",
+          "views": 138,
+          "url": "https://www.youtube.com/watch?v=qsPVxD4Auko"
+        },
+        {
+          "handle": "تجربة هاوس للمهارات",
+          "title": "دورة المبيعات العملية | 013 – دوافع الشراء العشرة: ليش يشتري العميل؟",
+          "views": 58,
+          "url": "https://www.youtube.com/watch?v=7qSaWesGXlw"
+        },
+        {
+          "handle": "بودكاست بدون ورق",
+          "title": "ما هو السر الحقيقي للنجاح؟ الذكاء أم الخطة والانضباط؟ | صلاح أبو المجد | بودكاست بدون ورق",
+          "views": 5187037,
+          "url": "https://www.youtube.com/watch?v=jiCezbNBNQE"
+        },
+        {
+          "handle": "LEAP Academy",
+          "title": "Mr. Essam Abdallah - The Secret Behind What Drives Customer Purchases",
+          "views": 1125,
+          "url": "https://www.youtube.com/watch?v=q4I-BuZzsdc"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "دوافع الشراء لدى العملاء والجانب النفسي من التسويق والمبيعات I ثابت حجازي",
+          "views": 61832,
+          "url": "https://www.youtube.com/watch?v=RnNeTE70Ils"
+        },
+        {
+          "handle": "إتعلم فن التسويق مع شيرين",
+          "title": "دوافع قرار الشراء عند العميل | التسويق و زيادة المبيعات",
+          "views": 145,
+          "url": "https://www.youtube.com/watch?v=WQgnFzCCJl4"
+        },
+        {
+          "handle": "Marawan Nassar",
+          "title": "قوة المشاعر وتأثيرها الحقيقي على الشراء وزيادة الأرباح",
+          "views": 148,
+          "url": "https://www.youtube.com/watch?v=AJaI4_AMw0M"
+        },
+        {
+          "handle": "Omar Saied | عمر سعيد",
+          "title": "Mastering the Customer's Mind: A Comprehensive Psychological Guide to Sales Mastery",
+          "views": 19058,
+          "url": "https://www.youtube.com/watch?v=Aj9S4cyY7y0"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "العميل بيشتري بالعاطفة ولا بالمنطق",
+      "top_results": [
+        {
+          "handle": "basyouni ahmed",
+          "title": "قرار شراء عقار.. العميل بيشتري بالعاطفة",
+          "views": 184,
+          "url": "https://www.youtube.com/watch?v=xR-NJOezRCQ"
+        },
+        {
+          "handle": "Haitham ibrahim mahmoud",
+          "title": "البيع بالعاطفه ولا بالعقل ؟؟#البيع_والشراء #العاطفة",
+          "views": 219,
+          "url": "https://www.youtube.com/watch?v=fBAiPTiSLeo"
+        },
+        {
+          "handle": "Mohamed Sherif محمد شريف",
+          "title": "The most dangerous way to convince a customer to buy anything | Mohamed Sherif",
+          "views": 261906,
+          "url": "https://www.youtube.com/watch?v=xDWNoezKqA4"
+        },
+        {
+          "handle": "Elite Trainer Academy",
+          "title": "Clients Buy On Emotion, Not Logic",
+          "views": 112,
+          "url": "https://www.youtube.com/watch?v=5IH92aXijFM"
+        },
+        {
+          "handle": "محمد جميل - رحلة كلوزر Mohamad Jameel Sales Closer",
+          "title": "السر النفسي الذي يمنع العميل من الشراء (وكيف تتغلب عليه ؟)",
+          "views": 7,
+          "url": "https://www.youtube.com/watch?v=RzTzVBpabQk"
+        },
+        {
+          "handle": "فلوسك هتعديك",
+          "title": "كيف تقنع العميل بالشراء؟ 7 أساليب نفسية تضاعف مبيعاتك في الخليج*",
+          "views": 76,
+          "url": "https://www.youtube.com/watch?v=9RmSoEKAkr4"
+        },
+        {
+          "handle": "Growth Reboot",
+          "title": "البيع اعتمادا على الجانب الانفعالي لدى المشتري | الفصل 4 | كتاب علم البيع",
+          "views": 51,
+          "url": "https://www.youtube.com/watch?v=5uSlgZUaIPE"
+        },
+        {
+          "handle": "Mohamed Sherif محمد شريف",
+          "title": "The 10 Fastest and Best Ways to Convince a Customer to Buy | Mohamed Sherif",
+          "views": 292166,
+          "url": "https://www.youtube.com/watch?v=4nyMDzNrCCo"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "أسئلة تكشف مشكلة العميل",
+      "top_results": [
+        {
+          "handle": "كشكول المنهج",
+          "title": "قبل ما تعرض منتجك: ٣ أسئلة تكشف احتياج العميل",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=GUzHp144MFA"
+        },
+        {
+          "handle": "One Minute Finance",
+          "title": "مقابلات اكتشاف المشكلات: الأسئلة الخمسة التي تكشف ما سيدفع العملاء المال لأجله",
+          "views": 6,
+          "url": "https://www.youtube.com/watch?v=I9PVtOkJpPA"
+        },
+        {
+          "handle": "Tokyo Japan Dale Carnegie TV",
+          "title": "هل مهاراتك في طرح الأسئلة على المشترين جيدة بما يكفي؟",
+          "views": 19,
+          "url": "https://www.youtube.com/watch?v=BRp0aWzhDBI"
+        },
+        {
+          "handle": "Khalid Hasanin - Dubai Real Estate",
+          "title": "الحلقة 10 | العميل مش دايمًا عايز يشتري… بس دايمًا عنده مشكلة!",
+          "views": 343,
+          "url": "https://www.youtube.com/watch?v=-EG86WakJr8"
+        },
+        {
+          "handle": "Matt Easton",
+          "title": "كيفية اكتشاف احتياجات العملاء المحتملين",
+          "views": 43,
+          "url": "https://www.youtube.com/watch?v=7RI5ELny050"
+        },
+        {
+          "handle": "Matt Easton",
+          "title": "كيف تجعل العملاء المحتملين يشاركونك المزيد من المعلومات",
+          "views": 126,
+          "url": "https://www.youtube.com/watch?v=ZnWcgcZbxQk"
+        },
+        {
+          "handle": "David Scott Peters",
+          "title": "5 أسئلة يجب على المديرين الإجابة عنها بعد كل مناوبة لحماية المطعم",
+          "views": 264,
+          "url": "https://www.youtube.com/watch?v=vwNDdRY2CaI"
+        },
+        {
+          "handle": "بالعرب - لنمو المتاجر الالكترونية",
+          "title": "كيف تختار شركة تصميم متجرك الإلكتروني؟ أسئلة تكشف الدليل ونطاق العمل",
+          "views": 3,
+          "url": "https://www.youtube.com/watch?v=lGzz_ro6r08"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "العميل بيقول أنا مرتاح معاك",
+      "top_results": [
+        {
+          "handle": "Ehab Mesallum",
+          "title": "رضا العملاء: 10 جمل ممنوع تقولها لعميلك الغاضب - د. إيهاب مسلم",
+          "views": 855792,
+          "url": "https://www.youtube.com/watch?v=YehCBVCCSCk"
+        },
+        {
+          "handle": "Aseer Al Idara - عـصيــر الإدارة",
+          "title": "فن التعامل مع العميل الغاضب وتهدئته في دقائق",
+          "views": 26892,
+          "url": "https://www.youtube.com/watch?v=pdsJ3SplUNE"
+        },
+        {
+          "handle": "Jade Pavilion TV",
+          "title": "Transmigrated as unwanted bastard, I am elite agent; modern wit made me war god!",
+          "views": 18611,
+          "url": "https://www.youtube.com/watch?v=UqRr7dklKvE"
+        },
+        {
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
+          "views": 186627,
+          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
+        },
+        {
+          "handle": "Rotana Classic - روتانا كلاسيك",
+          "title": "شاهد إسماعيل يس في خدمة العملاء",
+          "views": 121093,
+          "url": "https://www.youtube.com/watch?v=YYpn3-vB-5k"
+        },
+        {
+          "handle": "غزالة القمر",
+          "title": "أهانني مديري لأجل عشيقته، فاستقلت وأخذت كل العملاء، فأفلست الشركة فور رحيلي!#movie #drama",
+          "views": 12131,
+          "url": "https://www.youtube.com/watch?v=HNQjOpdN4sY"
+        },
+        {
+          "handle": "MoviesRoom 🍿",
+          "title": "عميل سري سابق بيحارب اخطر عصابات في العالم علشان ينتقم لبنته ويحاول يرجعها تاني ملخص مسلسل",
+          "views": 1259820,
+          "url": "https://www.youtube.com/watch?v=1hH5iSZ38mw"
+        },
+        {
+          "handle": "روتانا خليجية",
+          "title": "مسلسل شباب البومب 10 - الحلقه الرابعة والعشرون \" العميل أولا \" 4K",
+          "views": 24033198,
+          "url": "https://www.youtube.com/watch?v=V1EHSDrhcno"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "handle": "ثابت حجازي",
+      "platform": "youtube",
+      "latest_upload": "2026-12-15",
+      "recent": [
+        {
+          "title": "أنت تتحدث عن منتجك... لكن عميلك يفكر في شيء آخر تماماً! | ثابت حجازي",
+          "views": 8568,
+          "published": "2026-12-15",
+          "url": "https://www.youtube.com/watch?v=h1zphu5j4wQ"
+        },
+        {
+          "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
+          "views": 7243,
+          "published": "2026-11-19",
+          "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ"
+        },
+        {
+          "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
+          "views": 38141,
+          "published": "2026-07-14",
+          "url": "https://www.youtube.com/watch?v=c2inBGVsG8A"
+        },
+        {
+          "title": "جلسة استشارية تسويقية مع خبراء التسويق",
+          "views": 9930,
+          "published": "2026-07-03",
+          "url": "https://www.youtube.com/watch?v=S1PodZiiZg0"
+        },
+        {
+          "title": "الدكتور ثابت حجازي Dr. Thabit Hejazi Live Stream",
+          "views": 0,
+          "published": "2026-06-30",
+          "url": "https://www.youtube.com/watch?v=maLibFrficY"
+        },
+        {
+          "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
+          "views": 7312,
+          "published": "2026-06-20",
+          "url": "https://www.youtube.com/watch?v=ebqjG7E9_so"
+        }
+      ]
+    },
+    {
+      "handle": "وسيم ماجد",
+      "platform": "youtube",
+      "latest_upload": "2026-12-03",
+      "recent": [
+        {
+          "title": "ما الفرق بين الكوتشنج و الفيدباك ؟ |وسيم ماجد",
+          "views": 332,
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/Oad-myXneO4"
+        },
+        {
+          "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
+          "views": 290,
+          "published": "2026-11-21",
+          "url": "https://www.youtube.com/shorts/u6EBssYuiLw"
+        },
+        {
+          "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
+          "views": 427,
+          "published": "2026-11-12",
+          "url": "https://www.youtube.com/shorts/FJWuiXHNafk"
+        },
+        {
+          "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
+          "views": 109,
+          "published": "2026-11-07",
+          "url": "https://www.youtube.com/shorts/woFCb6QAF6I"
+        },
+        {
+          "title": "موظف ينجز المهام بسرعة، لكن أخطاءه كثيرة… كيف تتعامل معه؟ |وسيم ماجد",
+          "views": 154,
+          "published": "2026-10-28",
+          "url": "https://www.youtube.com/watch?v=OUXEscxps1A"
+        },
+        {
+          "title": "الموظف المعترض: كيف تتعامل معه بذكاء بدون ما تخسر الفريق؟| المدير الفعال |وسيم ماجد",
+          "views": 221,
+          "published": "2026-09-29",
+          "url": "https://www.youtube.com/watch?v=azBNE7cEbHY"
+        }
+      ]
+    },
+    {
+      "handle": "مصطفى نوارج",
+      "platform": "youtube",
+      "latest_upload": "2026-12-15",
+      "recent": [
+        {
+          "title": "معنديش خبرة فالتسويق!!!",
+          "views": 734,
+          "published": "2026-12-15",
+          "url": "https://www.youtube.com/shorts/jXNm0AODWhI"
+        },
+        {
+          "title": "#مصطفى_نوارج #حواديت_تسويقية #بيع #تسويق",
+          "views": 284,
+          "published": "2026-12-13",
+          "url": "https://www.youtube.com/shorts/uh7LJtxlQIs"
+        },
+        {
+          "title": "العروض والإعلانات والمبيعات الفورية!",
+          "views": 162,
+          "published": "2026-12-12",
+          "url": "https://www.youtube.com/shorts/-TZuXjc3mQs"
+        },
+        {
+          "title": "التسويق والفكرة المبدعة!!",
+          "views": 569,
+          "published": "2026-12-09",
+          "url": "https://www.youtube.com/shorts/7Sdnl9QHLdY"
+        },
+        {
+          "title": "البائع الناجح هو اللي بيسمع كتير!",
+          "views": 1437,
+          "published": "2026-12-08",
+          "url": "https://www.youtube.com/shorts/XyFpfsUZ2RQ"
+        },
+        {
+          "title": "شغل زي الفل بس من غير سيستم!!",
+          "views": 1554,
+          "published": "2026-12-06",
+          "url": "https://www.youtube.com/shorts/WEGHh5KWuBQ"
+        }
+      ]
+    }
+  ],
+  "comment_themes": [
+    {
+      "theme": "١٤ من ٢٠ تعليق مدح قصير من غير أي سؤال عن الموضوع — الفيديو بيوصل للناس ومش بيفتح نقاش",
+      "count": 14,
+      "example": "شكرا جدا دكتور عمرو حقيقى شرح حضرتك بسيط ومفهوم",
+      "source": "٢٠ تعليق مقروء على «الفرق بين الاحتياجات و الرغبات | ماذا يريد العميل؟» (٣٩٤٧٣ مشاهدة)، قرأتها ٢٠٢٦-١٢-١٧"
+    },
+    {
+      "theme": "تعليق واحد بيقول المحتوى معروف ومفيش فيه إضافة جديدة وحاسة إنها تايهة — إشارة إن مستوى الأساسيات مش بيشبع حد شغال في المجال",
+      "count": 1,
+      "example": "ليه بحس ان حضرتك بتقول حاجات انا عارفاها مفيش اضافة جديد مش عارفه ده ممكن يفيد بإيه حاسه اني تايهه",
+      "source": "نفس الـ٢٠ تعليق، ٢٠٢٦-١٢-١٧"
+    }
+  ],
+  "own": [
+    {
+      "scope": "reading",
+      "reading": "مفيش ريلاي من Studio النهاردة لحد ٠٥:٤٥: الريلاي اليومي بيوصل من main، ومافيش ملف جديد في مكاني، فالقسم ده فاضي بقصد ومش فيه أرقام من إمبارح متقاسة على إنها النهاردة.",
+      "basis": "checked /downloads for own-channel-daily-*.json at 2026-12-17 05:43-05:45 Cairo; newest file is the 2026-12-16 05:44 relay",
+      "rounded": false,
+      "window_end": "2026-12-17",
+      "window_label": "مفيش قراءة النهاردة",
+      "read_at": "2026-12-17T05:45:00+02:00",
+      "source": "own check by the signals agent",
+      "note": "لو الريلاي وصل قبل ١٠:١٥ هعمل re-cut وأبعت تاني؛ غير كده أول أرقام جديدة في ملف ٢٠٢٦-١٢-١٨"
+    }
+  ],
+  "market_facts": [
+    {
+      "claim": "سعر الدولار ثابت تقريبًا بعد طلوعه امبارح",
+      "number": "١ دولار = ٥٤٫٢٤٣٥٧٦ جنيه (تحديث المزوّد ٢٠٢٦-١٢-١٦ ٠٠:٠٢ UTC) مقابل ٥٤٫٢٥٧٧٠٢ في ٢٠٢٦-١٢-١٥ — نزل ٠٫٠١٤ جنيه يعني ٠٫٠٣٪، ثابت عمليًا",
+      "source_url": "https://open.er-api.com/v6/latest/USD",
+      "read_date": "2026-12-17"
+    },
+    {
+      "claim": "فيديو حجازي الجديد بيكسب أسرع من أي حاجة نزلت الأسبوع ده، ونوارج كمان بيتسارع",
+      "number": "حجازي: ٤٨٢١ مشاهدة أول يوم ← ٨٥٦٨ بعد ٢٤ ساعة (+٣٧٤٧). نوارج: ٢٢٧ ← ٧٣٤ (+٥٠٧). وسيم ماجد: ٣٣٢ لليوم الخامس على نفس الفيديو",
+      "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCg3VK2Qwa45kd9ckMwNzq3g",
+      "read_date": "2026-12-17"
+    },
+    {
+      "claim": "موضوع «الدافع الحقيقي للشراء» و«أسئلة تكشف مشكلة العميل» فاضي بالعربي — الأرقام تحت ٢٠٠ مشاهدة",
+      "number": "«الدافع الحقيقي للشراء عند العميل»: ١٣٨ و٥٨ مشاهدة؛ «أسئلة تكشف مشكلة العميل»: ٠ و٦ و١٩ مشاهدة؛ «العميل بيشتري بالعاطفة ولا بالمنطق»: ١٨٤ و٢١٩؛ مقابل «الفرق بين الحاجة والرغبة» بـ٣٩٤٧٣ مشاهدة لفيديو واحد من عمرو الشوبكي",
+      "source_url": "https://www.youtube.com/results?search_query=%D8%A3%D8%B3%D8%A6%D9%84%D8%A9+%D8%AA%D9%83%D8%B4%D9%81+%D9%85%D8%B4%D9%83%D9%84%D8%A9+%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%84",
+      "read_date": "2026-12-17"
+    },
+    {
+      "claim": "عرض MTMS داخل في آخر ١٤ يوم",
+      "number": "دورة احتراف المبيعات ٦٠٠٠ جنيه ← ٤٩٩٩ لحد ٣١/١٢/٢٠٢٦، مدة ٢٤ ساعة، وضمان استرداد ٣٠ يوم؛ فاضل ١٤ يوم من ٢٠٢٦-١٢-١٧",
+      "source_url": "https://mtms.com.eg/index.php/professional-sales-course/",
+      "read_date": "2026-12-17"
+    }
+  ]
+}
