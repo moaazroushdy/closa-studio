@@ -37,3 +37,7 @@ Input, not studio work: `signals/` is written by the market-signals agent only. 
 ## Media
 
 Renders, stills and audio do not live here. Each stage writes a manifest with the file path, size and md5. The repo holds the decisions and the checksums, not the bytes.
+
+
+## Presentation Opening Gate (owner 2026-12-18)
+Mandatory `presentation-opening-video` skill before script/render: first 2 seconds, muted, stranger knows topic + stakes + open question (دخلة جامدة from legendary-presentations). No title/logo/agenda/definition first. Declaration + Gates G-OPEN-1..6; fail = rework opening.
