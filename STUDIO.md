@@ -133,5 +133,6 @@ Name every file so the name tells you what it is: `ep013-beat04-v2.png`, never `
 
 Files appearing is not a handoff. A stage is done when the next stage has read its artifact and confirmed it is usable: it opened the files, the hashes matched, and nothing needed to build is missing. That confirmation is written at the top of the consuming stage's artifact, with a timestamp and the hash it verified. Without it, the stage stays `review`, whatever the producing agent's folder looks like.
 
-## Fine-Arts Character Drawing wiring (2026-12-17)
-Skill: `03-wardrobe/skills/fine-arts-character-drawing/SKILL.md` — user conditional order ("ولو طلعت حلوة حطها فى البايبلاين بتاع كل الفيديو ريبوز واعمل كومييت"), condition MET: v3 character art passed the beauty rubric (Sami avg ~8.8, Leila ~8.9; appeal/anatomy/silhouette/expression/color/consistency all ≥8). **Character-art QC gate — mandatory whenever a film/explainer has drawn or generated characters, before render/publish:** the character sheet is scored on the beauty rubric (appeal / anatomy / silhouette / expression / color / consistency), **avg ≥8 and no axis <7**, else regenerate/rework — no publish below the bar. **Kindergarten Figure ban:** crude code-drawn figures are banned as final art; generated/painted art at the beauty bar is mandatory (code may composite, rig and animate approved art, never originate final character drawing below the bar). Never lowers existing rules.
+
+## Presentation Opening Gate (owner 2026-12-18)
+Mandatory `presentation-opening-video` skill before script/render: first 2 seconds, muted, stranger knows topic + stakes + open question (دخلة جامدة from legendary-presentations). No title/logo/agenda/definition first. Declaration + Gates G-OPEN-1..6; fail = rework opening.
