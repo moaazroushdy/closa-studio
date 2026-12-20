@@ -95,6 +95,22 @@ partial_payoff_at, full_payoff_at, rehook_at}`) — راجع
 - QC: watch the whole film muted first (must read as a two-person scene with
   changing cards), then with voice (every card spoken, nothing on a face).
 
+## Glyph gate (mandatory, before export)
+
+Every rendered font must be checked against every character in the copy
+*before* the frames are built, not after:
+
+- No symbols in on-screen Arabic: `:` `-` `—` `=` `/` are replaced with
+  Arabic words («يعني»، «مش»، ...). A missing glyph renders as an empty box
+  (▯) and the owner rejects the film for it.
+- The pipeline runs a pre-flight that reads the font's own cmap and walks every
+  text field of the film config; if any character is not in the font it stops
+  the build and names the field, character and string (`GLYPH GATE`).
+- Reference implementation: `filmcheck.py` (fontTools cmap scan over the config
+  dict) called at the top of `film_build.py`/`filmD.py` before any PNG is drawn.
+- A film is not sent until the gate passes *and* a rendered frame containing
+  each card has been inspected as pixels.
+
 ## Anti-patterns (all rejected by the owner)
 
 - A still image with animated numbers.
@@ -102,3 +118,4 @@ partial_payoff_at, full_payoff_at, rehook_at}`) — راجع
 - A scoreboard strip carrying the numbers.
 - One 5s clip looped 4–5 times as the whole film.
 - Music bed.
+- Any symbol in an on-screen Arabic card (box glyph).
