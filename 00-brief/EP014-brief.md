@@ -4,7 +4,7 @@ episode: EP014
 version: v1
 status: draft
 owner: director's office
-reads: CHARACTER-BIBLE-LINA.md@v1, skills/owner-reference-film/SKILL.md@a519b7e
+reads: CHARACTER-BIBLE-LINA.md@v1, skills/owner-reference-film/SKILL.md@c54f67e
 signed_by:
 signed_at:
 ```
