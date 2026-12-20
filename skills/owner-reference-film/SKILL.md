@@ -38,6 +38,24 @@ this file: `reference-storyboard.png`.
   i.e. the film closes on the strongest skill and a call.
 - **Duration ~50s**, voiced Arabic, no music.
 
+## الهوك — بند إجباري قبل أي سكربت (أمر صاحب الحساب، 20 ديسمبر 2026)
+
+كل هوك في هذا الفورمات لازم يجاوب على تلات أسئلة قبل ما يتكتب. هوك مش
+مجاوب على التلاتة = مرفوض، ومفيش سكربت ولا رندر:
+
+1. **بتكلم مين بالظبط؟** شريحة واحدة بقيودها — «راجل فوق الخمسين ووقته
+   ضيق»، مش «أي حد».
+2. **هيستفيد إيه؟** الفايدة في أول جملة، مش بعدها.
+3. **ليه يثق فيك؟** دليل أو خبرة محددة.
+
+«البيع مش حظ» مرفوض: عام، مفيش فيه مين، ومفيش فيه ليه يثق. الهوك المعتمد
+يتكتب في إعلان الهوك في البريف (00-brief) بحقول التصنيف الكاملة
+(`hook: {types, segment, gain_in_first_line, trust, source_scene, frame0_visual,
+onscreen_text_0_4_words, first_line, first_sound, open_question, stakes,
+partial_payoff_at, full_payoff_at, rehook_at}`) — راجع
+`skills/hook-taxonomy-mandatory/SKILL.md` للتصنيف والقانون الكامل، و
+`00-brief/EP014-brief.md` لمثالين مجاوبين على التلاتة.
+
 ## Hard rules that follow from it
 
 1. Two characters minimum, in a scene, facing each other. A single character
