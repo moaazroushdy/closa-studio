@@ -125,3 +125,15 @@ callback. Adaptation here: most-exciting-scene cold open for stories; anticipati
 measure VVSA/stayed + APV/completion, predicted vs realised logged.
 Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
 claim, lead-magnet engagement, not proof); no hook guarantees virality.
+
+<!-- owner-reference-film:v1 -->
+## Owner reference film — the format bar (owner 2026-12-20)
+The owner's own published Closa film is the bar every new character film is measured
+against: `skills/owner-reference-film/SKILL.md`, with its 51-frame storyboard stored
+beside it as `reference-storyboard.png`. Reference film: «5 مهارات أساسية تخلي العميل
+يشتري منك بنفسه», 0:50, https://www.youtube.com/watch?v=lXRE0rWaMMw (published
+2026-12-20 16:39). Two characters in one sales scene facing each other, a stable
+two-shot, a corner brand label, a counting skill badge, Arabic subtitle lines with one
+highlighted keyword, in-scene Arabic skill and percentage cards whose numbers land on
+the spoken words, voiced, no music, 45-55s. A single character talking to camera, a
+24s film, or the bottom scoreboard strip is not this format.
