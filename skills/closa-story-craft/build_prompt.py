@@ -35,11 +35,10 @@ HEADER = (
 
 FOOTER = (
     "Framing: vertical 9:16, chest-up, she fills the frame, three-quarter to "
-    "camera or facing the lens, mid-sentence or mid-reaction, eyes on the lens, "
-    "warm open smile. The setting reads clearly behind her but stays softly "
-    "blurred so her face is the sharpest thing in frame. Warm bright light, "
-    "cheerful warm grade, sharp focus on the eyes and the object. No text, no "
-    "watermark, no logos, no other people."
+    "camera or facing the lens, mid-sentence or mid-reaction, eyes on the lens. "
+    "The setting reads clearly behind her but stays softly blurred so her face "
+    "is the sharpest thing in frame. Warm bright light, sharp focus on the eyes "
+    "and the object. No text, no watermark, no logos, no other people."
 )
 
 GATES = [
@@ -50,6 +49,7 @@ GATES = [
     ("G5", "identity", "face matches characters/yusra/yusra-ref-face.jpg at face-crop zoom"),
     ("G6", "place continuity", "one location family per episode unless the script changes room"),
     ("G7", "no borrowed objects", "every background element answers 'she owns this because ...'"),
+    ("G8", "expression fits the beat", "the face matches the subject's expression line, not the reference photo's smile; a pressure beat never beams"),
 ]
 
 
@@ -69,6 +69,7 @@ def build(data, subject_key, obj, episode):
 
     place = row["place"]
     wardrobe = row["wardrobe"]
+    expression = row.get("expression") or ""
     hands = row["hands"]
     exclusions = list(dict.fromkeys(data["exclusions_default"] + row.get("exclusions", [])))
 
@@ -93,6 +94,7 @@ def build(data, subject_key, obj, episode):
                 "height": hands["height"],
                 "facing": hands["facing"],
             },
+            "expression": expression,
             "background": row["background"],
             "empty_space": row["empty_space"],
             "exclusions": exclusions,
@@ -114,6 +116,8 @@ def build(data, subject_key, obj, episode):
             "and large enough to read on a phone." % (
                 hands["verb"], obj, hands["height"], hands["facing"]
             ),
+            "Expression: %s. Do not default to the smile in the reference photograph "
+            "when the beat is not a warm one." % expression,
             "Behind her: %s. Every one of these is hers. %s" % (
                 ", ".join(row["background"]),
                 "The frame is full behind her." if row["empty_space"] == "filled"

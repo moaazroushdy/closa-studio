@@ -326,3 +326,21 @@ read, it is marked **judgment** in `SOURCES.md`. The judgment list is short and
 deliberately visible, because the owner's rule is that a rule without a source
 must not pretend to have one. If he wants fifty, the honest route is fifty
 sources over time, added to `SOURCES.md` as they are read, not fifty names now.
+
+## Expression is a field, not a house style (added 2026-12-21)
+
+The first version of this skill carried "warm open smile" in the footer, so every
+subject got the same face. On EP014 (subject `objection`, accent job "pressure")
+that produced stills beaming through a beat about a customer who will not answer,
+and the image route follows the reference photograph's smile more strongly than
+it follows a sentence asking for the opposite.
+
+So: every subject in `lookup.json` carries an `expression` line, `build_prompt.py`
+prints it into the prompt and into the block, and gate **G8** checks it - the face
+matches the subject's line, and a pressure or loss beat never beams. Warm and open
+is right for `first_impression` and `training`; it is wrong for `objection`,
+`lost_customer`, `margin` and `complaint`.
+
+The reference crop is a smiling photograph. When a beat needs a closed mouth,
+say so in the expression line and still expect to cull: on EP014 three of eight
+generated stills came back smiling anyway and were dropped from the cut.
