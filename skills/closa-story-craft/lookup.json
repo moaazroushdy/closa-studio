@@ -66,7 +66,14 @@
         "height": "chest",
         "facing": "flat to lens"
       },
-      "expression": "warm and open, a small confident smile - she is telling you the number plainly",
+      "expression": {
+        "label": "plain and confident",
+        "mouth": "lips together, corners level, no teeth",
+        "eyes": "direct to lens, steady",
+        "brows": "neutral, no lift",
+        "jaw": "relaxed, chin level",
+        "intensity": "contained; she is stating a number, not selling it"
+      },
       "background": [
         "jar shelf she stocked",
         "till she owns",
@@ -96,7 +103,14 @@
         "height": "chest",
         "facing": "three-quarters to lens, thumb on the clause"
       },
-      "expression": "level and closed, mouth shut, brows slightly drawn - the customer has just said no, nothing here is good news yet",
+      "expression": {
+        "label": "level and closed",
+        "mouth": "lips together, corners level, no teeth",
+        "eyes": "direct to lens, slight lower-lid tension",
+        "brows": "inner ends drawn down a few millimetres",
+        "jaw": "relaxed, chin level",
+        "intensity": "held back; no smile, no frown - the customer has just said no"
+      },
       "background": [
         "the chair the customer sat in",
         "the counter edge",
@@ -126,7 +140,14 @@
         "height": "chest",
         "facing": "to lens"
       },
-      "expression": "patient and flat, mouth closed - she is listening to a script, not selling",
+      "expression": {
+        "label": "patient and flat",
+        "mouth": "closed, corners neutral",
+        "eyes": "on the lens, unfocused middle distance",
+        "brows": "level",
+        "jaw": "relaxed",
+        "intensity": "low; listening to a script, not selling"
+      },
       "background": [
         "monitors she works at",
         "her headset stand",
@@ -156,7 +177,14 @@
         "height": "chest",
         "facing": "three-quarters"
       },
-      "expression": "steady and matter-of-fact, mouth closed - she is sending a second message to someone who went quiet",
+      "expression": {
+        "label": "steady and matter-of-fact",
+        "mouth": "closed, corners level",
+        "eyes": "down to the phone then up to the lens",
+        "brows": "slight inner lift",
+        "jaw": "relaxed",
+        "intensity": "quiet resolve; a second message to someone who went quiet"
+      },
       "background": [
         "her notebook",
         "a cup she used",
@@ -186,7 +214,14 @@
         "height": "chest",
         "facing": "flat to lens"
       },
-      "expression": "firm and level, chin slightly down, no smile - a promise is a serious thing to make",
+      "expression": {
+        "label": "firm and level",
+        "mouth": "closed, corners set slightly down",
+        "eyes": "direct to lens, held",
+        "brows": "inner ends down",
+        "jaw": "set, chin a few millimetres down",
+        "intensity": "serious; a promise is a serious thing to make"
+      },
       "background": [
         "receipt book",
         "stamp pad",
@@ -215,7 +250,14 @@
         "height": "desk level, lifted into chest height for the hook",
         "facing": "three-quarters"
       },
-      "expression": "small wry half-smile, chin down - she is telling you to go and do it, not selling you joy",
+      "expression": {
+        "label": "wry half-smile",
+        "mouth": "closed, one corner raised a few millimetres, no teeth",
+        "eyes": "direct to lens, crinkled at the outer corners",
+        "brows": "one raised slightly",
+        "jaw": "relaxed, chin down",
+        "intensity": "dry; telling you to go and do it"
+      },
       "background": [
         "the form she wrote",
         "her pen pot",
@@ -244,7 +286,14 @@
         "height": "chest",
         "facing": "screen tilted to lens"
       },
-      "expression": "careful and closed, brows drawn - she is doing arithmetic that has to work",
+      "expression": {
+        "label": "careful and closed",
+        "mouth": "lips together, corners down",
+        "eyes": "off-lens, then back to the lens",
+        "brows": "inner ends drawn down",
+        "jaw": "set",
+        "intensity": "concentrated; arithmetic that has to work"
+      },
       "background": [
         "cartons she stacked",
         "shelf labels she wrote",
@@ -273,7 +322,14 @@
         "height": "chest",
         "facing": "flat to lens"
       },
-      "expression": "plain and level, mouth closed - this is a fact about a date, not a celebration",
+      "expression": {
+        "label": "plain and level",
+        "mouth": "closed, corners level",
+        "eyes": "direct to lens",
+        "brows": "neutral",
+        "jaw": "relaxed",
+        "intensity": "matter-of-fact; a date, not a celebration"
+      },
       "background": [
         "the shutter she opens",
         "crates she received",
@@ -303,7 +359,14 @@
         "height": "chest",
         "facing": "three-quarters"
       },
-      "expression": "focused and level, mouth closed - she is counting what is actually on the shelf",
+      "expression": {
+        "label": "focused and level",
+        "mouth": "closed",
+        "eyes": "down to the shelf, up to the lens",
+        "brows": "slight draw",
+        "jaw": "relaxed",
+        "intensity": "counting what is actually there"
+      },
       "background": [
         "boxes she counted",
         "shelf edge",
@@ -332,7 +395,14 @@
         "height": "chest",
         "facing": "three-quarters"
       },
-      "expression": "sober and level, mouth closed - the number is thin and she knows it",
+      "expression": {
+        "label": "sober and level",
+        "mouth": "closed, corners slightly down",
+        "eyes": "direct to lens",
+        "brows": "inner ends down",
+        "jaw": "set",
+        "intensity": "thin numbers; she knows it"
+      },
       "background": [
         "her ledger",
         "the desk she works at",
@@ -362,7 +432,14 @@
         "height": "chest",
         "facing": "three-quarters"
       },
-      "expression": "warm and open, a real smile - she is teaching someone she likes",
+      "expression": {
+        "label": "warm and open",
+        "mouth": "open smile, upper teeth showing",
+        "eyes": "direct to lens, crinkled",
+        "brows": "raised slightly",
+        "jaw": "relaxed",
+        "intensity": "full; teaching someone she likes"
+      },
       "background": [
         "the stool the trainee used",
         "her notebook",
@@ -392,7 +469,14 @@
         "height": "waist, lifted to chest for the hook",
         "facing": "to lens"
       },
-      "expression": "flat and quiet, mouth closed - the sale is already gone",
+      "expression": {
+        "label": "flat and quiet",
+        "mouth": "closed, corners down",
+        "eyes": "averted slightly, then to the lens",
+        "brows": "inner ends up",
+        "jaw": "slack",
+        "intensity": "low; the sale is already gone"
+      },
       "background": [
         "the empty chair",
         "the counter",
@@ -422,7 +506,14 @@
         "height": "chest",
         "facing": "flat to lens"
       },
-      "expression": "steady and apologetic, mouth closed, brows up - she is taking the hit without arguing",
+      "expression": {
+        "label": "steady and apologetic",
+        "mouth": "closed, corners down",
+        "eyes": "direct to lens",
+        "brows": "inner ends up",
+        "jaw": "relaxed",
+        "intensity": "taking the hit without arguing"
+      },
       "background": [
         "the counter",
         "her returns box",
@@ -452,7 +543,14 @@
         "height": "chest",
         "facing": "flat to lens"
       },
-      "expression": "warm and open, a real smile - first contact, the door is still wide open",
+      "expression": {
+        "label": "warm and open",
+        "mouth": "open smile, upper teeth showing",
+        "eyes": "direct to lens, crinkled",
+        "brows": "raised slightly",
+        "jaw": "relaxed",
+        "intensity": "full; first contact, the door is wide open"
+      },
       "background": [
         "the shutter she raises",
         "her doorway",
@@ -465,5 +563,5 @@
       ]
     }
   },
-  "expression_rule": "Expression is per subject, not per channel. The footer no longer carries a smile for every beat: a subject whose accent job is pressure or loss reads level and closed, and a subject that is first contact or teaching reads warm and open. The hook frame may not beam when the beat is an objection."
+  "expression_rule": "Expression is physical, not a mood word. Each subject carries mouth, eyes, brows, jaw and intensity, because \"warm\" and \"serious\" do not tell a renderer what to draw. The footer carries no smile for any beat; a pressure or loss beat never beams. Taken from the 2026-12-21 external review (see CHANGELOG.md)."
 }

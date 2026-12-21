@@ -344,3 +344,54 @@ is right for `first_impression` and `training`; it is wrong for `objection`,
 The reference crop is a smiling photograph. When a beat needs a closed mouth,
 say so in the expression line and still expect to cull: on EP014 three of eight
 generated stills came back smiling anyway and were dropped from the cut.
+
+## Three layers, never blended (v2, 2026-12-21)
+
+Every line in a block belongs to exactly one layer, and the block says which:
+
+1. **What the episode says** - the script's own evidence. Immutable. A line of
+   dialogue, a beat, a named object. Nothing is added here by this skill.
+2. **What the director decides visually** - the interpretation: where she stands,
+   what she wears, which beat the hook frame opens on. Legitimate, and it must be
+   *named as an interpretation* so nobody later reads it as something the script
+   said.
+3. **What the renderer executes** - the instruction: framing, hand verb, object
+   size, expression, exclusions. Testable, and graded by the gates below.
+
+The defect this layer exists to stop: on EP014 the script says "a short voice note
+with the words he said himself" and never says she holds a phone. The phone is a
+directorial decision. Written into the block as a direction, it is honest; written
+into the shot list as if the script said it, it is a quiet invention. When a block
+element is an interpretation, mark it `interpretation:` and say what it rests on.
+
+## Expression is physical (v2, 2026-12-21)
+
+Warm, serious, confident and nervous are not instructions. Every subject in
+`lookup.json` now carries `expression` as five physical fields: **mouth, eyes,
+brows, jaw, intensity**. `build_prompt.py` prints them into the prompt and the
+block, and G8 grades against them, not against the reference photograph's smile.
+A pressure or loss beat never beams. The reference crop is a smiling photograph,
+so a closed-mouth beat will still need culling: on EP014 three of eight generated
+stills came back smiling anyway and were dropped.
+
+## Gates carry a failure action (v2, 2026-12-21)
+
+| Gate | Test | Failure action |
+|---|---|---|
+| G1 object readable | identifiable at 390 px wide | regenerate closer or larger |
+| G2 one accent | at most 2 distinct hues, skin and neutrals excluded | regenerate |
+| G3 nobody else | no second person, face or figure | **reject** (hard) |
+| G4 hands have a verb | holding, showing, pointing, writing or lifting | regenerate |
+| G5 identity | matches the reference crop at face-crop zoom | **reject** (hard) |
+| G6 place continuity | one location family per episode | block and escalate |
+| G7 owned background | every object answers "she owns this because ..." | remove the object |
+| G8 expression fits the beat | mouth, eyes, brows, jaw match the subject's block | reject |
+| G9 costume continuity | hijab, garment, emblem consistent across the film | regenerate |
+| G10 story integrity | no invented claim, promise, statistic, result or visual evidence | **reject** (hard) |
+
+Hard failures never ship. A frame is not approved because it looks good: G3, G5
+and G10 are the three that would make the channel lie or lose its face.
+
+These gates are graded by a person or by the measured pack gate
+(`edit_qa.py`) on the encoded file. A gate the generating model grades about its
+own output is not a gate, which is why this skill does not carry one.

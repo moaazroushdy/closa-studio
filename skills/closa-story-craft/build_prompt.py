@@ -41,16 +41,20 @@ FOOTER = (
     "and the object. No text, no watermark, no logos, no other people."
 )
 
+# code, name, test, failure action. Hard failures: G3, G5, G10 - a frame never ships on those.
 GATES = [
-    ("G1", "object readable", "downscale the finished frame to 390 px wide; the object must still be identifiable"),
-    ("G2", "one accent", "count distinct hues (skin and background neutrals excluded); at most 2"),
-    ("G3", "nobody else", "no second person, face or figure anywhere in frame"),
-    ("G4", "hands have a verb", "holding, showing, pointing, writing or lifting; empty palms only if the beat declares it"),
-    ("G5", "identity", "face matches characters/yusra/yusra-ref-face.jpg at face-crop zoom"),
-    ("G6", "place continuity", "one location family per episode unless the script changes room"),
-    ("G7", "no borrowed objects", "every background element answers 'she owns this because ...'"),
-    ("G8", "expression fits the beat", "the face matches the subject's expression line, not the reference photo's smile; a pressure beat never beams"),
+    ("G1", "object readable", "downscale the finished frame to 390 px wide; the object must still be identifiable", "regenerate closer or larger"),
+    ("G2", "one accent", "count distinct hues (skin and background neutrals excluded); at most 2", "regenerate"),
+    ("G3", "nobody else", "no second person, face or figure anywhere in frame", "reject"),
+    ("G4", "hands have a verb", "holding, showing, pointing, writing or lifting; empty palms only if the beat declares it", "regenerate"),
+    ("G5", "identity", "face matches characters/yusra/yusra-ref-face.jpg at face-crop zoom", "reject"),
+    ("G6", "place continuity", "one location family per episode unless the script changes room", "block and escalate"),
+    ("G7", "no borrowed objects", "every background element answers 'she owns this because ...'", "remove the object"),
+    ("G8", "expression fits the beat", "mouth, eyes, brows and jaw match the subject's expression block, not the reference photo's smile", "reject"),
+    ("G9", "costume continuity", "hijab, garment and emblem match the block across every still in the film", "regenerate"),
+    ("G10", "story integrity", "no invented claim, promise, statistic, result or visual evidence the script does not carry", "reject"),
 ]
+HARD_GATES = {"G3", "G5", "G10"}
 
 
 def load():
@@ -69,7 +73,9 @@ def build(data, subject_key, obj, episode):
 
     place = row["place"]
     wardrobe = row["wardrobe"]
-    expression = row.get("expression") or ""
+    expression = row.get("expression") or {}
+    if isinstance(expression, str):
+        expression = {"label": expression}
     hands = row["hands"]
     exclusions = list(dict.fromkeys(data["exclusions_default"] + row.get("exclusions", [])))
 
@@ -100,6 +106,7 @@ def build(data, subject_key, obj, episode):
             "exclusions": exclusions,
             "identity_source": data["identity_source"],
             "gate": [g[0] for g in GATES],
+            "hard_gates": sorted(HARD_GATES),
         }
     }
 
@@ -116,8 +123,13 @@ def build(data, subject_key, obj, episode):
             "and large enough to read on a phone." % (
                 hands["verb"], obj, hands["height"], hands["facing"]
             ),
-            "Expression: %s. Do not default to the smile in the reference photograph "
-            "when the beat is not a warm one." % expression,
+            "Expression, physically: mouth %s; eyes %s; brows %s; jaw %s. Intensity: %s. "
+            "Do not default to the smile in the reference photograph when the beat is "
+            "not a warm one." % (
+                expression.get("mouth", ""), expression.get("eyes", ""),
+                expression.get("brows", ""), expression.get("jaw", ""),
+                expression.get("intensity", ""),
+            ),
             "Behind her: %s. Every one of these is hers. %s" % (
                 ", ".join(row["background"]),
                 "The frame is full behind her." if row["empty_space"] == "filled"
@@ -174,8 +186,8 @@ def main():
     print(prompt)
     print()
     print("# ---- gates ----")
-    for code, name, check in GATES:
-        print("%s  %-22s %s" % (code, name, check))
+    for code, name, check, action in GATES:
+        print("%s  %-22s %s  [%s]%s" % (code, name, check, action, "  HARD" if code in HARD_GATES else ""))
     print()
     print("# identity source: %s" % os.path.join(REPO, data["identity_source"]))
     print("# exclusions in force: %d" % len(exclusions))
