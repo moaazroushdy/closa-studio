@@ -168,10 +168,24 @@ def main():
     ap.add_argument("--episode", default="EP0NN")
     ap.add_argument("--json", action="store_true", help="print the block as JSON instead of YAML")
     ap.add_argument("--prompt-only", action="store_true", help="print only the image.edit prompt")
+    ap.add_argument("--emotion-file", default=None,
+                    help="path to a viral-video-system emotions/<name>.md; its prompt add-on is "
+                         "printed after the expression block, and its facial line wins on conflict")
     args = ap.parse_args()
 
     data = load()
     block, prompt, exclusions = build(data, args.subject, args.object, args.episode)
+
+    if args.emotion_file:
+        import re as _re
+        txt = open(args.emotion_file, encoding="utf-8").read()
+        addon = _re.search(r"\*\*Prompt add-on:\*\*\s*\"?(.+?)\"?\s*$", txt, _re.M)
+        facial = _re.search(r"\*\*Facial:\*\*\s*(.+)$", txt, _re.M)
+        if addon:
+            prompt += "\n\nEmotion (from %s, his file wins on conflict): %s" % (
+                os.path.basename(args.emotion_file), addon.group(1).strip())
+        if facial:
+            block["story_craft"]["expression_override"] = facial.group(1).strip()
 
     if args.prompt_only:
         print(prompt)
