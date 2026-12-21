@@ -1,5 +1,11 @@
 # 02-sets - where it happens
 
+> **Read first, every beat:** `skills/closa-story-craft/SKILL.md`. Given the
+> episode's subject and the object in her hand, it returns the place, the light,
+> the background elements and the exclusions for that beat. Build the block with
+> `python3 skills/closa-story-craft/build_prompt.py --subject <key> --object "<object>" --episode EP0NN`
+> and set to it. A plate that ignores the block is a re-do, not a style choice.
+
 **Artifact:** `EP0NN-sets.md`
 
 ## It must contain

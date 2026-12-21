@@ -100,3 +100,15 @@ callback. Adaptation here: most-exciting-scene cold open for stories; anticipati
 measure VVSA/stayed + APV/completion, predicted vs realised logged.
 Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
 claim, lead-magnet engagement, not proof); no hook guarantees virality.
+
+<!-- closa-story-craft:v1 -->
+## Story Craft (owner order 2026-12-21)
+Poses, places and wardrobe that serve the story, in one skill:
+`skills/closa-story-craft/SKILL.md`. Input per episode is a subject plus the
+object in her hand; output is place, light, wardrobe, hand verb, background,
+exclusions, and the exact `image.edit` prompt
+(`build_prompt.py`). Hook frames are built from that block, never picked from
+the 42-shot library, and gate G1 requires the object to stay readable at 390 px.
+Sourcing rule: every rule carries a named, published source in
+`SOURCES.md` (12 sources, 15 practitioners, read 2026-12-21); craft calls are
+labelled judgment and never quoted as a designer's words.

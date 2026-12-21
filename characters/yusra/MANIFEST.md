@@ -6,15 +6,21 @@ What is committed here, what is not, and where the rest lives.
 
 | File | Bytes | md5 |
 |---|---:|---|
+| `yusra-ref-face.jpg` | 31472 | `409ad3cc1ef95aee4a4728bcc2311ef2` |
 | `yusra-identity-lock.png` | 2728391 | `8c48d8b75fe9ff13296235db911d9071` |
 | `yusra-sheet-01-kitchen-market-callcentre.png` | 5556818 | `86d2c615cbd1eff823b5403f22631939` |
 | `yusra-sheet-02-pyramids-mall-sea-cafe.png` | 5738300 | `df0cfd650bce2d1f79f653a073a4e72f` |
 | `yusra-sheet-03-street-office-event.png` | 3963585 | `a4a9b7c154522e502d955ac741793c44` |
 
-All four are 9:16 contact sheets built for phone reading. They are committed
-because they are the character's identity source of truth: the canonical crop,
-the fixed / may-change / fails panels, and the 42-shot proof that one crop
-carries 42 frames.
+`yusra-ref-face.jpg` is the identity itself: 220x300, cut at native resolution
+from the hero panel of the client's catalogue card, her face and hijab wrap, no
+text. Every frame of the 42 was made by editing this file, and every future
+frame starts from it. It is committed because the pipeline lane cannot cut a
+clean face out of a montage.
+
+The three sheets are 9:16 contact sheets built for phone reading. They are
+committed as the fixed / may-change / fails panels and as the 42-shot proof that
+one crop carries 42 frames.
 
 ## Not committed - the 42 individual frames
 
@@ -86,7 +92,9 @@ Total: 15 + 16 + 11 = 42.
 
 The library is body shots. The first frame of every episode is generated per
 episode: Yusra holding or doing the thing the episode is about, in a setting
-that follows the subject. See the hook frame rule in `CHARACTER.md`.
+that follows the subject. See the hook frame rule in `CHARACTER.md`, and build
+it with `skills/closa-story-craft/` (subject plus object in, block and
+`image.edit` prompt out).
 
 ## Provenance
 

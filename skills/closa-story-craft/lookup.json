@@ -1,0 +1,158 @@
+{
+  "version": "v1",
+  "updated": "2026-12-21",
+  "owner": "story craft (wardrobe + sets + camera)",
+  "identity_source": "characters/yusra/yusra-ref-face.jpg",
+  "rules_doc": "skills/closa-story-craft/SKILL.md",
+  "sources_doc": "skills/closa-story-craft/SOURCES.md",
+  "palette": {
+    "hijabs": {
+      "camel": "want, stated plainly (A1, B2)",
+      "cream": "relief, calm (B2)",
+      "light blue": "welcome, first contact (B2)",
+      "pink": "doubt, hesitation (B2)",
+      "burgundy": "pressure, stakes (B3)",
+      "navy": "authority, commitment (B2)",
+      "black": "control, restraint (B3)",
+      "green": "caution, care (B2)",
+      "white": "candour (B2)",
+      "patterned floral": "repair, return (B4)"
+    },
+    "garments": [
+      "cream blouse",
+      "white shirt",
+      "cream knit",
+      "camel blazer",
+      "navy blazer",
+      "olive shirt",
+      "grey shirt",
+      "denim jacket",
+      "denim apron",
+      "camel coat",
+      "tan shirt"
+    ],
+    "background_neutrals": ["warm wood", "cream plaster", "olive paint", "sand", "steel grey"]
+  },
+  "exclusions_default": [
+    "no other people",
+    "no readable text, signage or logos",
+    "no brand names",
+    "no bright object directly behind her head",
+    "no second face on a poster or screen",
+    "no hair showing under the hijab band"
+  ],
+  "subjects": {
+    "price": {
+      "place": {"family": "shop counter", "time": "morning", "light": "window at her left, soft key, falloff behind"},
+      "wardrobe": {"hijab": "camel", "garment": "cream blouse, denim apron", "emblem": "denim apron", "accent_job": "want"},
+      "hands": {"verb": "holds", "object_hint": "price tag", "height": "chest", "facing": "flat to lens"},
+      "background": ["jar shelf she stocked", "till she owns", "hand-written price list she made"],
+      "empty_space": "filled",
+      "exclusions": ["no customers", "no shop sign text"]
+    },
+    "objection": {
+      "place": {"family": "shop counter", "time": "afternoon", "light": "same window, softer, warmer"},
+      "wardrobe": {"hijab": "burgundy", "garment": "cream knit", "emblem": "cream knit", "accent_job": "pressure"},
+      "hands": {"verb": "holds", "object_hint": "contract or rejected form", "height": "chest", "facing": "three-quarters to lens, thumb on the clause"},
+      "background": ["the chair the customer sat in", "the counter edge", "her order book"],
+      "empty_space": "filled",
+      "exclusions": ["no legible contract text", "no customer in frame"]
+    },
+    "call_centre": {
+      "place": {"family": "call-centre desk", "time": "day", "light": "cool window at her left, monitor glow low"},
+      "wardrobe": {"hijab": "navy", "garment": "white shirt", "emblem": "headset", "accent_job": "authority"},
+      "hands": {"verb": "raises a hand mid-sentence", "object_hint": "headset on, boom in frame", "height": "chest", "facing": "to lens"},
+      "background": ["monitors she works at", "her headset stand", "her notes"],
+      "empty_space": "filled",
+      "exclusions": ["no colleagues", "no screen text legible"]
+    },
+    "follow_up": {
+      "place": {"family": "home desk at night", "time": "night", "light": "one warm practical lamp, room dark behind"},
+      "wardrobe": {"hijab": "pink", "garment": "denim jacket", "emblem": "denim jacket", "accent_job": "doubt"},
+      "hands": {"verb": "holds", "object_hint": "phone turned three-quarters to lens", "height": "chest", "facing": "three-quarters"},
+      "background": ["her notebook", "a cup she used", "one warm lamp"],
+      "empty_space": "filled",
+      "exclusions": ["no legible chat text on the phone", "no second screen glowing"]
+    },
+    "guarantee": {
+      "place": {"family": "counter with the receipt book", "time": "morning", "light": "window left, paper-bright key"},
+      "wardrobe": {"hijab": "cream", "garment": "camel blazer", "emblem": "receipt book", "accent_job": "relief"},
+      "hands": {"verb": "holds", "object_hint": "stamped receipt", "height": "chest", "facing": "flat to lens"},
+      "background": ["receipt book", "stamp pad", "her till"],
+      "empty_space": "filled",
+      "exclusions": ["no legible numbers or logos on the receipt"]
+    },
+    "closing": {
+      "place": {"family": "counter, pen and form", "time": "afternoon", "light": "window left, warm"},
+      "wardrobe": {"hijab": "navy", "garment": "navy blazer", "emblem": "blazer", "accent_job": "commitment"},
+      "hands": {"verb": "signs", "object_hint": "pen over a form", "height": "desk level, lifted into chest height for the hook", "facing": "three-quarters"},
+      "background": ["the form she wrote", "her pen pot", "the counter she owns"],
+      "empty_space": "filled",
+      "exclusions": ["no legible form text"]
+    },
+    "discount": {
+      "place": {"family": "stock room door", "time": "midday", "light": "open doorway behind her, shade in front"},
+      "wardrobe": {"hijab": "green", "garment": "olive shirt", "emblem": "shirt", "accent_job": "caution"},
+      "hands": {"verb": "holds", "object_hint": "calculator", "height": "chest", "facing": "screen tilted to lens"},
+      "background": ["cartons she stacked", "shelf labels she wrote", "door frame"],
+      "empty_space": "filled",
+      "exclusions": ["no legible carton printing"]
+    },
+    "delivery": {
+      "place": {"family": "shop doorway", "time": "morning", "light": "street light behind, bounce in front"},
+      "wardrobe": {"hijab": "light blue", "garment": "white shirt", "emblem": "the parcel", "accent_job": "promise kept"},
+      "hands": {"verb": "holds", "object_hint": "sealed parcel", "height": "chest", "facing": "flat to lens"},
+      "background": ["the shutter she opens", "crates she received", "her doorway"],
+      "empty_space": "filled",
+      "exclusions": ["no courier", "no legible shipping label"]
+    },
+    "stock": {
+      "place": {"family": "back shelf", "time": "afternoon", "light": "single bulb, low, warm"},
+      "wardrobe": {"hijab": "black", "garment": "grey shirt", "emblem": "clipboard", "accent_job": "control"},
+      "hands": {"verb": "holds", "object_hint": "clipboard", "height": "chest", "facing": "three-quarters"},
+      "background": ["boxes she counted", "shelf edge", "her marker"],
+      "empty_space": "filled",
+      "exclusions": ["no legible list text"]
+    },
+    "margin": {
+      "place": {"family": "back office", "time": "evening", "light": "desk lamp, dark falloff"},
+      "wardrobe": {"hijab": "burgundy", "garment": "cream blouse", "emblem": "cash box", "accent_job": "stakes"},
+      "hands": {"verb": "holds", "object_hint": "cash box, lid open", "height": "chest", "facing": "three-quarters"},
+      "background": ["her ledger", "the desk she works at", "one lamp"],
+      "empty_space": "filled",
+      "exclusions": ["no legible currency detail", "no loose notes fanned for glamour"]
+    },
+    "training": {
+      "place": {"family": "counter with a stool", "time": "morning", "light": "window left, even"},
+      "wardrobe": {"hijab": "camel", "garment": "denim apron", "emblem": "notebook", "accent_job": "patience"},
+      "hands": {"verb": "writes", "object_hint": "notebook and pen", "height": "chest", "facing": "three-quarters"},
+      "background": ["the stool the trainee used", "her notebook", "counter"],
+      "empty_space": "filled",
+      "exclusions": ["no trainee in frame", "no legible notes"]
+    },
+    "lost_customer": {
+      "place": {"family": "empty chair at the counter", "time": "late afternoon", "light": "low sun raking, long shadow"},
+      "wardrobe": {"hijab": "cream", "garment": "camel coat", "emblem": "coat", "accent_job": "loss"},
+      "hands": {"verb": "rests a hand on the chair back", "object_hint": "the empty chair", "height": "waist, lifted to chest for the hook", "facing": "to lens"},
+      "background": ["the empty chair", "the counter", "the door"],
+      "empty_space": "empty",
+      "exclusions": ["no person in the chair", "no legible signage"]
+    },
+    "complaint": {
+      "place": {"family": "counter, returned bag", "time": "midday", "light": "flat overcast bounce, soft"},
+      "wardrobe": {"hijab": "patterned floral", "garment": "olive jacket", "emblem": "the returned bag", "accent_job": "repair"},
+      "hands": {"verb": "holds", "object_hint": "returned item in a bag", "height": "chest", "facing": "flat to lens"},
+      "background": ["the counter", "her returns box", "the shelf it came from"],
+      "empty_space": "filled",
+      "exclusions": ["no angry customer in frame", "no legible receipt"]
+    },
+    "first_impression": {
+      "place": {"family": "shop threshold", "time": "morning", "light": "open street light behind, bounce in front"},
+      "wardrobe": {"hijab": "light blue", "garment": "cream blouse", "emblem": "shop keys", "accent_job": "welcome"},
+      "hands": {"verb": "holds", "object_hint": "shop keys", "height": "chest", "facing": "flat to lens"},
+      "background": ["the shutter she raises", "her doorway", "the step she swept"],
+      "empty_space": "filled",
+      "exclusions": ["no passers-by", "no legible shop sign"]
+    }
+  }
+}

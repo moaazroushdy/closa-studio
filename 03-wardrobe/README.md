@@ -1,5 +1,11 @@
 # 03-wardrobe - what the character wears, beat by beat
 
+> **Read first, every beat:** `skills/closa-story-craft/SKILL.md`. The wardrobe
+> line in the beat comes from its block: hijab colour with the colour's job
+> named, garment, emblem piece. The block is built from the subject and the
+> object, and it is the same block `02-sets` and `04-shots` read, so the three
+> stages cannot drift apart.
+
 **Artifact:** `EP0NN-wardrobe.md`
 
 ## It must contain

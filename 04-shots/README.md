@@ -1,5 +1,11 @@
 # 04-shots - how it is framed and cut into beats
 
+> **Read first, every beat:** `skills/closa-story-craft/SKILL.md`. The hook frame
+> (frame 0) is built from the beat's block, not chosen from the 42-shot library:
+> her hand holds the episode's object, the place follows the subject, and the
+> frame must pass gate G1 (object still readable at 390 px wide) before it is
+> used.
+
 **Artifacts:** `EP0NN-beats.md` (the shot list), and the frame manifest for QA.
 
 ## It must contain
