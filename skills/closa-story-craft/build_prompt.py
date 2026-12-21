@@ -28,9 +28,10 @@ LOOKUP = os.path.join(HERE, "lookup.json")
 HEADER = (
     "Use the woman in the reference image as the character, exactly as she is: "
     "same face shape, same eye shape and spacing, same thick dark brows, same "
-    "nose, same wide smile with teeth, same cheek fullness, same skin tone. "
+    "nose, same mouth and lip shape, same cheek fullness, same skin tone. "
     "Do not invent a face, do not change her age, do not slim or stylise her "
-    "features."
+    "features. The expression she wears in the reference photograph is not part of "
+    "her identity: take the face, not the mood."
 )
 
 FOOTER = (
