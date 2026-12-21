@@ -395,3 +395,36 @@ and G10 are the three that would make the channel lie or lose its face.
 These gates are graded by a person or by the measured pack gate
 (`edit_qa.py`) on the encoded file. A gate the generating model grades about its
 own output is not a gate, which is why this skill does not carry one.
+
+## Getting a frame out of Gemini (owner's route, 2026-12-21)
+
+The owner's own account in the cloud browser can generate a still from this
+skill's block, and it is good at expression. Getting the file back is the part
+that is easy to get wrong, so the whole loop is written down here.
+
+**The route, in one pass:**
+
+1. Generate in Gemini on his account, with the identity crop uploaded first.
+2. On the generated image: `...` menu -> **Share** -> it creates a public link.
+3. Read the share page HTML and find the one `lh3.googleusercontent.com/gg/...`
+   URL inside it. There is no other https image URL on the page - the `<img>`
+   element itself is a `blob:` URL and is useless outside the tab.
+4. Fetch that lh3 URL **with `=s0` appended**. Without the suffix you get a
+   288x512 thumbnail; with it you get the native file. For EP014 that was
+   **756x1344 JPEG, ~205 KB**.
+5. **Revoke the link immediately** at `gemini.google.com/sharing`, before doing
+   anything else with the file. Then verify from outside: the short link must
+   stop serving an image asset.
+
+**Rules that go with it:**
+
+- A share link is **public while it lives**. Create, pull, revoke in one pass.
+  Never leave one behind, and never create one without the pull happening in the
+  same session.
+- Revoking kills the public page at once, but the direct lh3 asset can keep
+  resolving from Google's CDN cache for a while. Deleting the chat is the only
+  way to kill the asset too.
+- **Do not upscale a Gemini frame into a master.** Its native 756x1344 is
+  smaller than what our own route produces (941x1672 from a 2K generation).
+  Gemini contributes the expression and the wardrobe reading; the production
+  still is built on our route.
