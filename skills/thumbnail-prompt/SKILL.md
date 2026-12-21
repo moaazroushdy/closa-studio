@@ -89,3 +89,12 @@ Any of T1, T5 or T6 failing rejects the frame outright; the others regenerate.
 
 Generate, then pull the file at native size with `skills/image-harvest` (canvas export
 first). Record the site, the model and the pixel size next to the frame.
+
+## Identity lock (binding)
+
+Her look never changes - facial structure, features, skin tone, apparent age and face shape
+come from the reference crop and are not open to interpretation. Lighting, camera, wardrobe,
+hijab colour, expression, framing, background and render quality may all change. A thumbnail
+is the same woman, just louder. The full lock, its allowed list and the exact comparison that
+enforces it live in `skills/closa-story-craft/IDENTITY-LOCK.md`; a frame that drifts is
+rejected, never accepted as close enough.

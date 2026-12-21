@@ -124,3 +124,16 @@ it is a resized capture and must not be reported as the file.
 - **Do not upscale.** If the harvested file is smaller than the delivery needs,
   use it as a reference and build the production asset on the route that
   produces the larger file.
+
+## Which engine, and the identity gate
+
+**Gemini (his account) is the primary image engine**, because it holds her face. ChatGPT is a
+fallback only, and a ChatGPT frame is usable only after the identity comparison in
+`skills/closa-story-craft/IDENTITY-LOCK.md` passes: a native-pixel side-by-side against
+`characters/yusra/yusra-ref-face.jpg`, reviewed by a named reviewer, with the verdict recorded
+next to the file. There is no face-match score in this pipeline and none is claimed. A frame
+that drifts is rejected, not accepted as close enough.
+
+So the harvest order is: generate in Gemini, harvest it, and stop. Only when Gemini is
+unavailable does ChatGPT run, and then the identity check runs before anything is built on
+the frame.
