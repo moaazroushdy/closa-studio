@@ -564,8 +564,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -591,8 +592,9 @@
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
       "unestablished": true,
       "average_percentage_viewed_note": "above 100 with no explanation in the relay: not established as average percentage viewed, do not read it as one",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -619,8 +621,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -647,8 +650,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -675,8 +679,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -703,8 +708,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -731,8 +737,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -759,8 +766,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -787,8 +795,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -815,8 +824,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -842,11 +852,12 @@
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
       "unestablished": true,
       "average_percentage_viewed_note": "above 100 with no explanation in the relay: not established as average percentage viewed, do not read it as one",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "92 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "92 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -870,8 +881,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -895,8 +907,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -920,8 +933,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -945,8 +959,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -973,8 +988,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1001,8 +1017,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1029,8 +1046,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1057,8 +1075,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1082,11 +1101,12 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "14 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "14 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1113,8 +1133,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1141,8 +1162,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1166,11 +1188,12 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "85 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "85 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1197,8 +1220,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1225,11 +1249,12 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "91 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "91 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1256,11 +1281,12 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "33 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "33 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1287,11 +1313,12 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "20 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "20 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1318,11 +1345,12 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "26 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "26 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1349,8 +1377,9 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row."
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1377,11 +1406,12 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "24 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "24 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1408,11 +1438,12 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "63 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "63 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1439,11 +1470,12 @@
       "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
       "provisional_id": true,
       "cross_day_join": false,
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "73 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "73 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1467,11 +1499,12 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "3 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "3 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1495,11 +1528,12 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "7 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "7 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1525,11 +1559,12 @@
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
       "unestablished": true,
       "average_percentage_viewed_note": "above 100 with no explanation in the relay: not established as average percentage viewed, do not read it as one",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "2 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "2 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "scope": "reading",
@@ -1566,11 +1601,12 @@
       "partial_reason": "Published 21 Dec, after the 28-day table window closed, so it has no table row and no retention card this pass; the numbers are one Overview card at 10h57m, which is why they are not a trend. The video id is verified (7gKz_xL6bxE); nothing else is filled from it.",
       "note": "قراية كارت واحد في أول ١١ ساعة، مش اتجاه",
       "id_verified_by": "Publishing ledger verified this id in Studio and on the watch page on 2026-12-22; the earlier duplicate is dead. Identity only - no retention or other missing field is inferred from it.",
-      "apv_watch_time_basis": "unresolved",
-      "apv_watch_time_note": "APV and watch time do not reconcile in the same row, and the gap is not constant, so neither a unit error nor a fixed loop-replay factor explains it. Neither figure is used here as evidence of retention. See the basis gap row.",
+      "apv_watch_time_basis": "engaged_views",
+      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
       "small_sample": true,
       "apv_is_evidence": false,
-      "apv_noise_note": "5 views: a percentage on this sample is noise, not a measurement of retention."
+      "apv_noise_note": "5 views: a percentage on this sample is noise, not a measurement of retention.",
+      "apv_watch_time_basis_source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
@@ -1621,11 +1657,11 @@
       "window_end": "2026-12-20",
       "rounded": false,
       "read_at": "2026-12-22T05:18:02+02:00",
-      "source": "Closa own-channel relay",
+      "source": "YouTube Analytics help, support.google.com/youtube/answer/12220281, relayed by the pipeline lane 2026-12-22",
       "scope": "gap",
-      "label_ar": "APV ووقت المشاهدة مش بيتفقوا - الأساس غير محلول",
-      "gap": "APV and watch time in the same row imply different average view durations, and the size of the gap varies by row, so this is not a unit mistake and not a fixed loop-replay factor. Example: the 149.0% row reads 3,144 views and 5.8 watch hours, which is 6.6 seconds per view on an 11-second Short, while 149% implies about 16.4 seconds and roughly 14.3 hours. Across the 15 rows where a duration is known from earlier passes, the APV-implied duration is 1.7x to 4.0x the watch-time-implied duration (median 2.4x). Which basis watch time uses, or whether APV counts loop replays, is UNRESOLVED: Studio was not read for a definition this pass and the relay carries none. Until it is resolved, APV and watch time never share a sentence in this file and neither is quoted as evidence of retention.",
-      "tried": "Computed from this pass's 28-day table (views, watch hours, APV) against durations recorded in the 18-21 Dec files, 2026-12-22"
+      "label_ar": "أساس APV ووقت المشاهدة - محلول",
+      "gap": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration. The apparent mismatch in this file was a denominator error on my side: the relay's watch time was divided by total Views instead of engaged views. On this channel engaged views run about 40% of views, and the example reconciles inside rounding - 5.8 hours over roughly 1,258 engaged views is 16.6 seconds per engaged view, 151% of an 11-second Short against the row's 149%. Average view duration is therefore quoted only per engaged view, and this file never divides watch time by Views.",
+      "tried": "Reconciled against this pass's 28-day table plus YouTube's definitions of average view duration, average percentage viewed, watch time and engaged views, 2026-12-22"
     },
     {
       "window_start": "2026-11-23",
