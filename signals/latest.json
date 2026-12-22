@@ -612,7 +612,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -636,7 +638,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -660,7 +664,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -684,7 +690,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -708,7 +716,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -732,7 +742,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -756,7 +768,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -780,7 +794,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -921,7 +937,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -945,7 +963,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -969,7 +989,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -993,7 +1015,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1040,7 +1064,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1064,7 +1090,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1111,7 +1139,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1135,7 +1165,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1159,7 +1191,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1183,7 +1217,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1207,7 +1243,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1231,7 +1269,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1255,7 +1295,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1279,7 +1321,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1303,7 +1347,9 @@
       "rounded": false,
       "average_percentage_viewed_basis": "Studio 28-day content table, metric AVERAGE_WATCH_PERCENTAGE, window 2026-11-23..2026-12-20",
       "average_percentage_viewed_read_at": "2026-12-22T05:18:02+02:00",
-      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's."
+      "id_matched_by": "Exact title match to the id used in the 21 Dec file; the relay could not read video ids from the Content table this pass. Identity only, numbers are this pass's.",
+      "provisional_id": true,
+      "cross_day_join": false
     },
     {
       "window_start": "2026-11-23",
@@ -1395,7 +1441,7 @@
       "source": "Closa own-channel relay",
       "scope": "short",
       "ep": "EP014",
-      "video_id": null,
+      "video_id": "7gKz_xL6bxE",
       "status": "public",
       "title": "صاحب محل وعندك حد بيشتغل معاك؟ جرّب حاجة واحدة",
       "views": 5,
@@ -1405,12 +1451,12 @@
       "likes": 0,
       "partial": true,
       "missing": [
-        "video_id",
         "table_row",
         "retention_card"
       ],
-      "partial_reason": "Published 21 Dec, after the 28-day table window closed, so it has no table row and no video id this pass; the numbers are one Overview card at 10h57m, which is why they are not a trend.",
-      "note": "قراية كارت واحد في أول ١١ ساعة، مش اتجاه"
+      "partial_reason": "Published 21 Dec, after the 28-day table window closed, so it has no table row and no retention card this pass; the numbers are one Overview card at 10h57m, which is why they are not a trend. The video id is verified (7gKz_xL6bxE); nothing else is filled from it.",
+      "note": "قراية كارت واحد في أول ١١ ساعة، مش اتجاه",
+      "id_verified_by": "Publishing ledger verified this id in Studio and on the watch page on 2026-12-22; the earlier duplicate is dead. Identity only - no retention or other missing field is inferred from it."
     },
     {
       "window_start": "2026-11-23",
@@ -1420,7 +1466,7 @@
       "source": "Closa own-channel relay",
       "scope": "gap",
       "label_ar": "اللي متقراش في الباس ده",
-      "gap": "No per-video video_id could be read from Studio's Content table this pass; rows carry the ids matched by exact title from the 21 Dec file where the title is unique, and 12 rows still have no id. Audience tab detail beyond the Overview card, the Research tab, per-video traffic sources, and the Videos-only filter on the Content tab were not opened.",
+      "gap": "No per-video video_id could be read from Studio's Content table this pass. 23 rows carry ids matched by exact title from the 21 Dec file; those are provisional and must not be used in any cross-day performance join until each is checked against a real video id (titles and duplicates have fooled this channel's feed before). 12 rows still have no id. EP014's id is verified (7gKz_xL6bxE) but only for identity. Audience tab detail beyond the Overview card, the Research tab, per-video traffic sources and the Videos-only filter were not opened.",
       "tried": "Studio Content and Shorts tabs, read 2026-12-22 05:18"
     },
     {
