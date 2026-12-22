@@ -138,6 +138,16 @@ highlighted keyword, in-scene Arabic skill and percentage cards whose numbers la
 the spoken words, voiced, no music, 45-55s. A single character talking to camera, a
 24s film, or the bottom scoreboard strip is not this format.
 
+<!-- sir-al-ishraq:v1 -->
+## سر الإشراق — the dawah channel (owner order 2026-12-21)
+
+A second channel, with its own pipeline. It is **not copied into this repo**: the contract
+(`skills/sir-al-ishraq/SKILL.md`), the 13-stage pipeline, the gate and the 24 rules live in
+`moaazroushdy/studio-stick-man-wow`, and [`docs/SIR-AL-ISHRAQ.md`](docs/SIR-AL-ISHRAQ.md) here says
+where each piece is and why a pointer beats a copy. The four vetoes - the verse is the mushaf text,
+no sung voice under recitation, no tofu on any Arabic line, hijab in every frame with a woman - are
+restated there so a producer here does not have to open the other repo to know what it refuses.
+
 <!-- text-placement-reel-2026-12-21 -->
 ## Text Placement — أماكن الكتابة (owner order 2026-12-21, reel عبدالرحمن خالد)
 Mandatory at plan + QC via `skills/platform-text-safe-zones/SKILL.md` (all video repos EXCEPT explainer;
