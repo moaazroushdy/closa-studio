@@ -162,3 +162,5 @@ reel gave positions qualitatively, pixels = measured MASTER 1080x1920):
   right rail x780-1080 below y840 — no text, no eyes/face-critical, no
   product-critical content there under any circumstances.
 Source: https://www.facebook.com/reel/1546305397326050/ (2026-12-14 as shown).
+
+- **youtube-agent-11** (2026-12-23): 11 YouTube skills studied full (plan/viral-outliers/script-hooks21/package/retention/shorts/edit/SEO/chapters/comments/audit), MIT source adapted own words, mapped to pipeline stages; owner laws override. `skills/youtube-agent-11/SKILL.md`
