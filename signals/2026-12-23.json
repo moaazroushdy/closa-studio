@@ -1,0 +1,807 @@
+{
+  "collected_at": "2026-12-23T05:19:00+02:00",
+  "collected_by": "signals agent (daily market signals)",
+  "window_days": 7,
+  "queries": [
+    {
+      "platform": "youtube",
+      "query": "العميل بيماطل في الدفع",
+      "top_results": [
+        {
+          "handle": "Dealing",
+          "title": "العميل بيماطل في الدفع؟ اعمل كده | نصايح مبيعات وتحصيل",
+          "views": 8,
+          "url": "https://www.youtube.com/watch?v=kgB1QyHyAJU"
+        },
+        {
+          "handle": "سيلز بالمصري",
+          "title": "العميل اللي بيماطل: خطوات متدرجة",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=ZUv_aSjju4o"
+        },
+        {
+          "handle": "حسبة",
+          "title": "الفاتورة والتحصيل: إزاي تاخد فلوسك في ميعادها",
+          "views": 4,
+          "url": "https://www.youtube.com/watch?v=cU9Kn_QPCYA"
+        },
+        {
+          "handle": "سيلز بالمصري",
+          "title": "شيك ولا تحويل ولا كاش: إيه الأنسب للتاجر",
+          "views": 3,
+          "url": "https://www.youtube.com/watch?v=nTVdJUa6U9k"
+        },
+        {
+          "handle": "salsabeel al-rafei. أ.ب.عمارة",
+          "title": "محاضره بعنوان علاقه العمارة بالمبيعات و التسويق 🤩📈",
+          "views": 47,
+          "url": "https://www.youtube.com/watch?v=iirt4HT_iE4"
+        },
+        {
+          "handle": "محمد طارق | Mohamed Tarek",
+          "title": "الدروس 24-27 | ضريبة القيمة المضافة والذمم المدينة وأودو عملي والمشروع الختامي من الصفر (مع إكسيل)",
+          "views": 10,
+          "url": "https://www.youtube.com/watch?v=AZYga9STvEY"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "إزاي تاخد فلوسك من عميل مش عايز يدفع",
+      "top_results": [
+        {
+          "handle": "رائد السقاف",
+          "title": "كيف تتحصل الديون من أصعب العملاء؟",
+          "views": 6341,
+          "url": "https://www.youtube.com/watch?v=dHYn8hYBdZ8"
+        },
+        {
+          "handle": "mohamed Gehad / محمد جهاد",
+          "title": "إزاي بستلم فلوسي بالدولار من بره مصر في نفس اليوم على فودافون كاش✅ | شرح  Airtm 🤩",
+          "views": 19386,
+          "url": "https://www.youtube.com/watch?v=8QE-Ug13TSc"
+        },
+        {
+          "handle": "Saed Younes",
+          "title": "سر الإقناع الفوري | طريقة سحرية لتقنع أي شخص بما تريد وإغواء الآخرين",
+          "views": 480687,
+          "url": "https://www.youtube.com/watch?v=AeoN_22EYLg"
+        },
+        {
+          "handle": "المستشار القانوني بلال الشاذلي",
+          "title": "إذا عندك طلب تنفيذ 💵 👨‍⚖️ طريقة تحصيل الفلوس بأسرع وقت⏳ #ترند #مصر #السعودية #بلال_الشاذلي",
+          "views": 156653,
+          "url": "https://www.youtube.com/watch?v=AWziWq6BfSA"
+        },
+        {
+          "handle": "شروحات مختصرة",
+          "title": "شرح اضافة طريقة دفع في تطبيق كباتن اوبر (كيف تسحب فلوسك من Uber Driver)",
+          "views": 64166,
+          "url": "https://www.youtube.com/watch?v=UJsiN-7dsN4"
+        },
+        {
+          "handle": "كريم السيد العربي",
+          "title": "حكم أخذ مال من صاحب العمل دون علمه لأنه لا يعطيني حقي ؟الشيخ مصطفى العدوي",
+          "views": 50154,
+          "url": "https://www.youtube.com/watch?v=hsKmccTk43E"
+        },
+        {
+          "handle": "Servo Ai",
+          "title": "جربت اعمل فلوس اونلاين من موقع whop والربح منه لمدة 7 ايام (النتيجة فاجأتني)",
+          "views": 252763,
+          "url": "https://www.youtube.com/watch?v=w9vQavTuF2A"
+        },
+        {
+          "handle": "اقتصاد منزلي - محمد البسيوني",
+          "title": "٥ حاجات موظف البنك مش هيقولك عليها وانتوا بتاخدوا قرض",
+          "views": 152079,
+          "url": "https://www.youtube.com/watch?v=sosUt2bX67c"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "التحصيل من العملاء المتأخرين",
+      "top_results": [
+        {
+          "handle": "رائد السقاف",
+          "title": "كيف تتحصل الديون من أصعب العملاء؟",
+          "views": 6341,
+          "url": "https://www.youtube.com/watch?v=dHYn8hYBdZ8"
+        },
+        {
+          "handle": "سامح عويس",
+          "title": "عميل متأخر؟ تحصيل المتأخرات في 4 درجات من غير ما تخسره | #26",
+          "views": 22,
+          "url": "https://www.youtube.com/watch?v=D9uG4PRRIcY"
+        },
+        {
+          "handle": "إزاي - خالد عوض",
+          "title": "#إزاى تكون باحث اءتمانى متميز - الجزء الرابع  - #تحصيل المتأخرات والديون للتمويلات متناهية الصغر",
+          "views": 11425,
+          "url": "https://www.youtube.com/watch?v=_PWYhUQBMXU"
+        },
+        {
+          "handle": "أكــاديمية صندوق المرأة للتنمية البشرية",
+          "title": "تحصيل الديون وعملية متابعة السداد  A11",
+          "views": 20320,
+          "url": "https://www.youtube.com/watch?v=Z2o5n-H_6CA"
+        },
+        {
+          "handle": "CFORIENT",
+          "title": "فن تحصيل الديون",
+          "views": 3534,
+          "url": "https://www.youtube.com/watch?v=_K9nvWQku9I"
+        },
+        {
+          "handle": "شيت المحاسب",
+          "title": "تقرير أعمار الديون في إكسيل: مين متأخر وكام يوم | إكسيل للمحاسبين",
+          "views": 11,
+          "url": "https://www.youtube.com/watch?v=EaByZwiBAsg"
+        },
+        {
+          "handle": "بوابة المعرفة",
+          "title": "أعمار الديون بالإكسل | من المتأخر عليك وكم؟ تقرير عملي للمحاسبين",
+          "views": 6,
+          "url": "https://www.youtube.com/watch?v=agV_zsF5R8w"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "إزاي تكتب عرض سعر يقنع",
+      "top_results": [
+        {
+          "handle": "Arabic Templates Hub",
+          "title": "كيف أكتب عرض سعر يقنع العميل؟ للمستقلين | خطوة بخطوة",
+          "views": 2,
+          "url": "https://www.youtube.com/watch?v=PUV9Y3c5DeU"
+        },
+        {
+          "handle": "Arabic Templates Hub",
+          "title": "كيف أكتب عرض سعر يقنع العميل؟ للمستقلين | شرح بالفيديو | خطوة بخطوة",
+          "views": 10,
+          "url": "https://www.youtube.com/watch?v=XaqaBOC9crA"
+        },
+        {
+          "handle": "GrowPin | بيزنس بالعربي",
+          "title": "إزاي تعمل عرض سعر SEO لعميل أو شركة (عرض فني ومالي) | SEO Proposal",
+          "views": 5163,
+          "url": "https://www.youtube.com/watch?v=-HY3ZwAkpDc"
+        },
+        {
+          "handle": "أسرار المال",
+          "title": "كيف تقنع الزبون بالشراء : 5 أسرار تجعلك بائعًا ساحراً",
+          "views": 2043994,
+          "url": "https://www.youtube.com/watch?v=qqYvFgc23Oc"
+        },
+        {
+          "handle": "Abdelnasser Eldeeb",
+          "title": "ثلاثة كلمات تقنع الزبون بالشراء",
+          "views": 72505,
+          "url": "https://www.youtube.com/watch?v=F84NwYZ-JtE"
+        },
+        {
+          "handle": "فلوسك هتعديك",
+          "title": "«5 طرق لإقناع أي زبون بالشراء حتى لو كان رافض!»#إزاي_تقنع_الزبون#أسرار_البيع#فن_الإقناع",
+          "views": 35397,
+          "url": "https://www.youtube.com/watch?v=t3sFsrfhAW0"
+        },
+        {
+          "handle": "صاحب المتجر",
+          "title": "وصف منتج جاهز في ثواني لمتجر سلة | وفر وقتك وارفع مبيعاتك",
+          "views": 29,
+          "url": "https://www.youtube.com/watch?v=2PKLDyZlozs"
+        },
+        {
+          "handle": "graphic rawaa",
+          "title": "ليش السعر غالي؟؟ افضل الردود على العميل ونتيجة مضمونة 👌😎#تصميم #عملاء #بزنس",
+          "views": 281,
+          "url": "https://www.youtube.com/watch?v=tPVXmCu3XW8"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "متابعة الفاتورة المتأخرة",
+      "top_results": [
+        {
+          "handle": "أتمتلي | Atmetly",
+          "title": "تذكير الفواتير المتأخرة يوصل كل عميل لحاله (n8n بدون برمجة)",
+          "views": 1,
+          "url": "https://www.youtube.com/watch?v=VL6h53znXAc"
+        },
+        {
+          "handle": "BPS Solutions",
+          "title": "51 | Enterprise Technology Solutions | Sales User | متابعة الفواتير المتأخرة والتحصيل",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=mGJlyNIm-l4"
+        },
+        {
+          "handle": "Zyntra OS",
+          "title": "كيف تسأل عن الفواتير المتأخرة بكلماتك وتحصل على الجواب فوراً | Zyntra OS",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=4DQqvNRe_Gg"
+        },
+        {
+          "handle": "AI Mastery",
+          "title": "كيفية متابعة الفواتير المتأخرة في Xero (دليل مبسط)",
+          "views": 36,
+          "url": "https://www.youtube.com/watch?v=Yz-IIYSivu0"
+        },
+        {
+          "handle": "Pabbly",
+          "title": "احصل على أموالك بشكل أسرع من خلال متابعة الفواتير الآلية باستخدام الذكاء الاصطناعي الآلي",
+          "views": 68,
+          "url": "https://www.youtube.com/watch?v=is5Aoocg1lg"
+        },
+        {
+          "handle": "Zyntra OS",
+          "title": "كيف تطلب من Flowrica أن تراقب لك الفواتير المتأخرة بجملة واحدة | Zyntra OS",
+          "views": 0,
+          "url": "https://www.youtube.com/watch?v=o55T7iXvRrU"
+        }
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "handle": "ثابت حجازي",
+      "platform": "youtube",
+      "latest_upload": "2026-12-20",
+      "recent": [
+        {
+          "title": "تحسين الأداء المؤسسي والنمو",
+          "views": 7211,
+          "published": "2026-12-20",
+          "url": "https://www.youtube.com/watch?v=knBQRPsZtHQ"
+        },
+        {
+          "title": "أنت تتحدث عن منتجك... لكن عميلك يفكر في شيء آخر تماماً! | ثابت حجازي",
+          "views": 15446,
+          "published": "2026-12-15",
+          "url": "https://www.youtube.com/watch?v=h1zphu5j4wQ"
+        },
+        {
+          "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
+          "views": 7450,
+          "published": "2026-11-19",
+          "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ"
+        },
+        {
+          "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
+          "views": 39056,
+          "published": "2026-07-14",
+          "url": "https://www.youtube.com/watch?v=c2inBGVsG8A"
+        },
+        {
+          "title": "جلسة استشارية تسويقية مع خبراء التسويق",
+          "views": 9967,
+          "published": "2026-07-03",
+          "url": "https://www.youtube.com/watch?v=S1PodZiiZg0"
+        },
+        {
+          "title": "الدكتور ثابت حجازي Dr. Thabit Hejazi Live Stream",
+          "views": 0,
+          "published": "2026-06-30",
+          "url": "https://www.youtube.com/watch?v=maLibFrficY"
+        }
+      ]
+    },
+    {
+      "handle": "وسيم ماجد",
+      "platform": "youtube",
+      "latest_upload": "2026-12-20",
+      "recent": [
+        {
+          "title": "هل شغلك الكويس كفاية عشان تترقى؟ | إدارة الانطباع المهني",
+          "views": 241,
+          "published": "2026-12-20",
+          "url": "https://www.youtube.com/shorts/TMG4KkezgPY"
+        },
+        {
+          "title": "ما الفرق بين الكوتشنج و الفيدباك ؟ |وسيم ماجد",
+          "views": 339,
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/shorts/Oad-myXneO4"
+        },
+        {
+          "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
+          "views": 318,
+          "published": "2026-11-21",
+          "url": "https://www.youtube.com/shorts/u6EBssYuiLw"
+        },
+        {
+          "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
+          "views": 434,
+          "published": "2026-11-12",
+          "url": "https://www.youtube.com/shorts/FJWuiXHNafk"
+        },
+        {
+          "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
+          "views": 118,
+          "published": "2026-11-07",
+          "url": "https://www.youtube.com/shorts/woFCb6QAF6I"
+        },
+        {
+          "title": "موظف ينجز المهام بسرعة، لكن أخطاءه كثيرة… كيف تتعامل معه؟ |وسيم ماجد",
+          "views": 160,
+          "published": "2026-10-28",
+          "url": "https://www.youtube.com/watch?v=OUXEscxps1A"
+        }
+      ]
+    },
+    {
+      "handle": "مصطفى نوارج",
+      "platform": "youtube",
+      "latest_upload": "2026-12-22",
+      "recent": [
+        {
+          "title": "سر الناجح؟ خليك في حالك!",
+          "views": 322,
+          "published": "2026-12-22",
+          "url": "https://www.youtube.com/shorts/PgR6XVe1XjY"
+        },
+        {
+          "title": "تيمو في مصر.. ليه الرخيص مش دايمًا بيكسب كل الناس",
+          "views": 1188,
+          "published": "2026-12-19",
+          "url": "https://www.youtube.com/shorts/8N5RhaMF0V4"
+        },
+        {
+          "title": "كيف تحدد الشريحة وتختار توقيت الإعلان؟",
+          "views": 222,
+          "published": "2026-12-17",
+          "url": "https://www.youtube.com/shorts/9CA3QOKCSnQ"
+        },
+        {
+          "title": "معنديش خبرة فالتسويق!!!",
+          "views": 1019,
+          "published": "2026-12-15",
+          "url": "https://www.youtube.com/shorts/jXNm0AODWhI"
+        },
+        {
+          "title": "#مصطفى_نوارج #حواديت_تسويقية #بيع #تسويق",
+          "views": 308,
+          "published": "2026-12-13",
+          "url": "https://www.youtube.com/shorts/uh7LJtxlQIs"
+        },
+        {
+          "title": "العروض والإعلانات والمبيعات الفورية!",
+          "views": 169,
+          "published": "2026-12-12",
+          "url": "https://www.youtube.com/shorts/-TZuXjc3mQs"
+        }
+      ]
+    }
+  ],
+  "comment_themes": [
+    {
+      "theme": "٤ تعليقات بتقول الأسلوب اللين مش بيمشي في السوق: مندوب ١٥ سنة بيقول الطيبة هي اللي تعبته في التحصيل، وواحد بيقول دفع عملاء بالضرب والسمعة هي اللي سدّدت الباقي",
+      "count": 4,
+      "example": "اتحداك تنزل تبيع في السوق وتتحصل بهذ الأسلوب... ما تطرحه نظري لكن السوق غير ومشاكل العملاء غير",
+      "source": "١٨ تعليق مقروء على «كيف تتحصل الديون من أصعب العملاء؟» (٦٣٤١ مشاهدة)، قرأتها ٢٠٢٦-١٢-٢٣"
+    },
+    {
+      "theme": "٣ تعليقات بتوصف الفلوس المحتجزة كمسألة بقاء مش مسألة أسلوب: واحد باع محلاته عشان يسدد، والتاني بيقول الوضع الاقتصادي خلى الناس تاخد حقها",
+      "count": 3,
+      "example": "بعت محلاتي عشان اسدد الفلوس الي عليا ورجعت اشتغل اسدد اقساط",
+      "source": "نفس الـ١٨ تعليق، ٢٠٢٦-١٢-٢٣"
+    },
+    {
+      "theme": "٦ تعليقات اتفاق ومدح من غير إضافة",
+      "count": 6,
+      "example": "كلام في الصميم استاذ رائد بالتوفيق",
+      "source": "نفس الـ١٨ تعليق، ٢٠٢٦-١٢-٢٣"
+    },
+    {
+      "theme": "طلبين على كورس ومحاضرات مش مقاطع قصيرة - الجمهور في الموضوع ده بيطلب تعليم مش نصايح",
+      "count": 2,
+      "example": "نريد كورسات مش ثواني",
+      "source": "نفس الـ١٨ تعليق، ٢٠٢٦-١٢-٢٣"
+    }
+  ],
+  "own": [
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "views",
+      "label_ar": "مشاهدات",
+      "value": 20700,
+      "rounded": true,
+      "display": "20.7K"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "watch_time_hours",
+      "label_ar": "وقت المشاهدة (ساعات)",
+      "value": 46.2,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "engaged_views",
+      "label_ar": "مشاهدات متفاعلة",
+      "value": 8300,
+      "rounded": true,
+      "display": "8.3K"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "likes",
+      "label_ar": "إعجابات",
+      "value": 176,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "subscribers_gained_overview",
+      "label_ar": "مشتركين جدد (نظرة عامة)",
+      "value": 22,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "subscribers_gained_content",
+      "label_ar": "مشتركين جدد (المحتوى)",
+      "value": 23,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "stayed_to_watch_pct",
+      "label_ar": "نسبة البقاء للمشاهدة",
+      "value": 43.6,
+      "rounded": false,
+      "basis": "Studio Content tab, Shorts 28-day view, metric name as supplied by the relay; window 2026-11-24..2026-12-21"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "swiped_away_pct",
+      "label_ar": "نسبة التمرير بعيدًا",
+      "value": 56.4,
+      "rounded": false,
+      "basis": "Studio Content tab, Shorts 28-day view, metric name as supplied by the relay; window 2026-11-24..2026-12-21"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "views_48h",
+      "label_ar": "مشاهدات 48 ساعة",
+      "value": 53,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "total_subscribers",
+      "label_ar": "إجمالي المشتركين",
+      "value": 22,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "traffic_shorts_feed_pct",
+      "label_ar": "نسبة مصدر المشاهدة - خلاصة الشورتس",
+      "value": 96.8,
+      "rounded": false,
+      "basis": "Studio traffic source list, Shorts 28-day; the five rows shown, nothing below them was read"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "traffic_youtube_search_pct",
+      "label_ar": "بحث يوتيوب",
+      "value": 2.3,
+      "rounded": false,
+      "basis": "Studio traffic source list, Shorts 28-day; the five rows shown, nothing below them was read"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "traffic_direct_unknown_pct",
+      "label_ar": "مباشر أو غير معروف",
+      "value": 0.3,
+      "rounded": false,
+      "basis": "Studio traffic source list, Shorts 28-day; the five rows shown, nothing below them was read"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "traffic_other_features_pct",
+      "label_ar": "خصائص يوتيوب أخرى",
+      "value": 0.2,
+      "rounded": false,
+      "basis": "Studio traffic source list, Shorts 28-day; the five rows shown, nothing below them was read"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "YouTube Studio analytics (relay own-channel-daily-6a7d0db2)",
+      "scope": "channel",
+      "metric": "traffic_channel_pages_pct",
+      "label_ar": "صفحات القناة",
+      "value": 0.2,
+      "rounded": false,
+      "basis": "Studio traffic source list, Shorts 28-day; the five rows shown, nothing below them was read"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Studio Top Shorts list, rounded (relay own-channel-daily-6a7d0db2)",
+      "scope": "short",
+      "title": "مين اللي بيوصل للألماظ؟",
+      "views": 3600,
+      "rounded": true,
+      "views_basis": "Studio Top Shorts list; values are rounded to the nearest hundred as displayed",
+      "missing": [
+        "video_id",
+        "average_percentage_viewed",
+        "watch_time_h"
+      ],
+      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Studio Top Shorts list, rounded (relay own-channel-daily-6a7d0db2)",
+      "scope": "short",
+      "title": "مين اللي بيوصل للألماظ؟ (نسخة أخرى)",
+      "views": 3100,
+      "rounded": true,
+      "views_basis": "Studio Top Shorts list; values are rounded to the nearest hundred as displayed",
+      "missing": [
+        "video_id",
+        "average_percentage_viewed",
+        "watch_time_h"
+      ],
+      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Studio Top Shorts list, rounded (relay own-channel-daily-6a7d0db2)",
+      "scope": "short",
+      "title": "بلاش تبيع للشخص الغلط.. وقتك بيروح",
+      "views": 1200,
+      "rounded": true,
+      "views_basis": "Studio Top Shorts list; values are rounded to the nearest hundred as displayed",
+      "missing": [
+        "video_id",
+        "average_percentage_viewed",
+        "watch_time_h"
+      ],
+      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Studio Top Shorts list, rounded (relay own-channel-daily-6a7d0db2)",
+      "scope": "short",
+      "title": "عجلة مربعة ولا عجلة مدورة؟",
+      "views": 1200,
+      "rounded": true,
+      "views_basis": "Studio Top Shorts list; values are rounded to the nearest hundred as displayed",
+      "missing": [
+        "video_id",
+        "average_percentage_viewed",
+        "watch_time_h"
+      ],
+      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Studio Top Shorts list, rounded (relay own-channel-daily-6a7d0db2)",
+      "scope": "short",
+      "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف | كلوزا #Shorts",
+      "views": 1200,
+      "rounded": true,
+      "views_basis": "Studio Top Shorts list; values are rounded to the nearest hundred as displayed",
+      "missing": [
+        "video_id",
+        "average_percentage_viewed",
+        "watch_time_h"
+      ],
+      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Closa own-channel relay",
+      "rounded": false,
+      "scope": "reading",
+      "reading": "٨٣٠٠ مشاهدة متفاعلة من ٢٠٧٠٠ مشاهدة يعني ٤٠٫١٪ - نسبة الـ٤٠٪ اللي اتستخدمت في تسوية أساس APV بتتحقق على القراية دي. الرقمين مقربين في ستوديو (20.7K و8.3K)، فالنسبة تقريبية مش محسوبة من أرقام دقيقة.",
+      "basis": "engaged_views=8,300 (rounded 8.3K), views=20,700 (rounded 20.7K), both 28 days to 2026-12-21",
+      "note": "التحقق من نسبة الـ٤٠٪ على أول ريلّي فيه الرقمين مع بعض"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Closa own-channel relay",
+      "rounded": false,
+      "scope": "reading",
+      "reading": "٥٣ مشاهدة في آخر ٤٨ ساعة مقابل ١٦١٧ امبارح و٢٥٦٥ قبلهم - نافذة متحركة، ومفيش حاجة جديدة نزلت من ٢١ ديسمبر. EP022 بينزل النهاردة ١١:٠٠، فأول قراية ليها بكرة.",
+      "basis": "views_48h=53 (2026-12-23 05:17 read); 1,617 on 2026-12-22; 2,565 on 2026-12-21",
+      "note": "النافذة المتحركة مش انخفاض توصيل"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Closa own-channel relay",
+      "rounded": false,
+      "scope": "reading",
+      "reading": "مكسب المشتركين مقروء مرتين ومختلف: +٢٢ في نظرة عامة و+٢٣ في تاب المحتوى، على نفس النافذة. الاتنين في الملف بمصدرهم ومحدش اتختار بدل التاني، والفرق مسجل لحد ما قراية تالتة تحسمه.",
+      "basis": "subscribers_gained_overview=22, subscribers_gained_content=23, same 28-day window",
+      "note": "فرق نطاق بين التابين، مش خطأ في قراية واحدة"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Closa own-channel relay",
+      "rounded": false,
+      "scope": "reading",
+      "reading": "EP022 بينزل النهاردة ١١:٠٠ وهو أول فيلم متقطع بـ١٫٢٠ ثانية للقطة مقابل ٣٫٣٨ في EP020. فيلم واحد مش اتجاه: القراية اللي بعده هي أول واحدة فيها تغيير في الإيقاع، ومفيش استنتاج من فيلم واحد.",
+      "basis": "EP020 cut cadence 3.38 s per cut, EP022 1.20 s per cut, from the publishing lane 2026-12-23",
+      "note": "تحذير من قراية اتجاه من فيلم واحد - مكتوب هنا عشان ما يتقريش كنتيجة"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Closa own-channel relay",
+      "rounded": false,
+      "scope": "gap",
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "Named by the relay as not read this pass: monthly audience; per-video 28-day rows beyond the five Studio listed as Top Shorts; average percentage viewed per live post; per-video 48-hour views; watch time per video; the traffic split below the five rows shown; and subscriber gain split by video. All of these are gaps, not zeroes: no row in this file fills them.",
+      "tried": "Studio Overview and Content tabs, read 2026-12-23 05:17"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Closa own-channel relay",
+      "rounded": false,
+      "scope": "gap",
+      "label_ar": "مشاهدات الشورتس مقربة في الباس ده",
+      "gap": "The five Top Shorts carry views rounded to the nearest hundred as Studio displayed them (3,600 / 3,100 / 1,200 / 1,200 / 1,200). They have no video id, no APV and no watch time, so they cannot be compared with the exact per-row numbers in the 18-22 Dec files or joined across days.",
+      "tried": "Studio Top Shorts list, read 2026-12-23 05:17"
+    },
+    {
+      "window_start": "2026-11-24",
+      "window_end": "2026-12-21",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-23T05:17:00+02:00",
+      "source": "Closa own-channel relay",
+      "rounded": false,
+      "scope": "gap",
+      "label_ar": "«Watched right now» مش بث مباشر",
+      "gap": "Studio listed «إزاي تتعامل مع عميل بيراوغ في الدفع | كلوزا #Shorts» under 'Watched right now'. That is a Studio surface, not a live-stream indicator, and it carries no numbers. Recorded so nobody reads it as a live or as a performance signal.",
+      "tried": "Studio Overview, read 2026-12-23 05:17"
+    }
+  ],
+  "market_facts": [
+    {
+      "claim": "الجنيه كمل تحسنه مقابل الدولار، رابع يوم",
+      "number": "١ دولار = ٥٣٫٨٢٦٧٤ جنيه (تحديث المزوّد ٢٠٢٦-١٢-٢٣ ٠٠:٠٢ UTC) مقابل ٥٣٫٩٣١٨٥١ في ٢٠٢٦-١٢-٢٢ - نزل ٠٫١٠٥١ جنيه يعني ٠٫١٩٪",
+      "source_url": "https://open.er-api.com/v6/latest/USD",
+      "read_date": "2026-12-23"
+    },
+    {
+      "claim": "عرض MTMS فاضل ٨ أيام على آخره",
+      "number": "دورة احتراف المبيعات ٦٠٠٠ جنيه ← ٤٩٩٩ جنيه لحد ٣١/١٢/٢٠٢٦، ٢٤ ساعة تدريبية؛ فاضل ٨ أيام من ٢٠٢٦-١٢-٢٣",
+      "source_url": "https://mtms.com.eg/index.php/professional-sales-course/",
+      "read_date": "2026-12-23"
+    },
+    {
+      "claim": "zmedcoach غيّر عملة العرض للدولار النهاردة",
+      "number": "الصفحة بتعرض ١٣٠ دولار ← ٣٩ دولار بدل ٢١٢٣ جنيه اللي كانت بتعرضها امبارح؛ ٣٩ دولار ≈ ٢٠٩٩ جنيه بسعر النهاردة، يعني نفس الخصم تقريبًا بعملة تانية. APEX ثابت ١٢٩٠٠ جنيه",
+      "source_url": "https://www.zmedcoach.com/courses/personal-selling-skills-course/",
+      "read_date": "2026-12-23"
+    },
+    {
+      "claim": "حجازي ونوارج مستمرين في الكسب، ووسيم بطيء",
+      "number": "حجازي: فيديو ٢٠/١٢ من ٦٣٩٢ ← ٧٢١١ (+٨١٩)، وفيديو ١٥ ديسمبر ١٥٤٤٦؛ نوارج: فيديو ٢٢/١٢ بـ٣٢٢ مشاهدة، واللي قبله ١١٨٨؛ وسيم: ٢٤١ على شورت ٢٠/١٢",
+      "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCg3VK2Qwa45kd9ckMwNzq3g",
+      "read_date": "2026-12-23"
+    },
+    {
+      "claim": "العميل اللي بيماطل في الدفع شبه مش موجود بالعربي - أعلى نتيجة ٤٧ مشاهدة",
+      "number": "«العميل بيماطل في الدفع»: ٨ و٠ و٤ و٣ و٤٧ و١٠ مشاهدة؛ «إزاي تاخد فلوسك من عميل مش عايز يدفع»: أعلى نتيجة ٦٣٤١ عن تحصيل الديون عمومًا؛ واللي موجود عن «التحصيل من العملاء المتأخرين» محاسبة وائتمان (١١٤٢٥ و٢٠٣٢٠ و٣٥٣٤) مش مبيعات",
+      "source_url": "https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%B9%D9%85%D9%8A%D9%84+%D8%A8%D9%8A%D9%85%D8%A7%D8%B7%D9%84+%D9%81%D9%8A+%D8%A7%D9%84%D8%AF%D9%81%D8%B9",
+      "read_date": "2026-12-23"
+    },
+    {
+      "claim": "كتابة عرض السعر اللي يقنع فاضية بالعربي",
+      "number": "«إزاي تكتب عرض سعر يقنع»: ٢ و١٠ و٥١٦٣ مشاهدة (التالت عن عرض SEO)، مقابل فيديوهات إقناع عامة بـ٢٠٤٣٩٩٤ و٧٢٥٠٥",
+      "source_url": "https://www.youtube.com/results?search_query=%D8%A5%D8%B2%D8%A7%D9%8A+%D8%AA%D9%83%D8%AA%D8%A8+%D8%B9%D8%B1%D8%B6+%D8%B3%D8%B9%D8%B1+%D9%8A%D9%82%D9%86%D8%B9",
+      "read_date": "2026-12-23"
+    }
+  ]
+}
