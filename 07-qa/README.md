@@ -89,3 +89,8 @@ claim, lead-magnet engagement, not proof); no hook guarantees virality.
 <!-- kienobi-content-system:v1 -->
 ## Kienobi duty — 07-qa (owner order 2026-12-26)
 Thumbnail/cover/still S8 stamp test + funnel look/stay/act + 24/48h one-variable measurement declared; Arabic veto, music only when ordered. Load `../skills/kienobi-content-system/SKILL.md`. Never lowers Arabic veto, music-only-when-ordered, safe zones, beauty gate.
+
+
+<!-- abdulrhman-cinematic-system -->
+## AbdUlrh Man Cinematic System (2026-12-26)
+Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: Presenter/ads/images §5 lip-sync §3. Owner laws win; measure 24/48h.

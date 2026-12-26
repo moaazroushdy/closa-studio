@@ -76,3 +76,8 @@ sound-library-sfx/professional-montage rules.
 <!-- kienobi-content-system:v1 -->
 ## Kienobi duty — 06-edit (owner order 2026-12-26)
 Raw-to-edited 5-layer gate; captions word-sync + E-reframe; cut list before cut; corrections become written rules (S6). Load `../skills/kienobi-content-system/SKILL.md`. Never lowers Arabic veto, music-only-when-ordered, safe zones, beauty gate.
+
+
+<!-- abdulrhman-cinematic-system -->
+## AbdUlrh Man Cinematic System (2026-12-26)
+Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: Presenter/ads/images §5 lip-sync §3. Owner laws win; measure 24/48h.
