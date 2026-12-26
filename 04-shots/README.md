@@ -70,3 +70,7 @@ callback. Adaptation here: most-exciting-scene cold open for stories; anticipati
 measure VVSA/stayed + APV/completion, predicted vs realised logged.
 Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
 claim, lead-magnet engagement, not proof); no hook guarantees virality.
+
+<!-- kienobi-content-system:v1 -->
+## Kienobi duty — 04-shots (owner order 2026-12-26)
+Hook stacking + `opening_move:`; B-roll bank coverage Wide/Medium/Tight with declared jobs; intentional B-roll guides attention (S5). Load `../skills/kienobi-content-system/SKILL.md`. Never lowers Arabic veto, music-only-when-ordered, safe zones, beauty gate.

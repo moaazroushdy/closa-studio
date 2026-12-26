@@ -85,3 +85,7 @@ callback. Adaptation here: most-exciting-scene cold open for stories; anticipati
 measure VVSA/stayed + APV/completion, predicted vs realised logged.
 Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
 claim, lead-magnet engagement, not proof); no hook guarantees virality.
+
+<!-- kienobi-content-system:v1 -->
+## Kienobi duty — 07-qa (owner order 2026-12-26)
+Thumbnail/cover/still S8 stamp test + funnel look/stay/act + 24/48h one-variable measurement declared; Arabic veto, music only when ordered. Load `../skills/kienobi-content-system/SKILL.md`. Never lowers Arabic veto, music-only-when-ordered, safe zones, beauty gate.

@@ -88,3 +88,7 @@ callback. Adaptation here: most-exciting-scene cold open for stories; anticipati
 measure VVSA/stayed + APV/completion, predicted vs realised logged.
 Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
 claim, lead-magnet engagement, not proof); no hook guarantees virality.
+
+<!-- kienobi-content-system:v1 -->
+## Kienobi duty — 00-brief (owner order 2026-12-26)
+Idea/packaging: `outlier_source:`+multiple (5x, small creators), structure stolen, `e_type:`, cover promise declared at brief (S8), recognizability check. Load `../skills/kienobi-content-system/SKILL.md`. Never lowers Arabic veto, music-only-when-ordered, safe zones, beauty gate.

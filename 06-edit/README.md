@@ -72,3 +72,7 @@ Mandatory at edit/QC/pre-publish: load `skills/raw-to-edited-layers/SKILL.md`.
 before/after proof strip in package; one-variable 24/48h measurement.
 Never lowers captions-artistry/trending-caption-motion/hollywood-camera/
 sound-library-sfx/professional-montage rules.
+
+<!-- kienobi-content-system:v1 -->
+## Kienobi duty — 06-edit (owner order 2026-12-26)
+Raw-to-edited 5-layer gate; captions word-sync + E-reframe; cut list before cut; corrections become written rules (S6). Load `../skills/kienobi-content-system/SKILL.md`. Never lowers Arabic veto, music-only-when-ordered, safe zones, beauty gate.
