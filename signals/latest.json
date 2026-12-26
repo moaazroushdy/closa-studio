@@ -1,865 +1,313 @@
 {
-  "collected_at": "2026-12-25T05:17:00+02:00",
+  "collected_at": "2026-12-26T05:45:00+02:00",
   "collected_by": "signals agent (daily market signals)",
   "window_days": 7,
   "queries": [
     {
       "platform": "youtube",
-      "query": "أسعار تصوير الفيديوهات في مصر",
+      "query": "إزاي تفتح المكالمة مع عميل جديد",
       "top_results": [
         {
-          "handle": "BigMarketHTبيج ماركت اتش تى",
-          "title": "اسعار و اماكن بيع معدات التصوير فى مصر....معدات تصوير اليوتيوبyoutube beginners",
-          "views": 616,
-          "url": "https://www.youtube.com/watch?v=71-uZ5LB7EA"
+          "handle": "البيع فن مش…",
+          "title": "أول ٣٠ ثانية في مكالمة بيع؟ إزاي تفتحها صح مع عميل جديد",
+          "views": 16,
+          "url": "https://www.youtube.com/watch?v=XOr29FvWols"
+        },
+        {
+          "handle": "Growth Engine",
+          "title": "سر نجاح الـ Cold Call: إزاي تقنع العميل في مكالمة واحدة؟",
+          "views": 56399,
+          "url": "https://www.youtube.com/watch?v=xVy65-gbvUk"
+        },
+        {
+          "handle": "أحمد زكي - الفلوس اونلاين",
+          "title": "كيف تبدأ المكالمه الهاتفية البيعيه لجذب اهتمام العميل ؟",
+          "views": 4990,
+          "url": "https://www.youtube.com/watch?v=n0X6P00dGxU"
+        },
+        {
+          "handle": "خبيرة عقارات - real estate expert",
+          "title": "اول مكالمة ليك مع العميل مطلوب منك تعمل اي ؟",
+          "views": 957,
+          "url": "https://www.youtube.com/watch?v=4jhT3mcBNrQ"
+        },
+        {
+          "handle": "EL MR",
+          "title": "افهم المكالمة البيعية وخصوصاً الكولد كول واعرف سر البيع فيهم ازاي بسهولة",
+          "views": 45021,
+          "url": "https://www.youtube.com/watch?v=QLNvLilYAaE"
+        },
+        {
+          "handle": "mohamed Alhossiny",
+          "title": "7  إزاي تعمل Sales Call تخلي العميل يسمعك للآخر؟ | Successful Sales Call",
+          "views": 238,
+          "url": "https://www.youtube.com/watch?v=dQoKs62TeOI"
+        },
+        {
+          "handle": "د شريف حماد Dr Sherif Hammad",
+          "title": "المكالمة الهاتفية العقارية: بداية المكالمة لتحديد موعد زيارة! أسرار وخطوات عملية مجربة",
+          "views": 5123,
+          "url": "https://www.youtube.com/watch?v=iTQS91vvefY"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "مهارات البيع في المحلات",
+      "top_results": [
+        {
+          "handle": "El Zatoona - الزتونة",
+          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
+          "views": 341043,
+          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
+        },
+        {
+          "handle": "Waleedov Monim",
+          "title": "Waleedov | كيف تتقن مهارة البيع - الجزء الأول",
+          "views": 207057,
+          "url": "https://www.youtube.com/watch?v=Av5w271QMB0"
+        },
+        {
+          "handle": "بــــراء الهنـــــدي",
+          "title": "The Art of Selling | فن البيع مع صلاح أبو المجد",
+          "views": 140372,
+          "url": "https://www.youtube.com/watch?v=VNVLLP8twnY"
+        },
+        {
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
+          "views": 269589,
+          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
+        },
+        {
+          "handle": "الترقية",
+          "title": "كيف تبيع أي شيء لأي إنسان: أسرار المبيعات من أعظم بائع في التاريخ",
+          "views": 1288983,
+          "url": "https://www.youtube.com/watch?v=-KcIZixbalc"
+        },
+        {
+          "handle": "رائد السقاف",
+          "title": "٣ مهارات بيعية من بائع متجول",
+          "views": 23740,
+          "url": "https://www.youtube.com/watch?v=2gZ2SyWzK9Q"
+        },
+        {
+          "handle": "Mohamed Amin | محمد أمين",
+          "title": "كيف تبيع أي شيء لأي شخص؟ 4 مهارات ذهبية",
+          "views": 9676,
+          "url": "https://www.youtube.com/watch?v=BYbS9HNSVMA"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "البيع في محلات الملابس",
+      "top_results": [
+        {
+          "handle": "Daftra - دفترة",
+          "title": "أفضل برنامج لإدارة محلات الملابس",
+          "views": 1094,
+          "url": "https://www.youtube.com/watch?v=TKMUQjoCdos"
         },
         {
           "handle": "Discover Egypt مع طارق و مروة",
-          "title": "كنز لكل مصور.. كل اللي تحتاجه في مكان واحد وبأفضل سعر",
-          "views": 904,
-          "url": "https://www.youtube.com/watch?v=UtWXSM8DAx0"
+          "title": "ملابس أوروبى وصلت الوكالة وأسعار هتفاجئك",
+          "views": 200384,
+          "url": "https://www.youtube.com/watch?v=k-_nbN6MENU"
         },
         {
-          "handle": "Dr. Reels - تسويق عيادات وفيديوهات دكاترة",
-          "title": "تصوير ومونتاج للدكاترة بأفضل سعر في مصر #دكتور #طبيب #عيادة #مصر # اكسبلور #viral #فوريو #تسويق",
-          "views": 15,
-          "url": "https://www.youtube.com/watch?v=xRkuUVqXEao"
+          "handle": "BUSINESS CORNER",
+          "title": "تجارة الملابس | اساسيات النجاح  فى تجارة الملابس | اسباب الخساره فى تجارة الملابس وكيف تتجنبها",
+          "views": 444522,
+          "url": "https://www.youtube.com/watch?v=dzIq6BRf9Zg"
         },
         {
-          "handle": "Nader Tricks",
-          "title": "أفضل موبايل للتصوير تحت 20 ألف جنيه في مصر 2026 | تشتري إيه وتبعد عن إيه 🔥",
-          "views": 19,
-          "url": "https://www.youtube.com/watch?v=-ScncCzqYCg"
+          "handle": "samira lhora",
+          "title": "أحسن مشروع مربح💯 أكبر محل بيع الملابس الداخلية فكراج علال👇بأرخص الاسعار وجميع المقاسات متوفرة",
+          "views": 12896,
+          "url": "https://www.youtube.com/watch?v=8iyyMousc_4"
         },
         {
-          "handle": "أسامة عبدالله - Osamah Abdullah",
-          "title": "أصغر كاميرا احترافية في العالم؟ osmo pocket 4 😳🔥",
-          "views": 116489,
-          "url": "https://www.youtube.com/watch?v=0NtyPo8Ghv0"
+          "handle": "قناة المبدع في مفروشات وتفصيل",
+          "title": "جوله في محل ملابس",
+          "views": 76,
+          "url": "https://www.youtube.com/watch?v=JVCTYkQPwk8"
         },
         {
-          "handle": "Yehia Radwan يحيى رضوان",
-          "title": "Canon EOS R50 Review || أفضل كاميرا رخيصة لليوتيوب !!",
-          "views": 155150,
-          "url": "https://www.youtube.com/watch?v=0eGzGl14Lag"
+          "handle": "Formationtube",
+          "title": "دراسة جدوى مشروع محل ملابس جاهزة-اماكن بيع الجملة و تكلفة تجهيز المحل-كيفية ترخيص مشروع محل ملابس",
+          "views": 41076,
+          "url": "https://www.youtube.com/watch?v=eoBJf1zIU3Y"
         }
       ]
     },
     {
       "platform": "youtube",
-      "query": "إزاي تختار شركة تصوير",
+      "query": "تدريب مندوبين المحلات",
       "top_results": [
         {
-          "handle": "Mohammed Ihsan محمد احسان",
-          "title": "كيف تختار الكاميرا المناسبة؟",
-          "views": 334154,
-          "url": "https://www.youtube.com/watch?v=VBKD4anWHdg"
+          "handle": "حسين حوش hussein housh",
+          "title": "كيف تكون مندوب مبيعات ناجح 5 أسرار في الإقناع",
+          "views": 168369,
+          "url": "https://www.youtube.com/watch?v=8gKjpc9W5wA"
         },
         {
-          "handle": "Mohammad Salama",
-          "title": "كورس التصوير الفوتوغرافي للمتبدئين | حلقة (12) كيف اختار الكاميرا المناسبة",
-          "views": 4900,
-          "url": "https://www.youtube.com/watch?v=-O1juZxYSmg"
-        },
-        {
-          "handle": "Yousef Diab",
-          "title": "ازاى تختار ماكينه تصوير بشكل صحيح #ماكينه_تصوير #كيوسيرا #ريكو #زيروكس",
-          "views": 32289,
-          "url": "https://www.youtube.com/watch?v=CzO3OoLr6yM"
-        },
-        {
-          "handle": "Saeed Almasoudi",
-          "title": "أفضل كاميرات للمبتدئين 2026",
-          "views": 204591,
-          "url": "https://www.youtube.com/watch?v=LBcfu7P9Bck"
-        },
-        {
-          "handle": "Mohammed Ihsan محمد احسان",
-          "title": "كيف تختار العدسة المناسبة؟ \\\\ كل شيء  تحتاج معرفته عن عدسات التصوير",
-          "views": 338621,
-          "url": "https://www.youtube.com/watch?v=kejt6PCmQ4Y"
-        },
-        {
-          "handle": "m s",
-          "title": "تعلم التصوير الفوتوغرافي (الدرس الرابع) اختيار الكاميرا والعدسات الانسب لتصويرك",
-          "views": 24,
-          "url": "https://www.youtube.com/watch?v=9Fr_nI468Nc"
-        },
-        {
-          "handle": "TechMission",
-          "title": "ما هي كاميرا سوني المناسبة لك - كيف تختار كاميرا سوني",
-          "views": 74116,
-          "url": "https://www.youtube.com/watch?v=WByCgVKlDm8"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "سعر ريل إعلاني",
-      "top_results": [
-        {
-          "handle": "كمستكا",
-          "title": "كم اسعار الاعلانات عند المشاهير ؟ #2",
-          "views": 1284396,
-          "url": "https://www.youtube.com/watch?v=WNOAEAguUYg"
-        },
-        {
-          "handle": "الهدف الأمثل للحلول التقنيةوالتسويقية OptimumTarge",
-          "title": "كم يكلف فيديو إعلاني لشركتك؟ أسعار الموشن جرافيك والتصوير",
-          "views": 14,
-          "url": "https://www.youtube.com/watch?v=75mFRRUgk2c"
-        },
-        {
-          "handle": "Nono Non",
-          "title": "سعر اعلان ساره الودعاني",
-          "views": 24715,
-          "url": "https://www.youtube.com/watch?v=K_f24YEAQxE"
-        },
-        {
-          "handle": "محمود ابو دوله Mahmoud abo Dola",
-          "title": "كورس اعلانات فيسبوك كامل في 15 دقيقة بعد تحديثات 2026 خطوة بخطوة بالتفصيل",
-          "views": 426583,
-          "url": "https://www.youtube.com/watch?v=e1crNlVzFZE"
-        },
-        {
-          "handle": "مسوّق خارق",
-          "title": "كم يكلّف فيديو إعلاني بالذكاء الاصطناعي؟ حسبتها من رصيدي",
-          "views": 21,
-          "url": "https://www.youtube.com/watch?v=Z1T1sA90Jnk"
-        },
-        {
-          "handle": "Omar Jahama",
-          "title": "كيف تحقق أفضل عائد من إعلانات انستجرام | كورس الاعلان في انستقرام",
-          "views": 132642,
-          "url": "https://www.youtube.com/watch?v=LBBGO3yr5Ng"
-        },
-        {
-          "handle": "احمد علام - Ahmed Allam and Ahmed Abouzain",
-          "title": "عمل اعلان ممول على الفيس بوك ناجح هتضمن ريتش ومبيعات آخر التحديثات",
-          "views": 78004,
-          "url": "https://www.youtube.com/watch?v=tCUgH-aQPLU"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "إعلان ممول ولا محتوى",
-      "top_results": [
-        {
-          "handle": "Ayman safwat - علامة استفهام",
-          "title": "هل لازم اعمل اعلان ممول علشان قناتي تكبر | مميزات وعيوب الاعلان الممول",
-          "views": 47613,
-          "url": "https://www.youtube.com/watch?v=aX_jRI8oeIk"
-        },
-        {
-          "handle": "المتوحد فكرة",
-          "title": "بلاش إعلان ممول... جرب الخطة دي وجيب مشاهدات ببلاش 💥",
-          "views": 18971,
-          "url": "https://www.youtube.com/watch?v=qmPgmx_PDSo"
-        },
-        {
-          "handle": "Bassem Magdy - Media Buyer and Bassem School",
-          "title": "اهم قواعد نجاح الاعلان الممول على الفيسبوك فى 2026 - كورس اعلانات الفيسبوك 2026",
-          "views": 172174,
-          "url": "https://www.youtube.com/watch?v=ttiEaYnUZfs"
-        },
-        {
-          "handle": "محمود ابو دوله Mahmoud abo Dola",
-          "title": "كورس اعلانات فيسبوك كامل في 15 دقيقة بعد تحديثات 2026 خطوة بخطوة بالتفصيل",
-          "views": 426583,
-          "url": "https://www.youtube.com/watch?v=e1crNlVzFZE"
-        },
-        {
-          "handle": "Kareem Elomda",
-          "title": "إزاي تعمل إعلان ممول على Meta يضاعف مبيعاتك 10 مرات – تريكات ماحدش بيقولها لك!\"",
-          "views": 259265,
-          "url": "https://www.youtube.com/watch?v=nIff5inUYIw"
-        },
-        {
-          "handle": "Eslam Salah - اسلام صلاح",
-          "title": "أيهما أفضل؟ اعلانات الفيسبوك الممولة أم اعلانات الانستجرام الممولة؟",
-          "views": 28051,
-          "url": "https://www.youtube.com/watch?v=Bsp9UbY3Z9U"
-        },
-        {
-          "handle": "احمد علام - Ahmed Allam",
-          "title": "ازاي تعمل اعلان ممول على الفيس بوك ناجح لآخر تحديث؟ شرح كامل بالتفصيل الغير مُمل",
-          "views": 763599,
-          "url": "https://www.youtube.com/watch?v=Pi8PruFh7MQ"
-        },
-        {
-          "handle": "Ahmed Mamdoh احمد ممدوح",
-          "title": "افضل طريقة لعمل اعلان ممول |هل الاعلانات الممولة مفيدة؟| يوتيوب ام فيسبوك|",
-          "views": 2323,
-          "url": "https://www.youtube.com/watch?v=2qeq6ibpLBo"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "تسويق المشروع الصغير في مصر",
-      "top_results": [
-        {
-          "handle": "Khaled Elmasry | خالد المصري",
-          "title": "التسويق في المشروعات الصغيرة | المراجعة النهائية | الترم الثامن | قسم إدارة | الجزء الأول",
-          "views": 704,
-          "url": "https://www.youtube.com/watch?v=xsIxUqidAJg"
+          "handle": "بــــراء الهنـــــدي",
+          "title": "The Art of Selling | فن البيع مع صلاح أبو المجد",
+          "views": 140372,
+          "url": "https://www.youtube.com/watch?v=VNVLLP8twnY"
         },
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "أسباب فشل المشاريع الصغيرة و المتوسطة I دراسة علمية - ثابت حجازي",
-          "views": 317120,
-          "url": "https://www.youtube.com/watch?v=9xoEvVFq8_I"
+          "title": "أخطاء البائعين القاتلة - تجاوز العقبات الرئيسية لتحقيق أعلى مبيعات ممكنة - ثابت حجازي",
+          "views": 206351,
+          "url": "https://www.youtube.com/watch?v=ZRT52dSH7W0"
         },
         {
-          "handle": "فكرة | OmarBadr",
-          "title": "كلام مهم في التسويق ممكن يساعدك في مشروعك | مشاريع 2024 👌",
-          "views": 382,
-          "url": "https://www.youtube.com/watch?v=sUKlZOYAMTQ"
+          "handle": "El Zatoona - الزتونة",
+          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
+          "views": 341043,
+          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
         },
         {
-          "handle": "AJ+ كبريت",
-          "title": "المُخبر الاقتصادي+ | إزاي تعمل مشروع مربح برأس مال بسيط؟",
-          "views": 1645391,
-          "url": "https://www.youtube.com/watch?v=iGuxombm-AY"
+          "handle": "sahel mahdi سهل مهدي",
+          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
+          "views": 269589,
+          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
         },
         {
-          "handle": "dmc",
-          "title": "اليوم - محمد عبدالملك : المشروع الصغير لحد 10 مليون لو مشروع صناعي و 3 مليون لو مشروع تجاري",
-          "views": 550,
-          "url": "https://www.youtube.com/watch?v=hBm7ygnqu44"
+          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
+          "title": "مدير مبيعات ناجح - كيف تنمي فريق المبيعات وتحافظ عليه - ثابت حجازي",
+          "views": 167569,
+          "url": "https://www.youtube.com/watch?v=y3yq2hTN4Kk"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "بائع محل ملابس نصائح",
+      "top_results": [
+        {
+          "handle": "رااديول Raadyol",
+          "title": "10 نصائح لنجاح مشروع بيع الملابس والاحذية عبر الانترنت",
+          "views": 129589,
+          "url": "https://www.youtube.com/watch?v=7BtJy7HQ6aU"
         },
         {
-          "handle": "فكرة | OmarBadr",
-          "title": "مشروع بيكسب أكتر من المحلات والمطاعم وبراس مال بسيط!",
-          "views": 89585,
-          "url": "https://www.youtube.com/watch?v=STmeq78eFos"
+          "handle": "BUSINESS CORNER",
+          "title": "تجارة الملابس | اساسيات النجاح  فى تجارة الملابس | اسباب الخساره فى تجارة الملابس وكيف تتجنبها",
+          "views": 444522,
+          "url": "https://www.youtube.com/watch?v=dzIq6BRf9Zg"
         },
         {
-          "handle": "رائد الافكار - المبرمج البشرى",
-          "title": "أهم 11 مشروع بدخل شهرى 100 الف جنية",
-          "views": 136697,
-          "url": "https://www.youtube.com/watch?v=4d6NIswk2ZI"
+          "handle": "العود",
+          "title": "💥معلومات غدي تسمعها لي اول مرة 💥 في مجال تجارة ملابس مستعمله 💥",
+          "views": 178793,
+          "url": "https://www.youtube.com/watch?v=rAVt4_SI3BU"
         },
         {
-          "handle": "Dr Nabiha Gaber Mohamed",
-          "title": "اللقاء العشرون التسويق فى المشروع الصغير",
-          "views": 485,
-          "url": "https://www.youtube.com/watch?v=NICIWfrY8w8"
+          "handle": "اقتصاد المشاريع",
+          "title": "اقتصاديات امتلاك  مشروع متجر لبيع الملابس: كيف يحقق آلاف المبيعات؟",
+          "views": 10865,
+          "url": "https://www.youtube.com/watch?v=twBn2V5v6N4"
+        },
+        {
+          "handle": "Imad VIP",
+          "title": "كيفاش تبدا مشروع بيع الملابس... أماكن البيع بالجملة",
+          "views": 175049,
+          "url": "https://www.youtube.com/watch?v=1Ad7s16OzpA"
+        },
+        {
+          "handle": "Unes Mawso3a",
+          "title": "جميع المعلومات حول مشروع بيع الملابس النسائية😍",
+          "views": 107496,
+          "url": "https://www.youtube.com/watch?v=-M3Rd8Ua_lA"
+        },
+        {
+          "handle": "علام رمضان _ Allam Ramadan",
+          "title": "الحلقة ( 11 ) اشتغلت بائع فى محل ملابس فى برنامج الشغل مش عيب فى رمضان2021 .",
+          "views": 215,
+          "url": "https://www.youtube.com/watch?v=jkPM4kFc0vs"
         }
       ]
     }
   ],
   "comment_themes": [
     {
-      "theme": "٣ أسئلة بأرقام عن الميزانية والتيستنج: أفضل ميزانية يومية لهاند ميد تجيب أوردرات، هل أرفع الميزانية قبل ما أوقف حملة ناجحة، وإمتى أعمل تيستنج وأنهي أهداف ميتا محتاجة تيست",
-      "count": 3,
-      "example": "احسنت ممكن حضرتك تقولي اي افضل ميزانيه يوميه لشغل هاند ميد تجيب اوردرات",
-      "source": "٦٠ تعليق مقروء على «اهم قواعد نجاح الاعلان الممول على الفيسبوك فى 2026» (١٧٢١٧٤ مشاهدة)، قرأتها ٢٠٢٦-١٢-٢٥"
+      "theme": "١٧ من ٢٧ تعليق مدح، واتنين منهم بيقولوا إن القناة أحسن من دراسة ٤ سنين - تقدير للمحتوى مش نقاش عليه",
+      "count": 17,
+      "example": "افضل من الدراسة اربع سنوات قناة رائد السقاف",
+      "source": "٢٧ تعليق مقروء على «٣ مهارات بيعية من بائع متجول» (٢٣٧٤٠ مشاهدة)، قرأتها ٢٠٢٦-١٢-٢٦"
     },
     {
-      "theme": "٣ أسئلة عن هيكل الحساب لما المنتجات كتير: براند متعدد المنتجات، سوفت وير بفئات مختلفة، ورفع كتالوج ووكومرس بالجملة بدل الإدخال اليدوي",
-      "count": 3,
-      "example": "لو العميل سوفت وير بس عنده منتجات بتستهدف فئات مختلفة كل منتج يكون له حساب اعلاني وصفحة خاصة بيه ؟",
-      "source": "نفس الـ٦٠ تعليق، ٢٠٢٦-١٢-٢٥"
+      "theme": "سؤالين عن إزاي يوصل للمدرب عشان كورس - الطلب على التدريب المدفوع مش على المعلومة المجانية",
+      "count": 2,
+      "example": "لو واحد يشتي منك دوره في كل هذاه المجالات كيف يوصلك",
+      "source": "نفس الـ٢٧ تعليق، ٢٠٢٦-١٢-٢٦"
     },
     {
-      "theme": "٣ أسئلة عن عقبات تشغيلية مالهاش علاقة بالمحتوى: كارت دفع باسم مختلف، تعليقات البوست بتتفتح للعامة بعد الإعلان، وهل العلامة الزرقا بتغيّر الترويج",
-      "count": 3,
-      "example": "هل استطيع اضافة بطاقة دفع مكتوب عليها اسم مختلف عن اسم صاحب الصفحة",
-      "source": "نفس الـ٦٠ تعليق، ٢٠٢٦-١٢-٢٥"
+      "theme": "سؤال واحد حقيقي عن المحتوى: إزاي يعمل دوافع ترغيب العملاء على الشراء",
+      "count": 1,
+      "example": "كيف اعمل دوافع ترغيب العملاء على الشراء",
+      "source": "نفس الـ٢٧ تعليق، ٢٠٢٦-١٢-٢٦"
     },
     {
-      "theme": "أغلب الباقي مدح وشكر، وكذا واحد بيشكر إن الفيديو مجاني مقارنة بكورسات مدفوعة",
-      "count": 11,
-      "example": "الفيديو ممتاز جدا وشرح حضرتك فوق الرائع",
-      "source": "نفس الـ٦٠ تعليق، ٢٠٢٦-١٢-٢٥"
+      "theme": "تعليق بيسمي الأسلوب بمصطلح شامي: «البيع بالتكعييف» - يعني إن العميل لازم يشتري بأي طريقة، وده تحذير من الأسلوب مش تأييد له",
+      "count": 1,
+      "example": "هذا نسميه نحنا البيع بالتكعييف لو يقول مايقول لازم يشتري",
+      "source": "نفس الـ٢٧ تعليق، ٢٠٢٦-١٢-٢٦"
     }
   ],
   "own": [
     {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "views",
-      "label_ar": "المشاهدات",
-      "value": 20800,
-      "rounded": true,
-      "display": "20.8K",
-      "note": "Overview shows 20.8K, Content tab 20.7K in the same read; this row records the Overview figure and the difference is rounding."
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "watch_time_hours",
-      "label_ar": "ساعات المشاهدة",
-      "value": 46.4,
-      "rounded": false
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "engaged_views",
-      "label_ar": "المشاهدات المتفاعلة",
-      "value": 8400,
-      "rounded": true,
-      "display": "8.4K"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "likes",
-      "label_ar": "الإعجابات",
-      "value": 176,
-      "rounded": false
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "subscribers_gained",
-      "label_ar": "المشتركون الجدد",
-      "value": 22,
-      "rounded": false,
-      "note": "Recorded from the Overview card (+22). The Content tab read +23 in the same pass; neither is treated as exact and the split by video was not read."
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "total_subscribers",
-      "label_ar": "إجمالي المشتركين",
-      "value": 22,
-      "rounded": false
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "views_48h",
-      "label_ar": "مشاهدات 48 ساعة",
-      "value": 42,
-      "rounded": false
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "stayed_to_watch_pct",
-      "label_ar": "نسبة من أكملوا المشاهدة",
-      "value": 43.6,
-      "rounded": false,
-      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-26..2026-12-23"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "swiped_away_pct",
-      "label_ar": "نسبة من تخطوا الفيديو",
-      "value": 56.4,
-      "rounded": false,
-      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-26..2026-12-23"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "traffic_shorts_feed_pct",
-      "label_ar": "نسبة الوصول من صفحة الشورتس",
-      "value": 96.6,
-      "rounded": false,
-      "basis": "Studio traffic source list, 28-day view; only the rows shown were read"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "traffic_youtube_search_pct",
-      "label_ar": "نسبة الوصول من البحث",
-      "value": 2.4,
-      "rounded": false,
-      "basis": "Studio traffic source list, 28-day view; only the rows shown were read"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "traffic_direct_unknown_pct",
-      "label_ar": "نسبة الوصول المباشر أو غير معروف",
-      "value": 0.3,
-      "rounded": false,
-      "basis": "Studio traffic source list, 28-day view; only the rows shown were read"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "traffic_other_youtube_features_pct",
-      "label_ar": "نسبة الوصول من ميزات يوتيوب الأخرى",
-      "value": 0.2,
-      "rounded": false,
-      "basis": "Studio traffic source list, 28-day view; only the rows shown were read"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "traffic_channel_pages_pct",
-      "label_ar": "نسبة الوصول من صفحات القناة",
-      "value": 0.2,
-      "rounded": false,
-      "basis": "Studio traffic source list, 28-day view; only the rows shown were read"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "traffic_overall_suggested_pct",
-      "label_ar": "نسبة الوصول من الفيديوهات المقترحة (كل المحتوى)",
-      "value": 40,
-      "rounded": false,
-      "basis": "Studio traffic source list, 28-day view; only the rows shown were read"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "traffic_overall_direct_pct",
-      "label_ar": "نسبة الوصول المباشر (كل المحتوى)",
-      "value": 36,
-      "rounded": false,
-      "basis": "Studio traffic source list, 28-day view; only the rows shown were read"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "traffic_overall_browse_pct",
-      "label_ar": "نسبة الوصول من صفحات التصفح (كل المحتوى)",
-      "value": 9,
-      "rounded": false,
-      "basis": "Studio traffic source list, 28-day view; only the rows shown were read"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "monthly_audience",
-      "label_ar": "الجمهور الشهري",
-      "value": 7800,
-      "rounded": true,
-      "display": "7.8K"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "new_viewers_pct",
-      "label_ar": "نسبة المشاهدين الجدد",
-      "value": 99,
-      "rounded": false,
-      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-26..2026-12-23"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "casual_viewers_pct",
-      "label_ar": "نسبة المشاهدين العابرين",
-      "value": "أقل من ١٪",
-      "rounded": false,
-      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-26..2026-12-23",
-      "studio_display": "0%",
-      "note": "Studio displayed 0% for this share. With new viewers at 99% and casual plus regular both showing 0%, the shares round below one percent and the three do not sum to exactly 100; recorded as a sub-one-percent share, not as a zero measurement and not as a failed read."
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "regular_viewers_pct",
-      "label_ar": "نسبة المشاهدين المنتظمين",
-      "value": "أقل من ١٪",
-      "rounded": false,
-      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-26..2026-12-23",
-      "studio_display": "0%",
-      "note": "Studio displayed 0% for this share. With new viewers at 99% and casual plus regular both showing 0%, the shares round below one percent and the three do not sum to exactly 100; recorded as a sub-one-percent share, not as a zero measurement and not as a failed read."
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "YouTube Studio > Analytics (relay own-channel-daily-821275a0)",
-      "scope": "channel",
-      "metric": "top_demographic",
-      "label_ar": "أكبر شريحة جمهور",
-      "value": "Male 25-34",
-      "rounded": false,
-      "basis": "Studio Audience tab, 28-day view; the card names one top demographic only"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Studio Top Shorts list, rounded (relay own-channel-daily-821275a0)",
-      "scope": "short",
-      "title": "مين اللي بيوصل للألماظ؟",
-      "views": 3600,
-      "rounded": true,
-      "views_basis": "Studio Top Shorts list; rounded to the nearest hundred as displayed",
-      "missing": [
-        "video_id",
-        "average_percentage_viewed",
-        "watch_time_h"
-      ],
-      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش APV ولا وقت مشاهدة في الباس ده"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Studio Top Shorts list, rounded (relay own-channel-daily-821275a0)",
-      "scope": "short",
-      "title": "مين اللي بيوصل للألماظ؟ (نسخة تانية)",
-      "views": 3100,
-      "rounded": true,
-      "views_basis": "Studio Top Shorts list; rounded to the nearest hundred as displayed",
-      "missing": [
-        "video_id",
-        "average_percentage_viewed",
-        "watch_time_h"
-      ],
-      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش APV ولا وقت مشاهدة في الباس ده"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Studio Top Shorts list, rounded (relay own-channel-daily-821275a0)",
-      "scope": "short",
-      "title": "بلاش تبيع للشخص الغلط.. وقتك بيروح",
-      "views": 1200,
-      "rounded": true,
-      "views_basis": "Studio Top Shorts list; rounded to the nearest hundred as displayed",
-      "missing": [
-        "video_id",
-        "average_percentage_viewed",
-        "watch_time_h"
-      ],
-      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش APV ولا وقت مشاهدة في الباس ده"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Studio Top Shorts list, rounded (relay own-channel-daily-821275a0)",
-      "scope": "short",
-      "title": "عجلة مربعة ولا عجلة مدورة؟",
-      "views": 1200,
-      "rounded": true,
-      "views_basis": "Studio Top Shorts list; rounded to the nearest hundred as displayed",
-      "missing": [
-        "video_id",
-        "average_percentage_viewed",
-        "watch_time_h"
-      ],
-      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش APV ولا وقت مشاهدة في الباس ده"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Studio Top Shorts list, rounded (relay own-channel-daily-821275a0)",
-      "scope": "short",
-      "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف",
-      "views": 1200,
-      "rounded": true,
-      "views_basis": "Studio Top Shorts list; rounded to the nearest hundred as displayed",
-      "missing": [
-        "video_id",
-        "average_percentage_viewed",
-        "watch_time_h"
-      ],
-      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش APV ولا وقت مشاهدة في الباس ده"
-    },
-    {
       "window_start": null,
-      "window_end": "2026-12-25",
-      "window_label": "First 9 hours 13 minutes",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Studio Content list, views at read time (relay own-channel-daily-821275a0)",
-      "scope": "live_post",
-      "ep": "EP025",
-      "video_id": "bJFC-bYvB7I",
-      "title": "بتدفع زيادة ليه؟ الفرق بين ريل بـ٢٠٠ وريل بـ٨٠٠",
-      "views": 12,
-      "likes": 0,
-      "rounded": false,
-      "views_basis": "Studio Content tab, not the 28-day window",
-      "partial": true,
-      "missing": [
-        "table_row",
-        "retention_card"
-      ],
-      "average_percentage_viewed": 57,
-      "average_percentage_viewed_basis": "Studio, first 9h13m after publishing; not the 28-day table. APV and average view duration are per engaged view, excluding loops and co-views.",
-      "average_percentage_viewed_read_at": "2026-12-25T05:16:00+02:00",
-      "apv_watch_time_basis": "engaged_views",
-      "apv_watch_time_note": "APV and average view duration are per engaged view, excluding loops and co-views; watch time includes loops and co-views, so it may only be divided by engaged views. Watch time divided by Views must never be presented as average view duration.",
-      "small_sample": true,
-      "apv_is_evidence": false,
-      "apv_noise_note": "12 views: a percentage on this sample is noise, not a measurement of retention.",
-      "partial_reason": "Published 24 Dec, first 9h13m at the 05:16 read on 25 Dec: no 28-day table row and no retention card this pass. The APV is one early card on 12 views and is not evidence of retention."
-    },
-    {
-      "window_start": null,
-      "window_end": "2026-12-25",
-      "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Studio Content list, views at read time (relay own-channel-daily-821275a0)",
-      "scope": "live_post",
-      "ep": "EP026-slot-23Dec",
-      "video_id": "jmDuqXr9ZPQ",
-      "title": "فيه سؤال واحد بس بيخلي العميل يقولك مشكلته؟",
-      "views": 11,
-      "likes": null,
-      "rounded": false,
-      "views_basis": "Studio Content tab, not the 28-day window",
-      "partial": true,
-      "missing": [
-        "table_row",
-        "retention_card"
-      ],
-      "ep_label_note": "The relay labelled this row 'EP026-slot-23Dec'. That is a publishing slot, not a confirmed episode number, so it is kept as given and not renumbered here.",
-      "partial_reason": "Read from the Content list only: no 28-day table row, no APV and no retention card this pass."
-    },
-    {
-      "window_start": null,
-      "window_end": "2026-12-25",
-      "window_label": "Studio Content view count at read time",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Studio Content list, views at read time (relay own-channel-daily-821275a0)",
-      "scope": "live_post",
-      "ep": "EP026-slot-23Dec",
-      "video_id": "bCOOQfpLfXM",
-      "title": "أول ٤ ثوانٍ في المكالمة: اسمك ولا مشكلته؟",
-      "views": 7,
-      "likes": null,
-      "rounded": false,
-      "views_basis": "Studio Content tab, not the 28-day window",
-      "partial": true,
-      "missing": [
-        "table_row",
-        "retention_card"
-      ],
-      "ep_label_note": "The relay labelled this row 'EP026-slot-23Dec'. That is a publishing slot, not a confirmed episode number, so it is kept as given and not renumbered here.",
-      "partial_reason": "Read from the Content list only: no 28-day table row, no APV and no retention card this pass."
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Closa own-channel relay",
-      "rounded": false,
-      "scope": "reading",
-      "reading": "٨٤٠٠ مشاهدة متفاعلة من ٢٠٨٠٠ مشاهدة يعني ٤٠٫٤٪ - نسبة الـ٤٠٪ بتتحقق تالت يوم. الرقمين مقربين فالنسبة تقريبية.",
-      "basis": "engaged_views=8,400 (rounded 8.4K), views=20,800 (rounded 20.8K), 28 days to 2026-12-23",
-      "note": "تحقق تالت على نسبة الـ٤٠٪"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Closa own-channel relay",
-      "rounded": false,
-      "scope": "reading",
-      "reading": "٤٢ مشاهدة في آخر ٤٨ ساعة مقابل ٤٧ امبارح - واللي بيتحرك في القناة دلوقتي هو التوزيع مش الحجم: الأفلام من ٢١ لـ٢٤ ديسمبر عند ١٢ و١١ و٧ مشاهدات، والتلاتة اللي عند ٣٫٦K و٣٫١K و١٫٢K واقفين زي ما هم.",
-      "basis": "views_48h=42 (2026-12-25 05:16); 47 on 2026-12-24; EP025 12, jmDuqXr9ZPQ 11, bCOOQfpLfXM 7 views; Top Shorts 3,600 / 3,100 / 1,200 unchanged from 2026-12-23 and 2026-12-24",
-      "note": "القراية من أرقام الريلّي نفسها، والاستنتاج إن الحركة في التوزيع مش في الحجم"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Closa own-channel relay",
-      "rounded": false,
-      "scope": "reading",
-      "reading": "الجمهور الشهري اتقرا المرة دي: ٧٫٨K، و٩٩٪ منهم جداد، وأعلى فئة رجالة ٢٥-٣٤. ده أول باس فيه بيانات جمهور من ٢٠ ديسمبر.",
-      "basis": "monthly_audience=7,800 (rounded 7.8K), new_viewers_pct=99, top_demographic= male 25-34, window to 2026-12-23",
-      "note": "قراية مباشرة من كارت الجمهور، مش حساب"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Closa own-channel relay",
+      "window_end": "2026-12-26",
+      "window_label": "No relay received at build time",
+      "read_at": "2026-12-26T05:45:00+02:00",
+      "source": "none: relay not received",
       "rounded": false,
       "scope": "gap",
-      "label_ar": "اللي متقراش في الباس ده",
-      "gap": "Named by the relay: per-video 28-day rows beyond the top five (the Content tab shows Top Shorts only); per-video 28-day average percentage viewed for every post, only EP025's was on screen; watch time per video; the daily series of views and watch time; the audience card's per-day series; and the swipe-away point as a timestamp, which Studio does not print and which lives in each film's retention curve. None of these is a zero in this file.",
-      "tried": "Studio Overview, Content and Audience tabs, read 2026-12-25 05:14-05:16"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Closa own-channel relay",
-      "rounded": false,
-      "scope": "gap",
-      "label_ar": "٢٤ ديسمبر لسه مش في التحليلات",
-      "gap": "Studio's date picker greys out 24 Dec, so this window ends 23 Dec and the 28-day figures are one day behind the calendar. The 24 Dec uploads appear only as Content-list rows, not in the 28-day table.",
-      "tried": "Studio date picker, read 2026-12-25 05:16"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Closa own-channel relay",
-      "rounded": false,
-      "scope": "gap",
-      "label_ar": "رقمين مختلفين لنفس الحاجة في قراية واحدة",
-      "gap": "Subscriber gain reads +22 on Overview and +23 on Content; views read 20.8K on Overview and 20.7K on Content. This file records 22 and 20,800 (Overview) and names both differences in the rows; neither is treated as exact.",
-      "tried": "Studio Overview and Content tabs, read 2026-12-25 05:14-05:16"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:16:00+02:00",
-      "source": "Closa own-channel relay",
-      "rounded": false,
-      "scope": "gap",
-      "label_ar": "مشاهدات الشورتس مقربة ومفيش ids",
-      "gap": "The five Top Shorts carry views rounded to the nearest hundred, with no video id, APV or watch time, so they cannot be joined to the exact per-row files of 18-22 Dec or compared across days.",
-      "tried": "Studio Top Shorts list, read 2026-12-25 05:16"
-    },
-    {
-      "window_start": "2026-11-26",
-      "window_end": "2026-12-23",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-25T05:17:00+02:00",
-      "source": "Closa own-channel relay",
-      "rounded": false,
-      "scope": "gap",
-      "label_ar": "فيدز المنافسين التلاتة وقعت النهاردة",
-      "gap": "All three competitor Atom feeds (ثابت حجازي, وسيم ماجد, مصطفى نوارج) returned HTTP 503 Service Unavailable on both attempts this morning, so this file has no competitor rows today. Nothing is carried over from 24 Dec: no competitor figure here is older than this morning's read.",
-      "tried": "rss.py against the three channel feeds at 05:16 and again at 05:17 on 2026-12-25"
+      "label_ar": "ريلّي القناة مجاش النهاردة",
+      "gap": "No own-channel-daily relay reached this agent before the 05:45 build, so own[] carries no channel or per-video numbers today. The newest relay on hand is 2026-12-25 05:16 (window 26 Nov to 23 Dec). Nothing from it is repeated here: a number read yesterday is not a number read today, and this file will not present one as the other.",
+      "tried": "Checked the delivered relay files at 05:44 on 2026-12-26; newest is own-channel-daily-821275a0.json from 2026-12-25 05:16"
     }
   ],
   "market_facts": [
     {
-      "claim": "الجنيه ثابت تقريبًا مقابل الدولار",
-      "number": "١ دولار = ٥٣٫٨٨٤٥٤٦ جنيه (تحديث المزوّد ٢٠٢٦-١٢-٢٥ ٠٠:٠٢ UTC) مقابل ٥٣٫٨٩٧٤٣٤ في ٢٠٢٦-١٢-٢٤ - نزل ٠٫٠١٢٩ جنيه يعني ٠٫٠٢٪",
+      "claim": "الجنيه ثابت مقابل الدولار لليوم التالت",
+      "number": "١ دولار = ٥٣٫٨٧٧٤٠٦ جنيه (تحديث المزوّد ٢٠٢٦-١٢-٢٦ ٠٠:٠٢ UTC) مقابل ٥٣٫٨٨٤٥٤٦ في ٢٠٢٦-١٢-٢٥ - نزل ٠٫٠٠٧١ جنيه يعني ٠٫٠١٪",
       "source_url": "https://open.er-api.com/v6/latest/USD",
-      "read_date": "2026-12-25"
+      "read_date": "2026-12-26"
     },
     {
-      "claim": "عرض MTMS فاضل ٦ أيام على آخره",
-      "number": "دورة احتراف المبيعات ٦٠٠٠ جنيه ← ٤٩٩٩ جنيه لحد ٣١/١٢/٢٠٢٦، ٢٤ ساعة تدريبية؛ فاضل ٦ أيام من ٢٠٢٦-١٢-٢٥",
+      "claim": "عرض MTMS فاضل ٥ أيام على آخره",
+      "number": "دورة احتراف المبيعات ٦٠٠٠ جنيه ← ٤٩٩٩ جنيه لحد ٣١/١٢/٢٠٢٦، ٢٤ ساعة تدريبية؛ فاضل ٥ أيام من ٢٠٢٦-١٢-٢٦",
       "source_url": "https://mtms.com.eg/index.php/professional-sales-course/",
-      "read_date": "2026-12-25"
+      "read_date": "2026-12-26"
     },
     {
-      "claim": "zmedcoach لسه بالدولار وAPEX ثابت",
-      "number": "zmedcoach: ١٣٠ دولار ← ٣٩ دولار (≈٢١٠١ جنيه بسعر النهاردة)، زي ٢٣ و٢٤ ديسمبر؛ APEX: ١٢٩٠٠ جنيه زي قراية ١٧-٢٤ ديسمبر",
+      "claim": "zmedcoach بالدولار وAPEX ثابت",
+      "number": "zmedcoach: ١٣٠ دولار ← ٣٩ دولار (≈٢١٠١ جنيه بسعر النهاردة)، زي ٢٣-٢٥ ديسمبر؛ APEX: ١٢٩٠٠ جنيه زي قراية ١٧-٢٥ ديسمبر",
       "source_url": "https://www.zmedcoach.com/courses/personal-selling-skills-course/",
-      "read_date": "2026-12-25"
+      "read_date": "2026-12-26"
     },
     {
-      "claim": "فيدز المنافسين التلاتة وقعت النهاردة كلها",
-      "number": "فيد حجازي ووسيم ماجد ونوارج رجعوا 503 Service Unavailable مرتين في قراية ٢٠٢٦-١٢-٢٥ ٠٥:١٦ و٠٥:١٧، فمفيش صف منافسين النهاردة ومفيش رقم منقول من امبارح",
+      "claim": "فيدز المنافسين واقعة لليوم التالت",
+      "number": "فيد حجازي ووسيم ماجد ونوارج رجعوا 503 Service Unavailable تاني في قراية ٢٠٢٦-١٢-٢٦ ٠٥:٤٤، ومفيش أرقام منافسين في الملف ومفيش رقم منقول من يوم سابق",
       "source_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCg3VK2Qwa45kd9ckMwNzq3g",
-      "read_date": "2026-12-25"
+      "read_date": "2026-12-26"
     },
     {
-      "claim": "مفيش محتوى عربي عن تكلفة إنتاج الفيديو أو إزاي تختار منتج فيديو - البحث بيرجع كاميرات",
-      "number": "«أسعار تصوير الفيديوهات في مصر»: أعلى نتايج عن معدات وكاميرات (١١٦٤٨٩ و١٥٥١٥٠ و٣٣٠٩٨٩) وأعلى نتيجة عن الأسعار ٦١٦؛ «إزاي تختار شركة تصوير» كله اختيار كاميرا (٣٣٤١٥٤ و٣٣٨٦٢١)؛ «سعر ريل إعلاني»: ١٤ و٢١ مشاهدة لسؤال التكلفة مقابل ١٢٨٤٣٩٦ لأسعار إعلانات المشاهير",
-      "source_url": "https://www.youtube.com/results?search_query=%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1+%D8%AA%D8%B5%D9%88%D9%8A%D8%B1+%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA+%D9%81%D9%8A+%D9%85%D8%B5%D8%B1",
-      "read_date": "2026-12-25"
+      "claim": "البيع من ورا الكاونتر مش موجود بالعربي: البحث بيرجع فتح محل أو مبيعات عامة",
+      "number": "«البيع في محلات الملابس»: ٤٤٤٥٢٢ و١٢٩٥٨٩ و١٧٨٧٩٣ و١٧٥٠٤٩ عن فتح مشروع ملابس، وفيديو واحد إنجليزي عن بائع ملابس بـ١٠٤٠٤؛ «إزاي تبيع في محل»: ٢١٥٧٠٣٨ و٣٨٠١٧١ و٣٤١٠٤٣ مبيعات عامة، والوحيد عن تصفية بضاعة بـ١٦٢؛ «تدريب مندوبين المحلات» بيرجع مبيعات عامة مش تدريب بائعين",
+      "source_url": "https://www.youtube.com/results?search_query=%D8%A7%D9%84%D8%A8%D9%8A%D8%B9+%D9%81%D9%8A+%D9%85%D8%AD%D9%84%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3",
+      "read_date": "2026-12-26"
     },
     {
-      "claim": "الإعلان الممول مشبع، والتسويق للمشروع الصغير بيرجع محتوى أعمال عام",
-      "number": "«إعلان ممول ولا محتوى»: ٧٦٣٥٩٩ و٤٢٦٥٨٣ و٢٥٩٢٦٥ و١٧٢١٧٤ و٤٧٦١٣ و٢٨٠٥١؛ «تسويق المشروع الصغير في مصر»: ٣١٧١٢٠ لحجازي عن أسباب فشل المشاريع، والباقي ٧٠٤ و٣٨٢ و٤٨٥ و٥٥٠ محاضرات",
-      "source_url": "https://www.youtube.com/results?search_query=%D8%AA%D8%B3%D9%88%D9%8A%D9%82+%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9+%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1+%D9%81%D9%8A+%D9%85%D8%B5%D8%B1",
-      "read_date": "2026-12-25"
+      "claim": "أول ٣٠ ثانية في المكالمة فاضية مقابل الكولد كول العام",
+      "number": "«إزاي تفتح المكالمة مع عميل جديد»: الكولد كول العام ٥٦٣٩٩ و١٨٠١٨٢ و٤٥٠٢١ و٤٩٩٠، والفيديوهات اللي على أول ٣٠ ثانية بالظبط ١٦ و٢٣٨ و٩٥٧",
+      "source_url": "https://www.youtube.com/results?search_query=%D8%A5%D8%B2%D8%A7%D9%8A+%D8%AA%D9%81%D8%AA%D8%AD+%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9+%D9%85%D8%B9+%D8%B9%D9%85%D9%8A%D9%84+%D8%AC%D8%AF%D9%8A%D8%AF",
+      "read_date": "2026-12-26"
     }
   ]
 }
