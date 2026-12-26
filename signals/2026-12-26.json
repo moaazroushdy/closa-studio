@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T05:45:00+02:00",
+  "collected_at": "2026-12-26T05:50:00+02:00",
   "collected_by": "signals agent (daily market signals)",
   "window_days": 7,
   "queries": [
@@ -232,6 +232,212 @@
       ]
     }
   ],
+  "competitors": [
+    {
+      "handle": "@ThabitHejazi",
+      "platform": "youtube",
+      "channel_id": "UCg3VK2Qwa45kd9ckMwNzq3g",
+      "followers": "874K subscribers",
+      "channel_page_counts": "874K subscribers, 363 videos",
+      "latest_upload": "2026-11-19",
+      "recent": [
+        {
+          "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
+          "published": "2026-11-19",
+          "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ",
+          "video_id": "Hl754UDtoCQ"
+        },
+        {
+          "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
+          "published": "2026-07-14",
+          "url": "https://www.youtube.com/watch?v=c2inBGVsG8A",
+          "video_id": "c2inBGVsG8A"
+        },
+        {
+          "title": "جلسة استشارية تسويقية مع خبراء التسويق",
+          "published": "2026-07-03",
+          "url": "https://www.youtube.com/watch?v=S1PodZiiZg0",
+          "video_id": "S1PodZiiZg0"
+        },
+        {
+          "title": "الدكتور ثابت حجازي Dr. Thabit Hejazi Live Stream",
+          "published": "2026-06-30",
+          "url": "https://www.youtube.com/watch?v=maLibFrficY",
+          "video_id": "maLibFrficY"
+        },
+        {
+          "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
+          "published": "2026-06-20",
+          "url": "https://www.youtube.com/watch?v=ebqjG7E9_so",
+          "video_id": "ebqjG7E9_so"
+        },
+        {
+          "title": "استراتيجيتك في وادٍ والتنفيذ في وادٍ آخر... كيف تردم الفجوة بينهما؟ | ثابت حجازي",
+          "published": "2026-05-02",
+          "url": "https://www.youtube.com/watch?v=T9sShsJxrAU",
+          "video_id": "T9sShsJxrAU"
+        },
+        {
+          "title": "موظفك جسد بلا روح ، ظاهرة الانفصال الوظيفي | ثابت حجازي",
+          "published": "2026-04-23",
+          "url": "https://www.youtube.com/watch?v=J-xdKvfsQaY",
+          "video_id": "J-xdKvfsQaY"
+        },
+        {
+          "title": "كيف تبني فريق عمل حقيقي عن بُعد | ثابت حجازي",
+          "published": "2026-01-20",
+          "url": "https://www.youtube.com/watch?v=Y5hGbElxWlE",
+          "video_id": "Y5hGbElxWlE"
+        }
+      ],
+      "read_via": "YouTube Atom feed (feeds/videos.xml) read 2026-12-26 05:47 Cairo; subscriber and video counts from the channel page read 2026-12-26 05:48",
+      "views_note": "The Atom feed carries no view counts, so no views are recorded for these rows - an absent view count is left absent, not estimated.",
+      "routes_tried": [
+        "YouTube Atom feed feeds/videos.xml?channel_id=... fetched through this agent's web fetch: HTTP 200, entries parsed (2026-12-26 05:47 Cairo)",
+        "YouTube Atom feed fetched through the collector's own network (rss.py/curl, the route used on 24-26 Dec): HTTP 503 on all three channels, third morning running",
+        "Channel page https://www.youtube.com/channel/<id>: HTTP 200, gave subscriber and video counts (2026-12-26 05:48 Cairo)",
+        "rsshub.app mirror /youtube/channel/<id>: fetch timed out (CRAWL_LIVECRAWL_TIMEOUT)",
+        "pipedapi.kavin.rocks /channel/<id>: HTTP 521",
+        "yewtu.be /feed/channel/<id>: HTTP 200 but the returned document carried no video entries"
+      ]
+    },
+    {
+      "handle": "@WaseemMaged",
+      "platform": "youtube",
+      "channel_id": "UC0aC51lnJl7yy4HjqWI47OQ",
+      "followers": "15.8K subscribers",
+      "channel_page_counts": "15.8K subscribers, 139 videos",
+      "latest_upload": "2026-12-03",
+      "recent": [
+        {
+          "title": "ما الفرق بين الكوتشنج و الفيدباك ؟ |وسيم ماجد",
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/watch?v=Oad-myXneO4",
+          "video_id": "Oad-myXneO4"
+        },
+        {
+          "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
+          "published": "2026-11-21",
+          "url": "https://www.youtube.com/watch?v=u6EBssYuiLw",
+          "video_id": "u6EBssYuiLw"
+        },
+        {
+          "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
+          "published": "2026-11-12",
+          "url": "https://www.youtube.com/watch?v=FJWuiXHNafk",
+          "video_id": "FJWuiXHNafk"
+        },
+        {
+          "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
+          "published": "2026-11-07",
+          "url": "https://www.youtube.com/watch?v=woFCb6QAF6I",
+          "video_id": "woFCb6QAF6I"
+        },
+        {
+          "title": "موظف ينجز المهام بسرعة، لكن أخطاءه كثيرة… كيف تتعامل معه؟ |وسيم ماجد",
+          "published": "2026-10-28",
+          "url": "https://www.youtube.com/watch?v=OUXEscxps1A",
+          "video_id": "OUXEscxps1A"
+        },
+        {
+          "title": "الموظف المعترض: كيف تتعامل معه بذكاء بدون ما تخسر الفريق؟| المدير الفعال |وسيم ماجد",
+          "published": "2026-09-29",
+          "url": "https://www.youtube.com/watch?v=azBNE7cEbHY",
+          "video_id": "azBNE7cEbHY"
+        },
+        {
+          "title": "كيف تغيّر سلوك الموظف؟ | درس مهم للمديرين والمشرفين | المدير الناجح |وسيم ماجد",
+          "published": "2026-09-08",
+          "url": "https://www.youtube.com/watch?v=D4Bim9gEoB8",
+          "video_id": "D4Bim9gEoB8"
+        },
+        {
+          "title": "مش كل صيدلي شاطر يبقى مشرف صيدليات",
+          "published": "2026-06-28",
+          "url": "https://www.youtube.com/watch?v=IvJms3GhcFs",
+          "video_id": "IvJms3GhcFs"
+        }
+      ],
+      "read_via": "YouTube Atom feed (feeds/videos.xml) read 2026-12-26 05:47 Cairo; subscriber and video counts from the channel page read 2026-12-26 05:48",
+      "views_note": "The Atom feed carries no view counts, so no views are recorded for these rows - an absent view count is left absent, not estimated.",
+      "routes_tried": [
+        "YouTube Atom feed feeds/videos.xml?channel_id=... fetched through this agent's web fetch: HTTP 200, entries parsed (2026-12-26 05:47 Cairo)",
+        "YouTube Atom feed fetched through the collector's own network (rss.py/curl, the route used on 24-26 Dec): HTTP 503 on all three channels, third morning running",
+        "Channel page https://www.youtube.com/channel/<id>: HTTP 200, gave subscriber and video counts (2026-12-26 05:48 Cairo)",
+        "rsshub.app mirror /youtube/channel/<id>: fetch timed out (CRAWL_LIVECRAWL_TIMEOUT)",
+        "pipedapi.kavin.rocks /channel/<id>: HTTP 521",
+        "yewtu.be /feed/channel/<id>: HTTP 200 but the returned document carried no video entries"
+      ]
+    },
+    {
+      "handle": "@drmostafanawareg",
+      "platform": "youtube",
+      "channel_id": "UCpDIFXURfWOqIHuVcqR06BA",
+      "followers": "16.8K subscribers",
+      "channel_page_counts": "16.8K subscribers, 1K videos",
+      "latest_upload": "2026-12-04",
+      "recent": [
+        {
+          "title": "تعمل خصم 50% ولا قطعة وعليها قطعة هديو؟",
+          "published": "2026-12-04",
+          "url": "https://www.youtube.com/watch?v=w8S2E3xSfLg",
+          "video_id": "w8S2E3xSfLg"
+        },
+        {
+          "title": "هل افتح مشروع تاني بنفس الأسم ولا بأسم جديد؟",
+          "published": "2026-12-03",
+          "url": "https://www.youtube.com/watch?v=52LTMcc4Z9c",
+          "video_id": "52LTMcc4Z9c"
+        },
+        {
+          "title": "زيادة السعر زيادة طفيفة تزيد الأرباح زيادة عنيفة!",
+          "published": "2026-12-02",
+          "url": "https://www.youtube.com/watch?v=PAHmVWkHzQ4",
+          "video_id": "PAHmVWkHzQ4"
+        },
+        {
+          "title": "لو معاك 100 ألف جنيه تصرفهم أزاي؟",
+          "published": "2026-11-30",
+          "url": "https://www.youtube.com/watch?v=ZSNzbzcp02Q",
+          "video_id": "ZSNzbzcp02Q"
+        },
+        {
+          "title": "ازاي تحسن من مهارات الـAI؟",
+          "published": "2026-11-28",
+          "url": "https://www.youtube.com/watch?v=LspckmfKoO4",
+          "video_id": "LspckmfKoO4"
+        },
+        {
+          "title": "3 دروس تسويقية من شركة فريش!",
+          "published": "2026-11-27",
+          "url": "https://www.youtube.com/watch?v=uII2dw7w5LQ",
+          "video_id": "uII2dw7w5LQ"
+        },
+        {
+          "title": "10% من البشر فقط عقلانيين!!",
+          "published": "2026-11-25",
+          "url": "https://www.youtube.com/watch?v=UpyXSG9ZDCo",
+          "video_id": "UpyXSG9ZDCo"
+        },
+        {
+          "title": "تنوع أدوات الـAi !",
+          "published": "2026-11-23",
+          "url": "https://www.youtube.com/watch?v=7C4lQQfK1Qg",
+          "video_id": "7C4lQQfK1Qg"
+        }
+      ],
+      "read_via": "YouTube Atom feed (feeds/videos.xml) read 2026-12-26 05:47 Cairo; subscriber and video counts from the channel page read 2026-12-26 05:48",
+      "views_note": "The Atom feed carries no view counts, so no views are recorded for these rows - an absent view count is left absent, not estimated.",
+      "routes_tried": [
+        "YouTube Atom feed feeds/videos.xml?channel_id=... fetched through this agent's web fetch: HTTP 200, entries parsed (2026-12-26 05:47 Cairo)",
+        "YouTube Atom feed fetched through the collector's own network (rss.py/curl, the route used on 24-26 Dec): HTTP 503 on all three channels, third morning running",
+        "Channel page https://www.youtube.com/channel/<id>: HTTP 200, gave subscriber and video counts (2026-12-26 05:48 Cairo)",
+        "rsshub.app mirror /youtube/channel/<id>: fetch timed out (CRAWL_LIVECRAWL_TIMEOUT)",
+        "pipedapi.kavin.rocks /channel/<id>: HTTP 521",
+        "yewtu.be /feed/channel/<id>: HTTP 200 but the returned document carried no video entries"
+      ]
+    }
+  ],
   "comment_themes": [
     {
       "theme": "١٧ من ٢٧ تعليق مدح، واتنين منهم بيقولوا إن القناة أحسن من دراسة ٤ سنين - تقدير للمحتوى مش نقاش عليه",
@@ -260,16 +466,470 @@
   ],
   "own": [
     {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "views",
+      "label_ar": "المشاهدات",
+      "value": 20800,
+      "rounded": true
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "watch_time_hours",
+      "label_ar": "ساعات المشاهدة",
+      "value": 46.5,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "engaged_views",
+      "label_ar": "المشاهدات المتفاعلة",
+      "value": 8400,
+      "rounded": true
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "likes",
+      "label_ar": "الإعجابات",
+      "value": 176,
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "subscribers_gained",
+      "label_ar": "المشتركون الجدد",
+      "value": 22,
+      "note": "Content tab reads +23 at the same read; recorded the Overview figure",
+      "rounded": false,
+      "basis": "Overview card, 28-day view, window 2026-11-27..2026-12-24; the Content tab reads +23 in the same read"
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "total_subscribers",
+      "label_ar": "إجمالي المشتركين",
+      "value": 23,
+      "rounded": false,
+      "basis": "Studio subscribers card at 2026-12-26T05:15:25+02:00; the channel total, not the 28-day gain"
+    },
+    {
       "window_start": null,
       "window_end": "2026-12-26",
-      "window_label": "No relay received at build time",
-      "read_at": "2026-12-26T05:45:00+02:00",
-      "source": "none: relay not received",
+      "window_label": "آخر ٤٨ ساعة لحد وقت القراءة",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "views_48h",
+      "label_ar": "مشاهدات ٤٨ ساعة",
+      "value": 60,
+      "note": "فترة مختلفة عن نافذة ٢٨ يوم - متتقارنش بيها ولا تتقسم عليها",
+      "rounded": false
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "stayed_to_watch_pct",
+      "label_ar": "نسبة من استمر بالمشاهدة",
+      "value": 43.5,
       "rounded": false,
+      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-27..2026-12-24"
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "swiped_away_pct",
+      "label_ar": "نسبة من سحب",
+      "value": 56.5,
+      "rounded": false,
+      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-27..2026-12-24"
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "traffic_shorts_feed_pct",
+      "label_ar": "الوصول من فيد الشورتس",
+      "value": 96.6,
+      "rounded": false,
+      "basis": "Studio traffic source list, 28-day view, window 2026-11-27..2026-12-24; only the rows shown were read"
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "traffic_youtube_search_pct",
+      "label_ar": "الوصول من بحث يوتيوب",
+      "value": 2.4,
+      "rounded": false,
+      "basis": "Studio traffic source list, 28-day view, window 2026-11-27..2026-12-24; only the rows shown were read"
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "traffic_direct_unknown_pct",
+      "label_ar": "مباشر أو غير معروف",
+      "value": 0.3,
+      "rounded": false,
+      "basis": "Studio traffic source list, 28-day view, window 2026-11-27..2026-12-24; only the rows shown were read"
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "traffic_other_youtube_features_pct",
+      "label_ar": "ميزات يوتيوب الأخرى",
+      "value": 0.2,
+      "rounded": false,
+      "basis": "Studio traffic source list, 28-day view, window 2026-11-27..2026-12-24; only the rows shown were read"
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "traffic_channel_pages_pct",
+      "label_ar": "صفحات القناة",
+      "value": 0.2,
+      "rounded": false,
+      "basis": "Studio traffic source list, 28-day view, window 2026-11-27..2026-12-24; only the rows shown were read"
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "monthly_audience",
+      "label_ar": "الجمهور الشهري",
+      "value": 7900,
+      "rounded": true
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "new_viewers_pct",
+      "label_ar": "مشاهدون جدد",
+      "value": 99.0,
+      "rounded": false,
+      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-27..2026-12-24"
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "casual_viewers_pct",
+      "label_ar": "مشاهدون عارضون",
+      "value": "أقل من ١٪",
+      "rounded": false,
+      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-27..2026-12-24",
+      "note": "Studio displayed 0% for this share. New viewers read 99% and both casual and regular read 0%, so the shares round below one percent and the three do not sum to exactly 100; carried as a sub-one-percent share, not as a zero measurement and not as a failed read."
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "regular_viewers_pct",
+      "label_ar": "مشاهدون منتظمون",
+      "value": "أقل من ١٪",
+      "rounded": false,
+      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-27..2026-12-24",
+      "note": "Studio displayed 0% for this share. New viewers read 99% and both casual and regular read 0%, so the shares round below one percent and the three do not sum to exactly 100; carried as a sub-one-percent share, not as a zero measurement and not as a failed read."
+    },
+    {
+      "window_start": "2026-11-27",
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "YouTube Studio > Analytics, channel UCtuUG3O3niTJ68vSbeGsErw",
+      "scope": "channel",
+      "metric": "top_demographic",
+      "label_ar": "أكبر شريحة",
+      "value": "Male 25-34",
+      "rounded": false,
+      "basis": "Studio Audience tab, 28-day view; the card names one top demographic only"
+    },
+    {
+      "scope": "short",
+      "window_start": null,
+      "window_end": "2026-12-26",
+      "window_label": "Top Shorts list, 28-day view",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "title": "مين اللي بيوصل للألماظ؟",
+      "views": 3600,
+      "rounded": true,
+      "views_basis": "Studio Top Shorts list, 28-day view; Studio rounds these to the nearest hundred",
+      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده، فمش بيتوصل بصفوف الأيام اللي فاتت"
+    },
+    {
+      "scope": "short",
+      "window_start": null,
+      "window_end": "2026-12-26",
+      "window_label": "Top Shorts list, 28-day view",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "title": "مين اللي بيوصل للألماظ؟",
+      "views": 3100,
+      "rounded": true,
+      "views_basis": "Studio Top Shorts list, 28-day view; Studio rounds these to the nearest hundred",
+      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده، فمش بيتوصل بصفوف الأيام اللي فاتت"
+    },
+    {
+      "scope": "short",
+      "window_start": null,
+      "window_end": "2026-12-26",
+      "window_label": "Top Shorts list, 28-day view",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "title": "بلاش تبيع للشخص الغلط.. وقتك بيروح",
+      "views": 1200,
+      "rounded": true,
+      "views_basis": "Studio Top Shorts list, 28-day view; Studio rounds these to the nearest hundred",
+      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده، فمش بيتوصل بصفوف الأيام اللي فاتت"
+    },
+    {
+      "scope": "short",
+      "window_start": null,
+      "window_end": "2026-12-26",
+      "window_label": "Top Shorts list, 28-day view",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "title": "عجلة مربعة ولا عجلة مدورة؟",
+      "views": 1200,
+      "rounded": true,
+      "views_basis": "Studio Top Shorts list, 28-day view; Studio rounds these to the nearest hundred",
+      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده، فمش بيتوصل بصفوف الأيام اللي فاتت"
+    },
+    {
+      "scope": "short",
+      "window_start": null,
+      "window_end": "2026-12-26",
+      "window_label": "Top Shorts list, 28-day view",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف | كلوزا #Shorts",
+      "views": 1200,
+      "rounded": true,
+      "views_basis": "Studio Top Shorts list, 28-day view; Studio rounds these to the nearest hundred",
+      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده، فمش بيتوصل بصفوف الأيام اللي فاتت"
+    },
+    {
+      "scope": "live_post",
+      "ep": null,
+      "ep_label_note": "the relay carries no episode number for this video; it is identified by video id. Main named it EP026 in the 2026-12-26 05:47 message.",
+      "video_id": "UPxupR83b-U",
+      "title": "بص على المحل قبل ما تسأل",
+      "window_start": null,
+      "window_end": "2026-12-26",
+      "window_label": "First 9 hours 14 minutes",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "views": 15,
+      "likes": 0,
+      "rounded": false,
+      "views_basis": "Studio Content tab at read time, not the 28-day window",
+      "average_percentage_viewed": 107.0,
+      "average_percentage_viewed_basis": "APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281). Sample is 15 views in First 9 hours 14 minutes, so it is not evidence of retention.",
+      "apv_is_evidence": false,
+      "partial": true,
+      "missing": [
+        "28-day table row",
+        "retention card",
+        "watch time"
+      ],
+      "url": "https://www.youtube.com/shorts/UPxupR83b-U"
+    },
+    {
+      "scope": "reading",
+      "window_start": null,
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "reading": "المشتركين الجداد: ٢٢ في كارت Overview و٢٣ في تاب Content في نفس القراية. الملف بيسجل ٢٢ (Overview) وبيسمي الفرق؛ مفيش رقم منهم بيتعامل كدقيق.",
+      "basis": "subscribers_gained=22 (Overview) against +23 (Content), same read 2026-12-26T05:15:25+02:00, window 2026-11-27..2026-12-24; the per-video split was not read"
+    },
+    {
+      "scope": "reading",
+      "window_start": null,
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "reading": "المشاهدات ٢٨ يوم لسه ٢٠٫٨ ألف مع إن فيه ريل جديد اتنشر ٢٥ ديسمبر. بس النافذة نفسها اتحركت يوم (بقت ٢٧ نوفمبر - ٢٤ ديسمبر بدل ٢٦ نوفمبر - ٢٣ ديسمبر)، فالرقمين مش مقارنة زي بعض: الثبات في العرض مش دليل على ثبات في الحجم.",
+      "basis": "views_28d=20,800 (20.8K display) on 2026-12-26 for window 2026-11-27..2026-12-24 against 20,800 on 2026-12-25 for window 2026-11-26..2026-12-23; the windows differ by one day at each end"
+    },
+    {
       "scope": "gap",
-      "label_ar": "ريلّي القناة مجاش النهاردة",
-      "gap": "No own-channel-daily relay reached this agent before the 05:45 build, so own[] carries no channel or per-video numbers today. The newest relay on hand is 2026-12-25 05:16 (window 26 Nov to 23 Dec). Nothing from it is repeated here: a number read yesterday is not a number read today, and this file will not present one as the other.",
-      "tried": "Checked the delivered relay files at 05:44 on 2026-12-26; newest is own-channel-daily-821275a0.json from 2026-12-25 05:16"
+      "window_start": null,
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "per-video 28-day rows beyond the top five - the Content tab shows Top Shorts only; the per-video table was not opened this pass",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-26T05:15:25+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "per-video 28-day average percentage viewed for every post - only EP026's is on screen (107%, first 9h14m)",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-26T05:15:25+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "watch time per video",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-26T05:15:25+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "daily series (per-day views and watch time) - not opened this pass",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-26T05:15:25+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "swipe-away point as a timestamp - Studio does not print one; it lives in each film's retention curve, not read",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-26T05:15:25+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "subscribers gained disagrees between two cards at the same read: +22 on Overview, +23 on Content; recorded 22 from Overview",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-26T05:15:25+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "engaged views, likes, stayed-to-watch and the Shorts traffic split are read from the Content tab, not Overview; the two tabs agree on views (20.8K) but the Overview card rounds differently (20.8K vs 20.7K yesterday)",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-26T05:15:25+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-24",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "the 28-day window now ends 24 Dec (Nov 27 - Dec 24); 25 Dec is not yet in analytics, so EP026's full first day is not in these numbers, only its first 9h14m card",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-26T05:15:25+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-26",
+      "window_label": "competitor feeds, read on the morning of this file",
+      "read_at": "2026-12-26T05:15:25+02:00",
+      "source": "Closa own-channel relay own-channel-daily-746b3855, read 2026-12-26T05:15:25+02:00",
+      "rounded": false,
+      "label_ar": "فيدز المنافسين: المسار القديم وقع والمسار الجديد شغال",
+      "gap": "فيد Atom بتاع القنوات التلاتة بيرجع 503 على مسار الشبكة اللي الجامع بيستخدمه (تالت صباح على التوالي)، وبيرجع 200 على مسار تاني. النهاردة المنافسين اتقروا من الفيد على المسار التاني ومن صفحة القناة، والـ routes اللي اتجربت ونتيجة كل واحدة مكتوبة في بلوك competitors.",
+      "tried": "RSS عبر مسار الجامع: 503؛ RSS عبر مسار تاني: 200؛ صفحة القناة: 200؛ rsshub.app: timeout؛ pipedapi.kavin.rocks: 521؛ yewtu.be: 200 بدون مدخلات - كلها 2026-12-26 05:47-05:48"
     }
   ],
   "market_facts": [
