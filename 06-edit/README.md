@@ -62,3 +62,13 @@ callback. Adaptation here: most-exciting-scene cold open for stories; anticipati
 measure VVSA/stayed + APV/completion, predicted vs realised logged.
 Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
 claim, lead-magnet engagement, not proof); no hook guarantees virality.
+
+<!-- raw-to-edited-layers:v1 -->
+## Raw-to-Edited Layers — طبقات من الخام للممنتج (owner order 2026-12-26)
+Mandatory at edit/QC/pre-publish: load `skills/raw-to-edited-layers/SKILL.md`.
+5-layer gate Raw story → Captions → Zoom/pattern interrupts (visual change
+≤2-3s, no still >3s) → Graphics (purpose test, ≤3 elements) → BGM&SFX
+(music ONLY when owner ordered; Arabic veto stands). Raw-vs-edited
+before/after proof strip in package; one-variable 24/48h measurement.
+Never lowers captions-artistry/trending-caption-motion/hollywood-camera/
+sound-library-sfx/professional-montage rules.
