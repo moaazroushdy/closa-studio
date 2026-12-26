@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T05:50:00+02:00",
+  "collected_at": "2026-12-26T05:53:00+02:00",
   "collected_by": "signals agent (daily market signals)",
   "window_days": 7,
   "queries": [
@@ -245,53 +245,82 @@
           "title": "التدريب في الشركات: رسالة خاصة | ثابت حجازي",
           "published": "2026-11-19",
           "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ",
-          "video_id": "Hl754UDtoCQ"
+          "video_id": "Hl754UDtoCQ",
+          "views_display": "7.5K",
+          "views": 7500,
+          "views_rounded": true,
+          "views_basis": "YouTube channel videos tab, read 2026-12-26 05:51-05:52 Cairo; display 7.5K"
         },
         {
           "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
           "published": "2026-07-14",
           "url": "https://www.youtube.com/watch?v=c2inBGVsG8A",
-          "video_id": "c2inBGVsG8A"
+          "video_id": "c2inBGVsG8A",
+          "views_display": "39K",
+          "views": 39000,
+          "views_rounded": true,
+          "views_basis": "YouTube channel videos tab, read 2026-12-26 05:51-05:52 Cairo; display 39K"
         },
         {
           "title": "جلسة استشارية تسويقية مع خبراء التسويق",
           "published": "2026-07-03",
           "url": "https://www.youtube.com/watch?v=S1PodZiiZg0",
-          "video_id": "S1PodZiiZg0"
+          "video_id": "S1PodZiiZg0",
+          "views_display": "9.9K",
+          "views": 9900,
+          "views_rounded": true,
+          "views_basis": "YouTube watch page, read 2026-12-26 05:52 Cairo; display 9.9K"
         },
         {
           "title": "الدكتور ثابت حجازي Dr. Thabit Hejazi Live Stream",
           "published": "2026-06-30",
           "url": "https://www.youtube.com/watch?v=maLibFrficY",
-          "video_id": "maLibFrficY"
+          "video_id": "maLibFrficY",
+          "views_note": "the watch page returned viewCount 0 with no visible count text, so this is a failed read, not a zero; no view figure is recorded for it"
         },
         {
           "title": "كيف نجت \"ليغو\" من الارتباك أمام التكنولوجيا؟ | ثابت حجازي",
           "published": "2026-06-20",
           "url": "https://www.youtube.com/watch?v=ebqjG7E9_so",
-          "video_id": "ebqjG7E9_so"
+          "video_id": "ebqjG7E9_so",
+          "views_display": "7.3K",
+          "views": 7300,
+          "views_rounded": true,
+          "views_basis": "YouTube channel videos tab, read 2026-12-26 05:51-05:52 Cairo; display 7.3K"
         },
         {
           "title": "استراتيجيتك في وادٍ والتنفيذ في وادٍ آخر... كيف تردم الفجوة بينهما؟ | ثابت حجازي",
           "published": "2026-05-02",
           "url": "https://www.youtube.com/watch?v=T9sShsJxrAU",
-          "video_id": "T9sShsJxrAU"
+          "video_id": "T9sShsJxrAU",
+          "views_display": "22K",
+          "views": 22000,
+          "views_rounded": true,
+          "views_basis": "YouTube channel videos tab, read 2026-12-26 05:51-05:52 Cairo; display 22K"
         },
         {
           "title": "موظفك جسد بلا روح ، ظاهرة الانفصال الوظيفي | ثابت حجازي",
           "published": "2026-04-23",
           "url": "https://www.youtube.com/watch?v=J-xdKvfsQaY",
-          "video_id": "J-xdKvfsQaY"
+          "video_id": "J-xdKvfsQaY",
+          "views_display": "9.2K",
+          "views": 9200,
+          "views_rounded": true,
+          "views_basis": "YouTube channel videos tab, read 2026-12-26 05:51-05:52 Cairo; display 9.2K"
         },
         {
           "title": "كيف تبني فريق عمل حقيقي عن بُعد | ثابت حجازي",
           "published": "2026-01-20",
           "url": "https://www.youtube.com/watch?v=Y5hGbElxWlE",
-          "video_id": "Y5hGbElxWlE"
+          "video_id": "Y5hGbElxWlE",
+          "views_display": "11K",
+          "views": 11000,
+          "views_rounded": true,
+          "views_basis": "YouTube channel videos tab, read 2026-12-26 05:51-05:52 Cairo; display 11K"
         }
       ],
       "read_via": "YouTube Atom feed (feeds/videos.xml) read 2026-12-26 05:47 Cairo; subscriber and video counts from the channel page read 2026-12-26 05:48",
-      "views_note": "The Atom feed carries no view counts, so no views are recorded for these rows - an absent view count is left absent, not estimated.",
+      "views_note": "Views come from the channel's videos/Shorts tab or the video's watch page, read 2026-12-26 05:51-05:52 Cairo. Where YouTube showed a rounded display (1.2K, 9.9K) the row keeps the display string and marks views_rounded true, so these are display figures, not exact counters.",
       "routes_tried": [
         "YouTube Atom feed feeds/videos.xml?channel_id=... fetched through this agent's web fetch: HTTP 200, entries parsed (2026-12-26 05:47 Cairo)",
         "YouTube Atom feed fetched through the collector's own network (rss.py/curl, the route used on 24-26 Dec): HTTP 503 on all three channels, third morning running",
@@ -313,53 +342,85 @@
           "title": "ما الفرق بين الكوتشنج و الفيدباك ؟ |وسيم ماجد",
           "published": "2026-12-03",
           "url": "https://www.youtube.com/watch?v=Oad-myXneO4",
-          "video_id": "Oad-myXneO4"
+          "video_id": "Oad-myXneO4",
+          "views_display": "341",
+          "views": 341,
+          "views_rounded": false,
+          "views_basis": "YouTube channel shorts tab, read 2026-12-26 05:51-05:52 Cairo; display 341"
         },
         {
           "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
           "published": "2026-11-21",
           "url": "https://www.youtube.com/watch?v=u6EBssYuiLw",
-          "video_id": "u6EBssYuiLw"
+          "video_id": "u6EBssYuiLw",
+          "views_display": "321",
+          "views": 321,
+          "views_rounded": false,
+          "views_basis": "YouTube channel shorts tab, read 2026-12-26 05:51-05:52 Cairo; display 321"
         },
         {
           "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
           "published": "2026-11-12",
           "url": "https://www.youtube.com/watch?v=FJWuiXHNafk",
-          "video_id": "FJWuiXHNafk"
+          "video_id": "FJWuiXHNafk",
+          "views_display": "438",
+          "views": 438,
+          "views_rounded": false,
+          "views_basis": "YouTube channel shorts tab, read 2026-12-26 05:51-05:52 Cairo; display 438"
         },
         {
           "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
           "published": "2026-11-07",
           "url": "https://www.youtube.com/watch?v=woFCb6QAF6I",
-          "video_id": "woFCb6QAF6I"
+          "video_id": "woFCb6QAF6I",
+          "views_display": "125",
+          "views": 125,
+          "views_rounded": false,
+          "views_basis": "YouTube channel shorts tab, read 2026-12-26 05:51-05:52 Cairo; display 125"
         },
         {
           "title": "موظف ينجز المهام بسرعة، لكن أخطاءه كثيرة… كيف تتعامل معه؟ |وسيم ماجد",
           "published": "2026-10-28",
           "url": "https://www.youtube.com/watch?v=OUXEscxps1A",
-          "video_id": "OUXEscxps1A"
+          "video_id": "OUXEscxps1A",
+          "views_display": "161",
+          "views": 161,
+          "views_rounded": false,
+          "views_basis": "YouTube channel videos tab, read 2026-12-26 05:51-05:52 Cairo; display 161"
         },
         {
           "title": "الموظف المعترض: كيف تتعامل معه بذكاء بدون ما تخسر الفريق؟| المدير الفعال |وسيم ماجد",
           "published": "2026-09-29",
           "url": "https://www.youtube.com/watch?v=azBNE7cEbHY",
-          "video_id": "azBNE7cEbHY"
+          "video_id": "azBNE7cEbHY",
+          "views_display": "224",
+          "views": 224,
+          "views_rounded": false,
+          "views_basis": "YouTube channel videos tab, read 2026-12-26 05:51-05:52 Cairo; display 224"
         },
         {
           "title": "كيف تغيّر سلوك الموظف؟ | درس مهم للمديرين والمشرفين | المدير الناجح |وسيم ماجد",
           "published": "2026-09-08",
           "url": "https://www.youtube.com/watch?v=D4Bim9gEoB8",
-          "video_id": "D4Bim9gEoB8"
+          "video_id": "D4Bim9gEoB8",
+          "views_display": "266",
+          "views": 266,
+          "views_rounded": false,
+          "views_basis": "YouTube channel videos tab, read 2026-12-26 05:51-05:52 Cairo; display 266"
         },
         {
           "title": "مش كل صيدلي شاطر يبقى مشرف صيدليات",
           "published": "2026-06-28",
           "url": "https://www.youtube.com/watch?v=IvJms3GhcFs",
-          "video_id": "IvJms3GhcFs"
+          "video_id": "IvJms3GhcFs",
+          "views_display": "187",
+          "views": 187,
+          "views_rounded": false,
+          "views_basis": "YouTube channel videos tab, read 2026-12-26 05:51-05:52 Cairo; display 187"
         }
       ],
       "read_via": "YouTube Atom feed (feeds/videos.xml) read 2026-12-26 05:47 Cairo; subscriber and video counts from the channel page read 2026-12-26 05:48",
-      "views_note": "The Atom feed carries no view counts, so no views are recorded for these rows - an absent view count is left absent, not estimated.",
+      "views_note": "Views come from the channel's videos/Shorts tab or the video's watch page, read 2026-12-26 05:51-05:52 Cairo. Where YouTube showed a rounded display (1.2K, 9.9K) the row keeps the display string and marks views_rounded true, so these are display figures, not exact counters.",
       "routes_tried": [
         "YouTube Atom feed feeds/videos.xml?channel_id=... fetched through this agent's web fetch: HTTP 200, entries parsed (2026-12-26 05:47 Cairo)",
         "YouTube Atom feed fetched through the collector's own network (rss.py/curl, the route used on 24-26 Dec): HTTP 503 on all three channels, third morning running",
@@ -381,53 +442,85 @@
           "title": "تعمل خصم 50% ولا قطعة وعليها قطعة هديو؟",
           "published": "2026-12-04",
           "url": "https://www.youtube.com/watch?v=w8S2E3xSfLg",
-          "video_id": "w8S2E3xSfLg"
+          "video_id": "w8S2E3xSfLg",
+          "views_display": "2K",
+          "views": 2000,
+          "views_rounded": true,
+          "views_basis": "YouTube channel shorts tab, read 2026-12-26 05:51-05:52 Cairo; display 2K"
         },
         {
           "title": "هل افتح مشروع تاني بنفس الأسم ولا بأسم جديد؟",
           "published": "2026-12-03",
           "url": "https://www.youtube.com/watch?v=52LTMcc4Z9c",
-          "video_id": "52LTMcc4Z9c"
+          "video_id": "52LTMcc4Z9c",
+          "views_display": "493",
+          "views": 493,
+          "views_rounded": false,
+          "views_basis": "YouTube channel shorts tab, read 2026-12-26 05:51-05:52 Cairo; display 493"
         },
         {
           "title": "زيادة السعر زيادة طفيفة تزيد الأرباح زيادة عنيفة!",
           "published": "2026-12-02",
           "url": "https://www.youtube.com/watch?v=PAHmVWkHzQ4",
-          "video_id": "PAHmVWkHzQ4"
+          "video_id": "PAHmVWkHzQ4",
+          "views_display": "267",
+          "views": 267,
+          "views_rounded": false,
+          "views_basis": "YouTube channel shorts tab, read 2026-12-26 05:51-05:52 Cairo; display 267"
         },
         {
           "title": "لو معاك 100 ألف جنيه تصرفهم أزاي؟",
           "published": "2026-11-30",
           "url": "https://www.youtube.com/watch?v=ZSNzbzcp02Q",
-          "video_id": "ZSNzbzcp02Q"
+          "video_id": "ZSNzbzcp02Q",
+          "views_display": "539",
+          "views": 539,
+          "views_rounded": false,
+          "views_basis": "YouTube channel shorts tab, read 2026-12-26 05:51-05:52 Cairo; display 539"
         },
         {
           "title": "ازاي تحسن من مهارات الـAI؟",
           "published": "2026-11-28",
           "url": "https://www.youtube.com/watch?v=LspckmfKoO4",
-          "video_id": "LspckmfKoO4"
+          "video_id": "LspckmfKoO4",
+          "views_display": "1.8K",
+          "views": 1800,
+          "views_rounded": true,
+          "views_basis": "YouTube channel shorts tab, read 2026-12-26 05:51-05:52 Cairo; display 1.8K"
         },
         {
           "title": "3 دروس تسويقية من شركة فريش!",
           "published": "2026-11-27",
           "url": "https://www.youtube.com/watch?v=uII2dw7w5LQ",
-          "video_id": "uII2dw7w5LQ"
+          "video_id": "uII2dw7w5LQ",
+          "views_display": "607",
+          "views": 607,
+          "views_rounded": false,
+          "views_basis": "YouTube watch page, read 2026-12-26 05:52 Cairo; display 607"
         },
         {
           "title": "10% من البشر فقط عقلانيين!!",
           "published": "2026-11-25",
           "url": "https://www.youtube.com/watch?v=UpyXSG9ZDCo",
-          "video_id": "UpyXSG9ZDCo"
+          "video_id": "UpyXSG9ZDCo",
+          "views_display": "1.2K",
+          "views": 1200,
+          "views_rounded": true,
+          "views_basis": "YouTube watch page, read 2026-12-26 05:52 Cairo; display 1.2K"
         },
         {
           "title": "تنوع أدوات الـAi !",
           "published": "2026-11-23",
           "url": "https://www.youtube.com/watch?v=7C4lQQfK1Qg",
-          "video_id": "7C4lQQfK1Qg"
+          "video_id": "7C4lQQfK1Qg",
+          "views_display": "259",
+          "views": 259,
+          "views_rounded": false,
+          "views_basis": "YouTube watch page, read 2026-12-26 05:52 Cairo; display 259"
         }
       ],
       "read_via": "YouTube Atom feed (feeds/videos.xml) read 2026-12-26 05:47 Cairo; subscriber and video counts from the channel page read 2026-12-26 05:48",
-      "views_note": "The Atom feed carries no view counts, so no views are recorded for these rows - an absent view count is left absent, not estimated.",
+      "views_note": "Views come from the channel's videos/Shorts tab or the video's watch page, read 2026-12-26 05:51-05:52 Cairo. Where YouTube showed a rounded display (1.2K, 9.9K) the row keeps the display string and marks views_rounded true, so these are display figures, not exact counters.",
       "routes_tried": [
         "YouTube Atom feed feeds/videos.xml?channel_id=... fetched through this agent's web fetch: HTTP 200, entries parsed (2026-12-26 05:47 Cairo)",
         "YouTube Atom feed fetched through the collector's own network (rss.py/curl, the route used on 24-26 Dec): HTTP 503 on all three channels, third morning running",
