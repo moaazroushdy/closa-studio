@@ -21,3 +21,15 @@ Owner order 2026-12-27. Tool: ACE Music V1 Flash (fork moaazroushdy/ACE-Music-V1
 - Colab T4: fork `colab/ACE_Music_Colab_T4.ipynb` (GPU check → official installer → generate → listen/download → 3-seed variants).
 - Local tiers: 8GB INT4 / 10-20GB INT8 / RTX40 FP8 / RTX50 MXFP8 / Apple MLX 4-bit; ~13GB disk.
 - CLI: `acemusic run "STYLE" --lyrics-file lyrics.txt --duration 60 --seed 42 -o song.flac`
+
+## Correction ledger 2026-12-27
+ACE v2 lyrics tashkeel was itself wrong (missing sukuns, بسّ shadda, خطوة/صْغيرة, وِعاش kasra waw, رسول الله missing vocative fatha). Owner caught it. Corrected ledger in arabic-tashkeel-for-ace SKILL.md; notebook carries corrected الطَّرِيئْ version. Lesson: lint % alone insufficient — word-by-word read-aloud against Egyptian rules before generation.
+
+## MEASURED VERDICT 2026-12-27 — ACE Arabic singing WEAK/UNSUPPORTED, ear gate FAILED
+Root cause found: **Arabic is NOT in ACE Music V1 Flash's 30 supported lyric languages** (en zh ja ko es pt fr de ru it th vi id sv pl ms uk ro tl hu tr da cs hi nl sr af bg no el — model card list, no ar). The plan JSON saying language "ar" was the model guessing, not support. Do NOT promise Arabic songs from ACE.
+Evidence (Whisper medium transcribe-back vs intended, owner ear final):
+- v1 plain Arabic: song ~16/16 words recognizable, nasheed ~17/18 — words mostly there, but owner rejected pronunciation quality («التشكيل مش عجبني»).
+- v2 FULL tashkeel: song ~5/16, nasheed ~5/18, invented gibberish lines («يا صاحبي طرعي الطعيل», «يا روحينات الميادة حبيبي»). Owner: «الكلام بقى أوحش… مش عربي أصلًا». Full diacritics are out-of-distribution for this model and made it WORSE. Tashkeel gate below is superseded for ACE: plain Arabic script, short simple words, no full tashkeel.
+- Whisper intelligibility ≠ owner ear: v1 passed words, failed ear. Ear gate is the gate.
+Best paths for Arabic singing (evidence 2026-12-27): 1) Suno (closed, paid for commercial) — strongest Arabic incl. Egyptian, native script, tashkeel only on mispronounced word. 2) ACE-Step 1.5 (open, Apache) — Arabic in 50+ list, tested tier "acceptable/prototype, emphatics flattened, MSA strongest" — test on Colab before promising. 3) ACE Music Flash = instrumental/English/supported languages only. YuE/YuE2 = en/zh (+jp/kr) only, not Arabic. Udio Arabic weak/unproven.
+One-lever fix test prepared (not yet run): `colab/ARABIC_FIX_TEST.md` in fork — A plain simple fusha vs B Latin phonetic, same seed/style, Whisper + ear verdict. Run once; if both fail, close ACE-Arabic permanently.
