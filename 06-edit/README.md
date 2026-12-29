@@ -28,41 +28,6 @@ speaker changes/reactions, captions word-by-word in sync (gold
 current word, safe zone), silence = no caption + visible tension,
 whoosh only on real rationed transitions.
 
-<!-- incomplete-list-open-loop:v1 -->
-## Incomplete-List Open Loop (owner order 2026-12-19)
-Where a list/table/checklist genuinely fits, consider the empty-table
-retention pattern (`skills/incomplete-list-open-loop/SKILL.md`): Frame 0
-shows a titled incomplete table/list/scale with named rows, muted-readable
-(topic + stakes + open question in 2s, presentation-opening and
-process-first compatible); rows fill one by one on beats, strongest/verdict
-row last, completed table held at the end. Adaptation here: verdict/evidence table fills on story beats; strongest row last.
-Declare row count + fill times in the brief/plan; every promised row paid
-off, no fake/padded rows, safe-zone/168px readability, SFX or deliberate
-silence per row fill. Bounded hill-climb tournament on list title, row
-order, fill timing; measure stayed/VVSA, APV/completion, rewatch, share/save
-vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
-(8.3M -> 43.9M creator-reported repost example, not controlled proof).
-
-<!-- hook-taxonomy-mandatory:v1 -->
-## Hooks Mandatory (owner order 2026-12-20)
-Every video/output here MUST pass the hook gate
-(`skills/hook-taxonomy-mandatory/SKILL.md`, 36 hook types:
-anticipation, fake-out, danger, curiosity gap, incomplete list,
-process-first, before/after, impossible number, villain, confession,
-wrong-answer, countdown, comparison, shock, question, pattern
-interrupt, audio/text hooks, and more). No script/render without
-declared hook: types, source scene, Frame 0, 0-4 word text, first
-line, first sound, open question, stakes, partial/full payoff times.
-STORY LAW: open at the MOST EXCITING scene (cold open / in medias
-res), withhold its outcome, then rewind/continue and return to that
-scene for payoff; never setup/greeting/logo/title/definition first.
-Muted 2s: topic+stakes+question. Hill-climb 5-8 hook TYPES -> beam 3
--> blind pairwise; partial payoff ~25%, re-hook 40-60%, full payoff +
-callback. Adaptation here: most-exciting-scene cold open for stories; anticipation/fake-out/danger where they fit; wisdom/verdict as payoff. Truth/Arabic veto;
-measure VVSA/stayed + APV/completion, predicted vs realised logged.
-Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
-claim, lead-magnet engagement, not proof); no hook guarantees virality.
-
 <!-- raw-to-edited-layers:v1 -->
 ## Raw-to-Edited Layers — طبقات من الخام للممنتج (owner order 2026-12-26)
 Mandatory at edit/QC/pre-publish: load `skills/raw-to-edited-layers/SKILL.md`.
@@ -80,4 +45,12 @@ Raw-to-edited 5-layer gate; captions word-sync + E-reframe; cut list before cut;
 
 <!-- abdulrhman-cinematic-system -->
 ## AbdUlrh Man Cinematic System (2026-12-26)
-Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: Presenter/ads/images §5 lip-sync §3. Owner laws win; measure 24/48h.
+Skill: `skills/abdulrhman-cinematic-system/SKILL.md`. Routed here: Presenter/ads/images §5, B-roll §5.23, clothing AI §5.24, lip-sync §3.15. Owner laws win conflicts; measure one variable 24/48h.
+
+<!-- closa-motion-explainer:v1 -->
+## Closa Motion Explainer — مستوى Bardy (owner 2026-12-29)
+Mandatory: load `skills/closa-motion-explainer/SKILL.md`. NO static image scenes:
+continuous motion every scene, still >1.0s = QC FAIL, motion-strip frame-diff proof.
+Grammar: vanity-hook contrast -> dialogue dashboard -> mechanism chain -> leak ->
+comparison bars -> rule-of-3 checklist -> single CTA. Real-example animated numbers
+on every claim. Components only from `tools/motion_explainer/render.py`.
