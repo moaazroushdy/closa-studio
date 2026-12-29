@@ -1,257 +1,257 @@
 {
-  "collected_at": "2026-12-28T05:27:00+02:00",
+  "collected_at": "2026-12-29T05:30:00+02:00",
   "collected_by": "signals agent (daily market signals)",
   "window_days": 7,
   "queries": [
     {
       "platform": "youtube",
-      "query": "ازاي تكسب ثقة العميل في البيع",
+      "query": "ازاي تتعامل مع عميل بيطلب تقسيط",
       "top_results": [
         {
-          "handle": "Mohamed Sherif محمد شريف",
-          "title": "أفضل 7 طرق لكسب ثقة العميل - طرق إقناع الزبون ليشتري منك أكثر من مرة Earn customer trust |محمدشريف",
-          "views": 30246,
-          "url": "https://www.youtube.com/watch?v=65UeXC8g-Ig"
+          "handle": "Mahmoud Gafar محمود جعفر",
+          "title": "شيت متابعة أقساط العملاء باحترافية في الاكسل عدد الأقساط والمبالغ المدفوعة والمتبقية وعمل فلترة وبحث",
+          "views": 21803,
+          "url": "https://www.youtube.com/watch?v=HROlTYRwXgU"
         },
+        {
+          "handle": "رائد السقاف",
+          "title": "كيف تتحصل الديون من أصعب العملاء؟",
+          "views": 6512,
+          "url": "https://www.youtube.com/watch?v=dHYn8hYBdZ8"
+        },
+        {
+          "handle": "Mostafa Attia",
+          "title": "ليه طلب التقسيط من أمان اترفض رغم إن الـ iScore بتاعك كويس؟ الأسباب اللي محدش بيقولها!",
+          "views": 16449,
+          "url": "https://www.youtube.com/watch?v=gq9SYUBAw8U"
+        },
+        {
+          "handle": "Wael ( يوميات مصري في كندا )",
+          "title": "في حالة البيع بالتقسيط للبضائع ازاى تضمن حقك بالطريقة الصحيحة وتبعد عن مشاكل إيصالات الامانة .",
+          "views": 3730,
+          "url": "https://www.youtube.com/watch?v=Hqtuv73nJDQ"
+        },
+        {
+          "handle": "شبكة المجد",
+          "title": "حكم الدفع بوسائل التقسيط إلكترونيًا \" تابي - تمارا - إلخ…\" | الشيخ:أ.د. سعد الخثلان | الجواب الكافي",
+          "views": 654066,
+          "url": "https://www.youtube.com/watch?v=Okag0Ey1SQs"
+        },
+        {
+          "handle": "إزاي - خالد عوض",
+          "title": "إنقذونا من #مسؤولى تحصيل الديون فى البنوك وشركات البيع بالتقسيط هل من حقهم  التعامل  بطريقه حاده",
+          "views": 15193,
+          "url": "https://www.youtube.com/watch?v=U7J7rV2WEPM"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "العميل المتردد في الشراء",
+      "top_results": [
+        {
+          "handle": "تدريب اونلاين Tadreb online",
+          "title": "العميل المتردد في قرار الشراء",
+          "views": 1204,
+          "url": "https://www.youtube.com/watch?v=TmpLtUaAYIQ"
+        },
+        {
+          "handle": "Wael Shoman (MySouqEg-Store)",
+          "title": "التسويق الالكتروني - قاعدة العملاء - العميل المتردد كيف تتعامل معه",
+          "views": 51,
+          "url": "https://www.youtube.com/watch?v=vu59HI66tB8"
+        },
+        {
+          "handle": "Mohamed Abdel Halim #business_reels",
+          "title": "كيف تتعامل مع العميل المتردد في اللحظات الأخيرة من عملية الشراء؟",
+          "views": 108,
+          "url": "https://www.youtube.com/watch?v=-epGD0KotFk"
+        },
+        {
+          "handle": "بيعه و شروه | تسويق و مبيعات",
+          "title": "العميل المتردد: إزاي تخليه ياخد قرار الشراء؟ | 3 تكتيكات في البيع",
+          "views": 46,
+          "url": "https://www.youtube.com/watch?v=1ZvlkNXuNAs"
+        },
+        {
+          "handle": "عمر عبدالناصر (دلني علي السوق )",
+          "title": "٢٣. العميل المتردد: التقييمات والتجربة والاسترجاع | Buyer Confidence | دلني علي السوق",
+          "views": 31,
+          "url": "https://www.youtube.com/watch?v=YRxKj43YL9c"
+        },
+        {
+          "handle": "BJOH",
+          "title": "كيف تحوّل العميل المتردد إلى زبون دائم",
+          "views": 20,
+          "url": "https://www.youtube.com/watch?v=G040T5poNwM"
+        },
+        {
+          "handle": "Mohamed Amin | محمد أمين",
+          "title": "سر تردد العملاء في الشراء  | الزبون المتردد",
+          "views": 16156,
+          "url": "https://www.youtube.com/watch?v=5SgCvrpfzgk"
+        },
+        {
+          "handle": "DR. Mohamed Abdulmaboud",
+          "title": "سلسلة 100 نوع من العملاء ..الحلقة الثامنة : العميل المتردد والعميل الشكاك",
+          "views": 505,
+          "url": "https://www.youtube.com/watch?v=GJ6cZW9y32M"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "ازاي تقنع العميل المتردد",
+      "top_results": [
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
           "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
-          "views": 189115,
+          "views": 189338,
           "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
         },
         {
-          "handle": "مهارات النجاح",
-          "title": "إزاي تكسب ثقة العميل وتخليه يرجع يشتري منك تاني؟",
-          "views": 15,
-          "url": "https://www.youtube.com/watch?v=6Y4uxLTm4H4"
+          "handle": "عمرو شعلان Amr shalan",
+          "title": "كيفية إقناع العميل المتردد بالشراء | مهارات البيع والاقناع (استراتيجية Takeaway)",
+          "views": 81,
+          "url": "https://www.youtube.com/watch?v=xzGRnOrGKHM"
         },
         {
-          "handle": "mahmoud abd elrazek",
-          "title": "كيف تكون بائع محترف ازاي تكسب ثقه العميل",
-          "views": 23,
-          "url": "https://www.youtube.com/watch?v=t2jFuJBnx84"
+          "handle": "تدريب اونلاين Tadreb online",
+          "title": "العميل المتردد في قرار الشراء",
+          "views": 1204,
+          "url": "https://www.youtube.com/watch?v=TmpLtUaAYIQ"
         },
         {
-          "handle": "Abdelnasser Eldeeb",
-          "title": "كيف تحصل على ثقة العملاء",
-          "views": 34938,
-          "url": "https://www.youtube.com/watch?v=8XBEC6vqgwY"
+          "handle": "Mohannad bahnasy",
+          "title": "الزبون الشكاك | كيف تتغلب على اعتراضات العميل | المتردد | البيع الناجح | مع مهند بهنسي",
+          "views": 8540,
+          "url": "https://www.youtube.com/watch?v=UrBw43aVrwk"
         },
         {
-          "handle": "sahel mahdi سهل مهدي",
-          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
-          "views": 271423,
-          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
-        },
-        {
-          "handle": "بيع اونلاين صح",
-          "title": "إزاي تكسب ثقة العميل قبل أول أوردر؟ (5 خطوات)",
+          "handle": "أحمد التل | فن البيع والإقناع",
+          "title": "«خلّيني فكّر»… وبجولة وحدة اشترى ٧ شقق! كيف تقنع العميل المتردد | قصة حقيقية ١٠٠٪ | قصص من المكتب",
           "views": 2,
-          "url": "https://www.youtube.com/watch?v=8jF5B0VhyZU"
+          "url": "https://www.youtube.com/watch?v=DrttC9Va4aE"
         },
         {
-          "handle": "فكرة وسؤال",
-          "title": "كيف نبني الثقة مع العميل",
-          "views": 1530,
-          "url": "https://www.youtube.com/watch?v=pwpURy5b6sU"
+          "handle": "Shaker Zahran",
+          "title": "العميل المتردد .. حلقه 2 .. ازاي تعلي مبيعات صيدليتك",
+          "views": 253,
+          "url": "https://www.youtube.com/watch?v=PiIDAdHlEVM"
+        },
+        {
+          "handle": "Waseem Maged",
+          "title": "اقوي الطرق لاقناع الشخص المتردد بالشراء| وسيم ماجد",
+          "views": 1325,
+          "url": "https://www.youtube.com/watch?v=KkBUpH0llWg"
+        },
+        {
+          "handle": "Wael Shoman (MySouqEg-Store)",
+          "title": "التسويق الالكتروني - قاعدة العملاء - العميل المتردد كيف تتعامل معه",
+          "views": 51,
+          "url": "https://www.youtube.com/watch?v=vu59HI66tB8"
         }
       ]
     },
     {
       "platform": "youtube",
-      "query": "خدمة العملاء في المحلات",
+      "query": "متابعة العميل بعد البيع",
       "top_results": [
         {
-          "handle": "عمرو عيد. AMRO EID",
-          "title": "أسس إستقبال العملاء (الضيوف )الجزء الاول 1 .",
-          "views": 86309,
-          "url": "https://www.youtube.com/watch?v=IZ7s1jlMI_s"
+          "handle": "أحمد زكي - الفلوس اونلاين",
+          "title": "متابعة العميل - Follow up أهم مرحله في مراحل عمليه البيع - تعرف عليها ؟",
+          "views": 4816,
+          "url": "https://www.youtube.com/watch?v=BjJgIKZ8QUg"
         },
         {
-          "handle": "El Zatoona - الزتونة",
-          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
-          "views": 342198,
-          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
-        },
-        {
-          "handle": "FORASNA",
-          "title": "سنة أولى شغل | ازاي تشتغل موظف خدمة عملاء مع اندرو أشرف",
-          "views": 145895,
-          "url": "https://www.youtube.com/watch?v=GUSmzUvFF6Q"
-        },
-        {
-          "handle": "sahel mahdi سهل مهدي",
-          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
-          "views": 271423,
-          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
-        },
-        {
-          "handle": "أسرار المال",
-          "title": "كيف تقنع الزبون بالشراء : 5 أسرار تجعلك بائعًا ساحراً",
-          "views": 2044715,
-          "url": "https://www.youtube.com/watch?v=qqYvFgc23Oc"
-        },
-        {
-          "handle": "روب - POWR ROB",
-          "title": "اﺧﺘﺒﺮت ﺻﺒﺮ ﻣﻮﻇﻔﻴﻦ ﺧﺪﻣﺔ اﻟﻌﻤﻼء !",
-          "views": 932816,
-          "url": "https://www.youtube.com/watch?v=cKUAm4AC2-w"
-        },
-        {
-          "handle": "بــــراء الهنـــــدي",
-          "title": "The Art of Selling | فن البيع مع صلاح أبو المجد",
-          "views": 142535,
-          "url": "https://www.youtube.com/watch?v=VNVLLP8twnY"
-        },
-        {
-          "handle": "ريتيل زون | Retail Zone Egypt",
-          "title": "إزاي تتعامل مع العميل وتقفل البيعة؟ ٥ خطوات للبيع في المحلات | ريتيل زون",
-          "views": 15,
-          "url": "https://www.youtube.com/watch?v=9mr44JP9VjM"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "طريقة عرض المنتج على العميل",
-      "top_results": [
-        {
-          "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
-          "title": "كيف تقنع العميل بالشراء ؟ دراسات علمية وخطوات تطبيقية - ثابت حجازي",
-          "views": 189115,
-          "url": "https://www.youtube.com/watch?v=f8MCidjfXfc"
-        },
-        {
-          "handle": "sahel mahdi سهل مهدي",
-          "title": "5 حيل نفسية في التسويق تخلي العميل يشتري.. حتى لو ما كان ناوي!!",
-          "views": 271423,
-          "url": "https://www.youtube.com/watch?v=UxxUKBFIeFo"
-        },
-        {
-          "handle": "أسرار المال",
-          "title": "كيف تقنع الزبون بالشراء : 5 أسرار تجعلك بائعًا ساحراً",
-          "views": 2044715,
-          "url": "https://www.youtube.com/watch?v=qqYvFgc23Oc"
-        },
-        {
-          "handle": "دوباميكافين Dupamicaffeine",
-          "title": "الفرق بين التسويق و المبيعات: كيف تصنع تجربة عميل ناجحة؟ - دوباميكافين",
-          "views": 1164545,
-          "url": "https://www.youtube.com/watch?v=2n1yTL-BA1Q"
+          "handle": "Sales Academy - Nasser Talaat",
+          "title": "دقيقه مبيعات مع د. ناصر طلعت 53 - ليه مهم انك تتابع العميل بعد الانتهاء من البيع؟ - الجزء الأول",
+          "views": 203,
+          "url": "https://www.youtube.com/watch?v=3dJh3KZ2-dA"
         },
         {
           "handle": "Abdelnasser Eldeeb",
-          "title": "أهم سر للنجاح فى تسويق الخدمات",
-          "views": 118015,
-          "url": "https://www.youtube.com/watch?v=EHuB9udYXM4"
+          "title": "المتابعة مع العميل من أسرار مندوب المبيعات الناجح",
+          "views": 10179,
+          "url": "https://www.youtube.com/watch?v=ghB4VS4Muus"
         },
         {
-          "handle": "El Zatoona - الزتونة",
-          "title": "كيف تبيع اي شئ في ٣ دقائق فقط | مهارات البيع",
-          "views": 342198,
-          "url": "https://www.youtube.com/watch?v=_np5FtIFOVM"
+          "handle": "iEN",
+          "title": "دروس عين متابعة العميل وخدمة مابعد البيع مهارات إدارية4 ثانوي فصلي 6 اداري",
+          "views": 216,
+          "url": "https://www.youtube.com/watch?v=JD2i_NnM4lI"
+        },
+        {
+          "handle": "اتعلم تتعلم -  Ahmed Salama",
+          "title": "سحر الأتوميشن: متابعة العملاء الذين لم يكملوا الشراء (Abandoned Cart) | رحلة العميل كاملة",
+          "views": 78,
+          "url": "https://www.youtube.com/watch?v=A0YL07ZBxAM"
+        },
+        {
+          "handle": "mambusaidi",
+          "title": "كيفية زيادة المبيعات عن طريق متابعة العميل واحد اهم طرق الاقناع هي المتابعة",
+          "views": 853,
+          "url": "https://www.youtube.com/watch?v=s3-0MCcrm3k"
+        },
+        {
+          "handle": "iEN",
+          "title": "دروس عين | متابعة العميل وعمليات مابعد البيع - المهارات الادارية 4 - 6 فصلي إداري",
+          "views": 275,
+          "url": "https://www.youtube.com/watch?v=bPoXBF5H9Js"
+        }
+      ]
+    },
+    {
+      "platform": "youtube",
+      "query": "اعتراض السعر في المحل",
+      "top_results": [
+        {
+          "handle": "Tamer Salah",
+          "title": "سعرك غالي ❗️٣ خطوات مهمة للرد على اعتراض العميل على السعر ❗️",
+          "views": 15465,
+          "url": "https://www.youtube.com/watch?v=AKXjcztkqFo"
         },
         {
           "handle": "الدكتور ثابت حجازي Dr. Thabit Hejazi",
           "title": "كيف تتعامل مع اعتراض (🔥سعرك مرتفع) ، كيف تبيع أي شيء دون أن تخسر عملائك - ثابت حجازي",
-          "views": 124473,
+          "views": 124525,
           "url": "https://www.youtube.com/watch?v=Ehm5PUs28s0"
         },
         {
-          "handle": "Sarah Refai",
-          "title": "٥ خطوات لتطوير مهاراتك في التسويق الإلكتروني",
-          "views": 385613,
-          "url": "https://www.youtube.com/watch?v=1-LL7ySbRUE"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "عمولة مندوب المبيعات",
-      "top_results": [
-        {
-          "handle": "Ehab Mesallum",
-          "title": "كيف نطبق عمولات البيع المثالية؟ - الجزء الأول | عيادة الشركات | د. إيهاب مسلم",
-          "views": 38417,
-          "url": "https://www.youtube.com/watch?v=8o2lOhHXExw"
+          "handle": "مدير الفرع",
+          "title": "يوم في المحل مع ٤ زباين | اعتراضات السعر وإزاي ترد عليها | مدير الفرع",
+          "views": 4,
+          "url": "https://www.youtube.com/watch?v=9R4M0AoHL4w"
         },
         {
-          "handle": "مدرسة المبيعات",
-          "title": "العمولة بتتحسب إزاي: كل اللي لازم تعرفه عن عمولة مندوب المبيعات",
+          "handle": "Abdelnasser Eldeeb",
+          "title": "أسعار منتجاتك مرتفعة | كيف تتجنب اعتراض العميل على السعر",
+          "views": 205592,
+          "url": "https://www.youtube.com/watch?v=rJBILshYO6s"
+        },
+        {
+          "handle": "ريتيل زون | Retail Zone Egypt",
+          "title": "العميل بيقول \"غالي\"؟ إزاي ترد على اعتراض السعر | ٥ ردود من غير خصم | ريتيل زون",
           "views": 6,
-          "url": "https://www.youtube.com/watch?v=k9ALAX4bIJw"
+          "url": "https://www.youtube.com/watch?v=D1y7VsR_F4s"
         },
         {
-          "handle": "برنامج الأصيل الذهبي للمحاسبة والإدارة",
-          "title": "الدرس رقم 50: عمولة مندوب المبيعات الاصيل ERP",
-          "views": 78,
-          "url": "https://www.youtube.com/watch?v=rYtRu4Z-Eaw"
+          "handle": "Abdelnasser Eldeeb",
+          "title": "العميل يطلب تخفيض السعر، كيف ترد؟",
+          "views": 385254,
+          "url": "https://www.youtube.com/watch?v=rpkYjatIUSM"
         },
         {
-          "handle": "شؤون الموظفين",
-          "title": "عمولة المندوبين المبيعات",
-          "views": 2349,
-          "url": "https://www.youtube.com/watch?v=IUBWVXf17L8"
+          "handle": "Waseem Maged",
+          "title": "كيف تتعامل مع اعتراض العميل على تغيير السعر مع بداية سنة 2018 (تحليل لاعلان مميز)",
+          "views": 1485,
+          "url": "https://www.youtube.com/watch?v=_yfarVpzk3I"
         },
         {
-          "handle": "Et3lm Online اتعلم اونلاين",
-          "title": "حساب عمولة المبيعات بالدوال IF أو VLOOKUP",
-          "views": 61064,
-          "url": "https://www.youtube.com/watch?v=cT34-07-wkE"
-        },
-        {
-          "handle": "Ehab Mesallum",
-          "title": "كيف نطبق عمولات البيع المثالية؟ - الجزء الثاني | عيادة الشركات | د. إيهاب مسلم",
-          "views": 28687,
-          "url": "https://www.youtube.com/watch?v=_qcrPY1Yh7g"
-        },
-        {
-          "handle": "ميزان | Mizan",
-          "title": "العمولة: صمّمها تحفّز المندوب وما تاكل ربحك | 3 نماذج بمثال محسوب",
-          "views": 11,
-          "url": "https://www.youtube.com/watch?v=7i5ryChSyq8"
-        }
-      ]
-    },
-    {
-      "platform": "youtube",
-      "query": "البيع بالتقسيط للعميل",
-      "top_results": [
-        {
-          "handle": "المحامي والموثق محمد التمياط",
-          "title": "قصص وقضايا قانونية نظام البيع بالتقسيط قانونياً # المحامي والمستشار القانوني محمد التمياط",
-          "views": 583,
-          "url": "https://www.youtube.com/watch?v=hGXO3cqV-8k"
-        },
-        {
-          "handle": "بودكاست مطرقة",
-          "title": "البيع بالتقسيط .. حلول أم توريط للعملاء ؟ | بودكاست مطرقة",
-          "views": 1721,
-          "url": "https://www.youtube.com/watch?v=b5ZA6t040hI"
-        },
-        {
-          "handle": "Bassem Magdy - Media Buyer",
-          "title": "تعالى اقولك ازى تبيع منتجاتك بالتقسيط وتزود مبيعاتك وتاخد فلوسك كاش",
-          "views": 25350,
-          "url": "https://www.youtube.com/watch?v=Q7YALDqUEa4"
-        },
-        {
-          "handle": "إتقان المحاسبة والإنجليزية",
-          "title": "كيفية حساب البيع بالتقسيط باستخدام Excel خطوة بخطوة 💰📊",
-          "views": 253,
-          "url": "https://www.youtube.com/watch?v=zZn7F5pECwE"
-        },
-        {
-          "handle": "كنز المعلومات الإسلامية",
-          "title": "1513 - البيع بالتقسيط مع زيادة السعر - ابن عثيمين",
-          "views": 82061,
-          "url": "https://www.youtube.com/watch?v=YDQbcmES6w8"
-        },
-        {
-          "handle": "ELOS Accounting System",
-          "title": "البيع بالتقسيط من الألف للياء — أقساط ومتابعة تحصيل | شرح ELOS",
-          "views": 333,
-          "url": "https://www.youtube.com/watch?v=M6O1ORWq3W4"
+          "handle": "كن محترف في التسويق الشبكي",
+          "title": "كيف تتعامل مع إعتراض \"منتجك سعره غالي\"؟",
+          "views": 1434,
+          "url": "https://www.youtube.com/watch?v=NCzCBuEafVA"
         }
       ]
     }
@@ -270,10 +270,10 @@
           "published": "2026-11-19",
           "url": "https://www.youtube.com/watch?v=Hl754UDtoCQ",
           "video_id": "Hl754UDtoCQ",
-          "views_display": "7.5K",
-          "views": 7500,
+          "views_display": "7.6K",
+          "views": 7600,
           "views_rounded": true,
-          "views_basis": "YouTube channel videos tab, read 2026-12-28 05:25 Cairo; display 7.5K"
+          "views_basis": "YouTube channel videos tab, read 2026-12-29 05:27 Cairo; display 7.6K"
         },
         {
           "title": "ما لا تراه في التسويق ! الجانب العميق الذي تبني عليه الشركات نجاحها؟ | ثابت حجازي",
@@ -283,7 +283,7 @@
           "views_display": "39K",
           "views": 39000,
           "views_rounded": true,
-          "views_basis": "YouTube channel videos tab, read 2026-12-28 05:25 Cairo; display 39K"
+          "views_basis": "YouTube channel videos tab, read 2026-12-29 05:27 Cairo; display 39K"
         },
         {
           "title": "جلسة استشارية تسويقية مع خبراء التسويق",
@@ -307,7 +307,7 @@
           "views_display": "7.3K",
           "views": 7300,
           "views_rounded": true,
-          "views_basis": "YouTube channel videos tab, read 2026-12-28 05:25 Cairo; display 7.3K"
+          "views_basis": "YouTube channel videos tab, read 2026-12-29 05:27 Cairo; display 7.3K"
         },
         {
           "title": "استراتيجيتك في وادٍ والتنفيذ في وادٍ آخر... كيف تردم الفجوة بينهما؟ | ثابت حجازي",
@@ -317,7 +317,7 @@
           "views_display": "22K",
           "views": 22000,
           "views_rounded": true,
-          "views_basis": "YouTube channel videos tab, read 2026-12-28 05:25 Cairo; display 22K"
+          "views_basis": "YouTube channel videos tab, read 2026-12-29 05:27 Cairo; display 22K"
         },
         {
           "title": "موظفك جسد بلا روح ، ظاهرة الانفصال الوظيفي | ثابت حجازي",
@@ -327,7 +327,7 @@
           "views_display": "9.2K",
           "views": 9200,
           "views_rounded": true,
-          "views_basis": "YouTube channel videos tab, read 2026-12-28 05:25 Cairo; display 9.2K"
+          "views_basis": "YouTube channel videos tab, read 2026-12-29 05:27 Cairo; display 9.2K"
         },
         {
           "title": "كيف تبني فريق عمل حقيقي عن بُعد | ثابت حجازي",
@@ -337,10 +337,10 @@
           "views_display": "11K",
           "views": 11000,
           "views_rounded": true,
-          "views_basis": "YouTube channel videos tab, read 2026-12-28 05:25 Cairo; display 11K"
+          "views_basis": "YouTube channel videos tab, read 2026-12-29 05:27 Cairo; display 11K"
         }
       ],
-      "read_via": "YouTube Atom feed (feeds/videos.xml) read 2026-12-28 05:24 Cairo, views from the channel tabs at 05:25",
+      "read_via": "YouTube Atom feed read 2026-12-29 05:27 Cairo, views from the channel tabs the same minute",
       "views_note": "rounded displays keep the display string and views_rounded true, so these are display figures not exact counters"
     },
     {
@@ -359,7 +359,7 @@
           "views_display": "342",
           "views": 342,
           "views_rounded": false,
-          "views_basis": "YouTube channel shorts tab, read 2026-12-28 05:25 Cairo; display 342"
+          "views_basis": "YouTube channel shorts tab, read 2026-12-29 05:27 Cairo; display 342"
         },
         {
           "title": "موظفك بيرفض النصيحة ودايمًا بيدافع عن نفسه؟ إليك 3 خطوات للتعامل معاه! |وسيم ماجد",
@@ -369,7 +369,7 @@
           "views_display": "328",
           "views": 328,
           "views_rounded": false,
-          "views_basis": "YouTube channel shorts tab, read 2026-12-28 05:25 Cairo; display 328"
+          "views_basis": "YouTube channel shorts tab, read 2026-12-29 05:27 Cairo; display 328"
         },
         {
           "title": "ايه الفرق بين التارجت و مؤشر الاداء KPI's | المدير الناجح |وسيم ماجد",
@@ -379,7 +379,7 @@
           "views_display": "438",
           "views": 438,
           "views_rounded": false,
-          "views_basis": "YouTube channel shorts tab, read 2026-12-28 05:25 Cairo; display 438"
+          "views_basis": "YouTube channel shorts tab, read 2026-12-29 05:27 Cairo; display 438"
         },
         {
           "title": "المنتج أرخص في بلدي! إزاي تقنع العميل من غير ضغط؟ |وسيم ماجد",
@@ -389,7 +389,7 @@
           "views_display": "125",
           "views": 125,
           "views_rounded": false,
-          "views_basis": "YouTube channel shorts tab, read 2026-12-28 05:25 Cairo; display 125"
+          "views_basis": "YouTube channel shorts tab, read 2026-12-29 05:27 Cairo; display 125"
         },
         {
           "title": "موظف ينجز المهام بسرعة، لكن أخطاءه كثيرة… كيف تتعامل معه؟ |وسيم ماجد",
@@ -399,40 +399,40 @@
           "views_display": "164",
           "views": 164,
           "views_rounded": false,
-          "views_basis": "YouTube channel videos tab, read 2026-12-28 05:25 Cairo; display 164"
+          "views_basis": "YouTube channel videos tab, read 2026-12-29 05:27 Cairo; display 164"
         },
         {
           "title": "الموظف المعترض: كيف تتعامل معه بذكاء بدون ما تخسر الفريق؟| المدير الفعال |وسيم ماجد",
           "published": "2026-09-29",
           "url": "https://www.youtube.com/watch?v=azBNE7cEbHY",
           "video_id": "azBNE7cEbHY",
-          "views_display": "226",
-          "views": 226,
+          "views_display": "228",
+          "views": 228,
           "views_rounded": false,
-          "views_basis": "YouTube channel videos tab, read 2026-12-28 05:25 Cairo; display 226"
+          "views_basis": "YouTube channel videos tab, read 2026-12-29 05:27 Cairo; display 228"
         },
         {
           "title": "كيف تغيّر سلوك الموظف؟ | درس مهم للمديرين والمشرفين | المدير الناجح |وسيم ماجد",
           "published": "2026-09-08",
           "url": "https://www.youtube.com/watch?v=D4Bim9gEoB8",
           "video_id": "D4Bim9gEoB8",
-          "views_display": "268",
-          "views": 268,
+          "views_display": "269",
+          "views": 269,
           "views_rounded": false,
-          "views_basis": "YouTube channel videos tab, read 2026-12-28 05:25 Cairo; display 268"
+          "views_basis": "YouTube channel videos tab, read 2026-12-29 05:27 Cairo; display 269"
         },
         {
           "title": "مش كل صيدلي شاطر يبقى مشرف صيدليات",
           "published": "2026-06-28",
           "url": "https://www.youtube.com/watch?v=IvJms3GhcFs",
           "video_id": "IvJms3GhcFs",
-          "views_display": "187",
-          "views": 187,
+          "views_display": "188",
+          "views": 188,
           "views_rounded": false,
-          "views_basis": "YouTube channel videos tab, read 2026-12-28 05:25 Cairo; display 187"
+          "views_basis": "YouTube channel videos tab, read 2026-12-29 05:27 Cairo; display 188"
         }
       ],
-      "read_via": "YouTube Atom feed (feeds/videos.xml) read 2026-12-28 05:24 Cairo, views from the channel tabs at 05:25",
+      "read_via": "YouTube Atom feed read 2026-12-29 05:27 Cairo, views from the channel tabs the same minute",
       "views_note": "rounded displays keep the display string and views_rounded true, so these are display figures not exact counters"
     },
     {
@@ -451,7 +451,7 @@
           "views_display": "2K",
           "views": 2000,
           "views_rounded": true,
-          "views_basis": "YouTube channel shorts tab, read 2026-12-28 05:25 Cairo; display 2K"
+          "views_basis": "YouTube channel shorts tab, read 2026-12-29 05:27 Cairo; display 2K"
         },
         {
           "title": "هل افتح مشروع تاني بنفس الأسم ولا بأسم جديد؟",
@@ -461,7 +461,7 @@
           "views_display": "493",
           "views": 493,
           "views_rounded": false,
-          "views_basis": "YouTube channel shorts tab, read 2026-12-28 05:25 Cairo; display 493"
+          "views_basis": "YouTube channel shorts tab, read 2026-12-29 05:27 Cairo; display 493"
         },
         {
           "title": "زيادة السعر زيادة طفيفة تزيد الأرباح زيادة عنيفة!",
@@ -471,17 +471,14 @@
           "views_display": "268",
           "views": 268,
           "views_rounded": false,
-          "views_basis": "YouTube channel shorts tab, read 2026-12-28 05:25 Cairo; display 268"
+          "views_basis": "YouTube channel shorts tab, read 2026-12-29 05:27 Cairo; display 268"
         },
         {
           "title": "لو معاك 100 ألف جنيه تصرفهم أزاي؟",
           "published": "2026-11-30",
           "url": "https://www.youtube.com/watch?v=ZSNzbzcp02Q",
           "video_id": "ZSNzbzcp02Q",
-          "views_display": "540",
-          "views": 540,
-          "views_rounded": false,
-          "views_basis": "YouTube channel shorts tab, read 2026-12-28 05:25 Cairo; display 540"
+          "views_note": "not on the first thirty of either channel tab in this read; the Atom feed carries no view count"
         },
         {
           "title": "ازاي تحسن من مهارات الـAI؟",
@@ -512,370 +509,791 @@
           "views_note": "not on the first thirty of either channel tab in this read; the Atom feed carries no view count"
         }
       ],
-      "read_via": "YouTube Atom feed (feeds/videos.xml) read 2026-12-28 05:24 Cairo, views from the channel tabs at 05:25",
+      "read_via": "YouTube Atom feed read 2026-12-29 05:27 Cairo, views from the channel tabs the same minute",
       "views_note": "rounded displays keep the display string and views_rounded true, so these are display figures not exact counters"
     }
   ],
   "comment_themes": [
     {
-      "theme": "سؤال متكرر: ينفع أعمل ده من غير سجل تجاري أو بطاقة ضريبية؟ - ثلاث صيغ مختلفة لنفس العقبة",
-      "count": 3,
-      "source": "25 تعليق اتقروا على «تعالى اقولك ازى تبيع منتجاتك بالتقسيط» (Bassem Magdy، 25,350 مشاهدة)، 2026-12-28",
-      "note": "التعليقات 10 و13 و14 - واحد بيبيع من متجر إنستجرام وعايز يعرف إذا كان لازم يطلّع سجل، وواحد بيسأل عن حل من غير سجل ولا ضريبة"
+      "theme": "ثناء ودعاء من غير سؤال - أغلب التعليقات",
+      "count": 10,
+      "source": "19 تعليق اتقروا من 19 ثريد على «سر تردد العملاء في الشراء» (محمد أمين، 16,156 مشاهدة)، 2026-12-29",
+      "note": "منهم تعليق من الجزائر؛ العينة صغيرة ومفيش فيها اعتراضات"
     },
     {
-      "theme": "أسئلة عن تفاصيل المزوّد: شركات تانية غير باي موب، بنك مصر، حدود يومية، ضمان التعاقد، ڤاليو، تركيا",
-      "count": 6,
-      "source": "نفس القراية، 2026-12-28",
-      "note": "التعليقات 6 و7 و8 و9 و11 و12 - أسئلة تشغيلية محددة، مش كلام عام"
+      "theme": "أسئلة تطبيقية عن التقسيم نفسه: بعد ما عرفت الشريحة هشتغل عليها إزاي، وإزاي أستهدف خمس فئات لمية واحدة بطبقات دخل مختلفة",
+      "count": 2,
+      "source": "نفس القراية، 2026-12-29",
+      "note": "تعليقان محددان، واحد منهم عن الإكسسوارات في الديجيتال ماركتنج"
     },
     {
-      "theme": "تجارب سيئة مع باي موب نفسها: فلوس محتجزة ٦٨ يوم، و«شركة فاشلة» - والمدرب كان قال قبل كده إن فيها مشاكل",
-      "count": 3,
-      "source": "نفس القراية، 2026-12-28",
-      "note": "التعليقات 21 و22 و25"
+      "theme": "طلبات محتوى: حلقات عن تسويق فيسبوك وإنستجرام، وسؤال ليه مش بتسوّق للكورس بتاعك",
+      "count": 2,
+      "source": "نفس القراية، 2026-12-29",
+      "note": "الطلب التاني مش عن المحتوى، هو عن إن المدرب نفسه مش بيسوّق للي بيبيعه"
     },
     {
-      "theme": "طلبات محتوى تاني: بروفايل قوي للشغل من المنصات، دعم فيسبوك الفني، وكورس عن الربح من فيسبوك",
-      "count": 3,
-      "source": "نفس القراية، 2026-12-28",
-      "note": "التعليقات 1 و18 و19"
-    },
-    {
-      "theme": "اعتراض شرعي: «خد بالك دا مساعدة على الربا»",
+      "theme": "تعليق واحد بيقول إنه عمل كل ده وبرضه ما سرعتش - أقرب حاجة لاعتراض حقيقي في العينة",
       "count": 1,
-      "source": "نفس القراية، 2026-12-28",
-      "note": "تعليق واحد، بس اعتراض بيوقف جزء من الجمهور عن التقسيط كله"
+      "source": "نفس القراية، 2026-12-29",
+      "note": "مش واضح إيه اللي اتعمل بالظبط، فمش بيتقدّم كدليل على إن الطريقة مش شغالة"
     }
   ],
   "own": [
     {
-      "scope": "relay_source",
-      "window_start": null,
-      "window_end": "2026-12-28",
-      "window_label": "relay provenance",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "own-channel-daily relay file as received from main",
-      "relay_filename": "own-channel-daily-ba6b98fd.json",
-      "relay_sha256": "5673d26e1ef6b54b0eaf3c6df1b7b61ea8a358ac14c93c9f54b1096bed56edf4",
-      "relay_md5": "5034642ef3b54b29fc76f134fb066305",
-      "relay_bytes": 9505,
-      "relay_generated_at": "2026-12-28T05:15:00+02:00",
-      "relay_channel_id": "UCtuUG3O3niTJ68vSBeGsErw",
-      "relay_window": "2026-11-29..2026-12-26",
-      "note": "the hash is of the file as received, so a relay that is not the one the pipeline lane sent that morning shows up here as a different hash rather than as a missing file",
-      "rounded": false,
-      "transport_note": "the transport named this file own-channel-daily-ba6b98fd.json, but the bytes that landed hash to sha256 5673d26e1ef6b54b0eaf3c6df1b7b61ea8a358ac14c93c9f54b1096bed56edf4, not to a ba6b98fd prefix (main's check, 2026-12-28 05:25). Byte count matches at 9,505 and every number matches the lane's own description, so the file is used as received; the lane's own copy hash is still pending. This row hashes the bytes as they arrived."
-    },
-    {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "views",
       "label_ar": "المشاهدات",
       "value": 20800,
-      "rounded": true
+      "rounded": true,
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "watch_time_hours",
       "label_ar": "ساعات المشاهدة",
       "value": 46.7,
-      "rounded": false
+      "rounded": false,
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "engaged_views",
       "label_ar": "المشاهدات المتفاعلة",
       "value": 8400,
-      "rounded": true
+      "rounded": true,
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "likes",
       "label_ar": "الإعجابات",
       "value": 176,
-      "rounded": false
+      "rounded": false,
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "subscribers_gained",
       "label_ar": "المشتركون الجدد",
       "value": 23,
-      "note": "Overview and Content both read +23 - no disagreement this pass",
+      "note": "Overview and Content both read +23 - no disagreement this pass carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only",
       "rounded": false,
-      "basis": "Overview card, 28-day view, window 2026-11-29..2026-12-26; the Content tab reads +23 in the same read"
+      "basis": "Overview card, 28-day view, window 2026-11-29..2026-12-26; the Content tab reads +23 in the same read",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "total_subscribers",
       "label_ar": "إجمالي المشتركين",
       "value": 23,
       "rounded": false,
-      "basis": "Studio subscribers card at 2026-12-28T05:15:00+02:00; the channel total, not the 28-day gain"
+      "basis": "Studio subscribers card at 2026-12-28T05:15:00+02:00; the channel total, not the 28-day gain",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": null,
       "window_end": "2026-12-28",
       "window_label": "آخر ٤٨ ساعة لحد وقت القراءة",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "views_48h",
       "label_ar": "مشاهدات ٤٨ ساعة",
       "value": 37,
-      "note": "فترة مختلفة عن نافذة ٢٨ يوم - متتقارنش بيها ولا تتقسم عليها",
-      "rounded": false
+      "note": "فترة مختلفة عن نافذة ٢٨ يوم - متتقارنش بيها ولا تتقسم عليها carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only",
+      "rounded": false,
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "stayed_to_watch_pct",
       "label_ar": "نسبة من استمر بالمشاهدة",
       "value": 43.6,
       "rounded": false,
-      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-29..2026-12-26"
+      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-29..2026-12-26",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "swiped_away_pct",
       "label_ar": "نسبة من سحب",
       "value": 56.4,
       "rounded": false,
-      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-29..2026-12-26"
+      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-29..2026-12-26",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "traffic_shorts_feed_pct",
       "label_ar": "من فيد الشورتس",
       "value": 96.5,
       "rounded": false,
-      "basis": "Studio traffic source list, 28-day view, window 2026-11-29..2026-12-26; only the rows shown were read"
+      "basis": "Studio traffic source list, 28-day view, window 2026-11-29..2026-12-26; only the rows shown were read",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "traffic_youtube_search_pct",
       "label_ar": "من بحث يوتيوب",
       "value": 2.4,
       "rounded": false,
-      "basis": "Studio traffic source list, 28-day view, window 2026-11-29..2026-12-26; only the rows shown were read"
+      "basis": "Studio traffic source list, 28-day view, window 2026-11-29..2026-12-26; only the rows shown were read",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "traffic_direct_unknown_pct",
       "label_ar": "مباشر أو غير معروف",
       "value": 0.3,
       "rounded": false,
-      "basis": "Studio traffic source list, 28-day view, window 2026-11-29..2026-12-26; only the rows shown were read"
+      "basis": "Studio traffic source list, 28-day view, window 2026-11-29..2026-12-26; only the rows shown were read",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "traffic_other_youtube_features_pct",
       "label_ar": "من خصائص يوتيوب الأخرى",
       "value": 0.2,
       "rounded": false,
-      "basis": "Studio traffic source list, 28-day view, window 2026-11-29..2026-12-26; only the rows shown were read"
+      "basis": "Studio traffic source list, 28-day view, window 2026-11-29..2026-12-26; only the rows shown were read",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "traffic_channel_pages_pct",
       "label_ar": "من صفحات القناة",
       "value": 0.3,
       "rounded": false,
-      "basis": "Studio traffic source list, 28-day view, window 2026-11-29..2026-12-26; only the rows shown were read"
+      "basis": "Studio traffic source list, 28-day view, window 2026-11-29..2026-12-26; only the rows shown were read",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "monthly_audience",
       "label_ar": "الجمهور الشهري",
       "value": 7900,
-      "rounded": true
+      "rounded": true,
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "new_viewers_pct",
       "label_ar": "مشاهدون جدد",
       "value": 99,
       "rounded": false,
-      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-29..2026-12-26"
+      "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-29..2026-12-26",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "casual_viewers_pct",
       "label_ar": "مشاهدون عابرون",
       "value": "أقل من ١٪",
       "rounded": false,
       "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-29..2026-12-26",
-      "note": "Studio displayed 0% for this share. New viewers read 99% and both casual and regular read 0%, so the shares round below one percent and the three do not sum to exactly 100; carried as a sub-one-percent share, not as a zero measurement and not as a failed read."
+      "note": "Studio displayed 0% for this share. New viewers read 99% and both casual and regular read 0%, so the shares round below one percent and the three do not sum to exactly 100; carried as a sub-one-percent share, not as a zero measurement and not as a failed read. carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "regular_viewers_pct",
       "label_ar": "مشاهدون منتظمون",
       "value": "أقل من ١٪",
       "rounded": false,
       "basis": "Studio Content/Audience tab, 28-day view, window 2026-11-29..2026-12-26",
-      "note": "Studio displayed 0% for this share. New viewers read 99% and both casual and regular read 0%, so the shares round below one percent and the three do not sum to exactly 100; carried as a sub-one-percent share, not as a zero measurement and not as a failed read."
+      "note": "Studio displayed 0% for this share. New viewers read 99% and both casual and regular read 0%, so the shares round below one percent and the three do not sum to exactly 100; carried as a sub-one-percent share, not as a zero measurement and not as a failed read. carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1
     },
     {
       "window_start": "2026-11-29",
       "window_end": "2026-12-26",
       "window_label": "Last 28 days",
       "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "YouTube Studio > Insights (Content tab unless noted), channel UCtuUG3O3niTJ68vSBeGsErw",
+      "source": "carried from signals/2026-12-28.json (last read 2026-12-28)",
       "scope": "channel",
       "metric": "top_demographic",
       "label_ar": "أكبر شريحة",
       "value": "Male 25-34",
       "rounded": false,
-      "basis": "Studio Audience tab, 28-day view; the card names one top demographic only"
+      "basis": "Studio Audience tab, 28-day view; the card names one top demographic only",
+      "status": "not read today",
+      "last_read": "2026-12-28",
+      "age_days": 1,
+      "note": "carried from the 2026-12-28 read, not re-read on 2026-12-29: evidence for 2026-12-28 only"
+    },
+    {
+      "scope": "relay_source",
+      "window_start": null,
+      "window_end": "2026-12-29",
+      "window_label": "relay provenance",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "own-channel-daily relay file as received from main",
+      "relay_filename": "own-channel-daily-134260df.json",
+      "relay_sha256": "dc33a22736e6ef70e261874899f12ceec656dd2b69d19c5cb498ba4da9e74fc5",
+      "relay_md5": "85b391bd9db0ea6177df2a20a288dfe9",
+      "relay_bytes": 11080,
+      "relay_generated_at": "2026-12-29T05:17:00+02:00",
+      "relay_channel_id": "UCtuUG3O3niTJ68vSbeGsErw",
+      "relay_window": "2026-12-27T00:00:00+02:00..2026-12-29T05:15:00+02:00",
+      "note": "the hash is of the file as received, so a relay that is not the one the pipeline lane sent that morning shows up here as a different hash rather than as a missing file",
+      "rounded": false,
+      "transport_note": "received as own-channel-daily-134260df.json; md5 85b391bd9db0ea6177df2a20a288dfe9, 11,080 bytes, generated 2026-12-29T05:17:00+02:00 (main's forward, 05:25). This pass the channel-level fields did not render, so own[] carries per-video rows scoped video:<id> and the channel fields are named in not_read_this_pass instead of filled."
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:jB0rHTKPsD4",
+      "metric": "views",
+      "label_ar": "",
+      "value": 8,
+      "rounded": false,
+      "video_id": "jB0rHTKPsD4",
+      "ep": "EP029"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:jB0rHTKPsD4",
+      "metric": "watch_time_hours",
+      "label_ar": "",
+      "value": 0.0,
+      "rounded": false,
+      "video_id": "jB0rHTKPsD4",
+      "ep": "EP029",
+      "zero_note": "watch time on this film rounds to 0.0 hours at this sample size: a rounded display, not a measurement"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:jB0rHTKPsD4",
+      "metric": "stayed_to_watch_pct",
+      "label_ar": "",
+      "value": 60.0,
+      "rounded": false,
+      "video_id": "jB0rHTKPsD4",
+      "ep": "EP029",
+      "basis": "that film's own analytics page, read 2026-12-29T05:15:00+02:00; stayed-to-watch and swiped-away are not average percentage viewed and are never compared with it"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:jB0rHTKPsD4",
+      "metric": "swiped_away_pct",
+      "label_ar": "",
+      "value": 40.0,
+      "rounded": false,
+      "video_id": "jB0rHTKPsD4",
+      "ep": "EP029",
+      "basis": "that film's own analytics page, read 2026-12-29T05:15:00+02:00; stayed-to-watch and swiped-away are not average percentage viewed and are never compared with it"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:jB0rHTKPsD4",
+      "metric": "likes",
+      "label_ar": "",
+      "value": 0,
+      "rounded": false,
+      "video_id": "jB0rHTKPsD4",
+      "ep": "EP029",
+      "zero_note": "zero likes at this view count, read from the film's own page"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:jB0rHTKPsD4",
+      "metric": "traffic_shorts_feed_pct",
+      "label_ar": "",
+      "value": 87,
+      "rounded": false,
+      "video_id": "jB0rHTKPsD4",
+      "ep": "EP029",
+      "basis": "that film's own traffic shares, read 2026-12-29T05:15:00+02:00; only the sources Studio printed for the film are recorded, so they do not sum to 100"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:jB0rHTKPsD4",
+      "metric": "traffic_other_youtube_features_pct",
+      "label_ar": "",
+      "value": 0,
+      "rounded": false,
+      "video_id": "jB0rHTKPsD4",
+      "ep": "EP029",
+      "zero_note": "a real zero for traffic_other_youtube_features_pct on this film at this view count, read from its own page",
+      "basis": "that film's own traffic shares, read 2026-12-29T05:15:00+02:00; only the sources Studio printed for the film are recorded, so they do not sum to 100"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:oPEsb95uCes",
+      "metric": "views",
+      "label_ar": "",
+      "value": 25,
+      "rounded": false,
+      "video_id": "oPEsb95uCes",
+      "ep": "EP028"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:oPEsb95uCes",
+      "metric": "watch_time_hours",
+      "label_ar": "",
+      "value": 0.1,
+      "rounded": false,
+      "video_id": "oPEsb95uCes",
+      "ep": "EP028"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:oPEsb95uCes",
+      "metric": "stayed_to_watch_pct",
+      "label_ar": "",
+      "value": 31.8,
+      "rounded": false,
+      "video_id": "oPEsb95uCes",
+      "ep": "EP028",
+      "basis": "that film's own analytics page, read 2026-12-29T05:15:00+02:00; stayed-to-watch and swiped-away are not average percentage viewed and are never compared with it"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:oPEsb95uCes",
+      "metric": "swiped_away_pct",
+      "label_ar": "",
+      "value": 68.2,
+      "rounded": false,
+      "video_id": "oPEsb95uCes",
+      "ep": "EP028",
+      "basis": "that film's own analytics page, read 2026-12-29T05:15:00+02:00; stayed-to-watch and swiped-away are not average percentage viewed and are never compared with it"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:oPEsb95uCes",
+      "metric": "likes",
+      "label_ar": "",
+      "value": 0,
+      "rounded": false,
+      "video_id": "oPEsb95uCes",
+      "ep": "EP028",
+      "zero_note": "zero likes at this view count, read from the film's own page"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:oPEsb95uCes",
+      "metric": "traffic_shorts_feed_pct",
+      "label_ar": "",
+      "value": 84,
+      "rounded": false,
+      "video_id": "oPEsb95uCes",
+      "ep": "EP028",
+      "basis": "that film's own traffic shares, read 2026-12-29T05:15:00+02:00; only the sources Studio printed for the film are recorded, so they do not sum to 100"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:O6l4W441fNg",
+      "metric": "views",
+      "label_ar": "",
+      "value": 17,
+      "rounded": false,
+      "video_id": "O6l4W441fNg",
+      "ep": "EP027"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:O6l4W441fNg",
+      "metric": "watch_time_hours",
+      "label_ar": "",
+      "value": 0.0,
+      "rounded": false,
+      "video_id": "O6l4W441fNg",
+      "ep": "EP027",
+      "zero_note": "watch time on this film rounds to 0.0 hours at this sample size: a rounded display, not a measurement"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:O6l4W441fNg",
+      "metric": "stayed_to_watch_pct",
+      "label_ar": "",
+      "value": 18.8,
+      "rounded": false,
+      "video_id": "O6l4W441fNg",
+      "ep": "EP027",
+      "basis": "that film's own analytics page, read 2026-12-29T05:15:00+02:00; stayed-to-watch and swiped-away are not average percentage viewed and are never compared with it"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:O6l4W441fNg",
+      "metric": "swiped_away_pct",
+      "label_ar": "",
+      "value": 81.2,
+      "rounded": false,
+      "video_id": "O6l4W441fNg",
+      "ep": "EP027",
+      "basis": "that film's own analytics page, read 2026-12-29T05:15:00+02:00; stayed-to-watch and swiped-away are not average percentage viewed and are never compared with it"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:O6l4W441fNg",
+      "metric": "likes",
+      "label_ar": "",
+      "value": 0,
+      "rounded": false,
+      "video_id": "O6l4W441fNg",
+      "ep": "EP027",
+      "zero_note": "zero likes at this view count, read from the film's own page"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:O6l4W441fNg",
+      "metric": "traffic_shorts_feed_pct",
+      "label_ar": "",
+      "value": 88,
+      "rounded": false,
+      "video_id": "O6l4W441fNg",
+      "ep": "EP027",
+      "basis": "that film's own traffic shares, read 2026-12-29T05:15:00+02:00; only the sources Studio printed for the film are recorded, so they do not sum to 100"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:O6l4W441fNg",
+      "metric": "traffic_direct_unknown_pct",
+      "label_ar": "",
+      "value": 5,
+      "rounded": false,
+      "video_id": "O6l4W441fNg",
+      "ep": "EP027",
+      "basis": "that film's own traffic shares, read 2026-12-29T05:15:00+02:00; only the sources Studio printed for the film are recorded, so they do not sum to 100"
+    },
+    {
+      "window_start": "2026-12-27T00:00:00+02:00",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:O6l4W441fNg",
+      "metric": "traffic_other_youtube_features_pct",
+      "label_ar": "",
+      "value": 5,
+      "rounded": false,
+      "video_id": "O6l4W441fNg",
+      "ep": "EP027",
+      "basis": "that film's own traffic shares, read 2026-12-29T05:15:00+02:00; only the sources Studio printed for the film are recorded, so they do not sum to 100"
+    },
+    {
+      "window_start": null,
+      "window_end": "2026-12-29",
+      "window_label": "آخر ٤٨ ساعة لحد وقت القراءة",
+      "read_at": "2026-12-29T05:15:00+02:00",
+      "source": "studio_hub_overview",
+      "scope": "video:O6l4W441fNg",
+      "metric": "views_48h",
+      "label_ar": "",
+      "value": 17,
+      "note": "فترة مختلفة عن نافذة ٢٨ يوم - متتقارنش بيها ولا تتقسم عليها",
+      "rounded": false,
+      "video_id": "O6l4W441fNg",
+      "ep": "EP027"
     },
     {
       "scope": "short",
       "window_start": null,
-      "window_end": "2026-12-28",
+      "window_end": "2026-12-29",
       "window_label": "Top Shorts list, 28-day view",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
-      "title": "مين اللي بيوصل للألماظ؟",
-      "views": 3600,
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "title": "بالتقسيط؟ اعرف تقدر قبل ما تقول أيوه",
+      "views": 8,
       "rounded": true,
-      "views_basis": "Studio Top Shorts list, 28-day view; Studio rounds these to the nearest hundred",
+      "views_basis": "Studio Shorts content list at read time; the relay says the 28-day ranking was unreadable, so these are the views shown on that list, not a 28-day figure",
       "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده، فمش بيتوصل بصفوف الأيام اللي فاتت"
     },
     {
       "scope": "short",
       "window_start": null,
-      "window_end": "2026-12-28",
+      "window_end": "2026-12-29",
       "window_label": "Top Shorts list, 28-day view",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
-      "title": "مين اللي بيوصل للألماظ؟",
-      "views": 3100,
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "title": "خدت ميعاد؟ متسيبهوش يبرد",
+      "views": 25,
       "rounded": true,
-      "views_basis": "Studio Top Shorts list, 28-day view; Studio rounds these to the nearest hundred",
+      "views_basis": "Studio Shorts content list at read time; the relay says the 28-day ranking was unreadable, so these are the views shown on that list, not a 28-day figure",
       "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده، فمش بيتوصل بصفوف الأيام اللي فاتت"
     },
     {
       "scope": "short",
       "window_start": null,
-      "window_end": "2026-12-28",
+      "window_end": "2026-12-29",
       "window_label": "Top Shorts list, 28-day view",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
-      "title": "بلاش تبيع للشخص الغلط.. وقتك بيروح",
-      "views": 1200,
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "title": "قالك هفكر؟ خد منه ميعاد",
+      "views": 17,
       "rounded": true,
-      "views_basis": "Studio Top Shorts list, 28-day view; Studio rounds these to the nearest hundred",
+      "views_basis": "Studio Shorts content list at read time; the relay says the 28-day ranking was unreadable, so these are the views shown on that list, not a 28-day figure",
       "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده، فمش بيتوصل بصفوف الأيام اللي فاتت"
     },
     {
-      "scope": "short",
+      "scope": "live_post",
+      "ep": "EP029",
+      "ep_label_note": "the relay carries no episode number for this video; the label comes from main, 2026-12-26 05:47, and the row is identified by video id",
+      "video_id": "jB0rHTKPsD4",
+      "title": "بالتقسيط؟ اعرف تقدر قبل ما تقول أيوه",
       "window_start": null,
-      "window_end": "2026-12-28",
-      "window_label": "Top Shorts list, 28-day view",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
-      "title": "عجلة مربعة ولا عجلة مدورة؟",
-      "views": 1200,
-      "rounded": true,
-      "views_basis": "Studio Top Shorts list, 28-day view; Studio rounds these to the nearest hundred",
-      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده، فمش بيتوصل بصفوف الأيام اللي فاتت"
+      "window_end": "2026-12-29",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "views": 8,
+      "likes": 0,
+      "rounded": false,
+      "views_basis": "Studio Content tab at read time, not the 28-day window",
+      "average_percentage_viewed": null,
+      "average_percentage_viewed_basis": "APV was not read for this film: the field is null in the relay because the engagement tab did not render, and an earlier figure is never carried forward to fill it",
+      "apv_is_evidence": false,
+      "apv_read": false,
+      "partial": true,
+      "missing": [
+        "28-day table row",
+        "retention card",
+        "watch time"
+      ],
+      "url": "https://www.youtube.com/shorts/jB0rHTKPsD4"
     },
     {
-      "scope": "short",
+      "scope": "live_post",
+      "ep": "EP028",
+      "ep_label_note": "the relay carries no episode number for this video; the label comes from main, 2026-12-26 05:47, and the row is identified by video id",
+      "video_id": "oPEsb95uCes",
+      "title": "خدت ميعاد؟ متسيبهوش يبرد",
       "window_start": null,
-      "window_end": "2026-12-28",
-      "window_label": "Top Shorts list, 28-day view",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
-      "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف | كلوزا #Shorts",
-      "views": 1200,
-      "rounded": true,
-      "views_basis": "Studio Top Shorts list, 28-day view; Studio rounds these to the nearest hundred",
-      "note": "صف من قائمة Top Shorts: المشاهدات مقربة، ومفيش id ولا APV ولا وقت مشاهدة في الباس ده، فمش بيتوصل بصفوف الأيام اللي فاتت"
+      "window_end": "2026-12-29",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "views": 25,
+      "likes": 0,
+      "rounded": false,
+      "views_basis": "Studio Content tab at read time, not the 28-day window",
+      "average_percentage_viewed": null,
+      "average_percentage_viewed_basis": "APV was not read for this film: the field is null in the relay because the engagement tab did not render, and an earlier figure is never carried forward to fill it",
+      "apv_is_evidence": false,
+      "apv_read": false,
+      "partial": true,
+      "missing": [
+        "28-day table row",
+        "retention card",
+        "watch time"
+      ],
+      "url": "https://www.youtube.com/shorts/oPEsb95uCes"
     },
     {
       "scope": "live_post",
@@ -884,17 +1302,18 @@
       "video_id": "O6l4W441fNg",
       "title": "قالك هفكر؟ خد منه ميعاد",
       "window_start": null,
-      "window_end": "2026-12-28",
-      "window_label": "First 5 hours 13 minutes",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
-      "views": 16,
+      "window_end": "2026-12-29",
+      "window_label": "since published",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "views": 17,
       "likes": 0,
       "rounded": false,
       "views_basis": "Studio Content tab at read time, not the 28-day window",
-      "average_percentage_viewed": 60.4,
-      "average_percentage_viewed_basis": "APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281). Sample is 16 views in First 5 hours 13 minutes, so it is not evidence of retention.",
+      "average_percentage_viewed": null,
+      "average_percentage_viewed_basis": "APV was not read for this film: the field is null in the relay because the engagement tab did not render, and an earlier figure is never carried forward to fill it",
       "apv_is_evidence": false,
+      "apv_read": false,
       "partial": true,
       "missing": [
         "28-day table row",
@@ -904,123 +1323,196 @@
       "url": "https://www.youtube.com/shorts/O6l4W441fNg"
     },
     {
-      "scope": "reading",
-      "window_start": null,
-      "window_end": "2026-12-26",
-      "window_label": "Last 28 days",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
-      "rounded": false,
-      "reading": "مشاهدات ٢٨ يوم زي ما هي: 20800 النهاردة مقابل 20800 في الملف اللي قبله، والنافذة اتحركت (2026-11-29..2026-12-26 مقابل 2026-11-28..2026-12-25)، فالثبات في الرقم مش ثبات في الحجم.",
-      "basis": "views_28d=20800 (2026-12-28T05:15:00+02:00, window 2026-11-29..2026-12-26) against 20800 in signals/2026-12-27.json (window 2026-11-28..2026-12-25)"
-    },
-    {
       "scope": "gap",
       "window_start": null,
-      "window_end": "2026-12-26",
+      "window_end": "2026-12-29T05:15:00+02:00",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
       "rounded": false,
       "label_ar": "اللي متقراش في الباس ده",
-      "gap": "per-video 28-day rows beyond the top five - the Content tab shows Top Shorts only; the per-video table was not opened this pass",
-      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-28T05:15:00+02:00"
+      "gap": "total_subscribers: unread this pass - every channel-level Studio analytics route (dashboard, analytics/tab-overview, analytics/tab-content) rendered a blank body on the only config holding the Google login, re-read twice over 3 minutes",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
     },
     {
       "scope": "gap",
       "window_start": null,
-      "window_end": "2026-12-26",
+      "window_end": "2026-12-29T05:15:00+02:00",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
       "rounded": false,
       "label_ar": "اللي متقراش في الباس ده",
-      "gap": "per-video 28-day average percentage viewed for every post - only EP027's is on screen",
-      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-28T05:15:00+02:00"
+      "gap": "subscribers_gained (28d): unread for the same reason",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
     },
     {
       "scope": "gap",
       "window_start": null,
-      "window_end": "2026-12-26",
+      "window_end": "2026-12-29T05:15:00+02:00",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
       "rounded": false,
       "label_ar": "اللي متقراش في الباس ده",
-      "gap": "watch time per video",
-      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-28T05:15:00+02:00"
+      "gap": "views and watch_time_hours (28d, channel): unread for the same reason",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
     },
     {
       "scope": "gap",
       "window_start": null,
-      "window_end": "2026-12-26",
+      "window_end": "2026-12-29T05:15:00+02:00",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
       "rounded": false,
       "label_ar": "اللي متقراش في الباس ده",
-      "gap": "daily series (per-day views and watch time) - not opened this pass",
-      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-28T05:15:00+02:00"
+      "gap": "engaged_views: unread for the same reason",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
     },
     {
       "scope": "gap",
       "window_start": null,
-      "window_end": "2026-12-26",
+      "window_end": "2026-12-29T05:15:00+02:00",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
       "rounded": false,
       "label_ar": "اللي متقراش في الباس ده",
-      "gap": "swipe-away point as a timestamp - Studio does not print one; it lives in each film's retention curve, not read",
-      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-28T05:15:00+02:00"
+      "gap": "likes (28d, channel): unread for the same reason",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
     },
     {
       "scope": "gap",
       "window_start": null,
-      "window_end": "2026-12-26",
+      "window_end": "2026-12-29T05:15:00+02:00",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
       "rounded": false,
       "label_ar": "اللي متقراش في الباس ده",
-      "gap": "EP027 average percentage viewed disagrees between two cards this pass: 60.4% on the channel dashboard, 60% on Insights - 60.4 is recorded and the disagreement is named",
-      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-28T05:15:00+02:00"
+      "gap": "views_48h (channel): unread; the only 48-hour figure read was per video, EP027, and it is recorded against that video's scope",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
     },
     {
       "scope": "gap",
       "window_start": null,
-      "window_end": "2026-12-26",
+      "window_end": "2026-12-29T05:15:00+02:00",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
       "rounded": false,
       "label_ar": "اللي متقراش في الباس ده",
-      "gap": "traffic card disagrees by scope: the Insights overview card reports Suggested videos 39% / Direct or unknown 34% / Browse features 13% across all content, while the Content tab's Shorts card reports Shorts feed 96.5% / search 2.4% / direct 0.3% / channel pages 0.3% / other 0.2%. The Shorts card is what the traffic_* rows record; the overview card is not comparable to them and was not used",
-      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-28T05:15:00+02:00"
+      "gap": "stayed_to_watch_pct and swiped_away_pct at channel level: unread; the values recorded here are per video, read from each video's own analytics page",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
     },
     {
       "scope": "gap",
       "window_start": null,
-      "window_end": "2026-12-26",
+      "window_end": "2026-12-29T05:15:00+02:00",
       "window_label": "Last 28 days",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
       "rounded": false,
       "label_ar": "اللي متقراش في الباس ده",
-      "gap": "the 28-day window now ends 26 Dec (Nov 29 - Dec 26); 27 Dec is not yet in analytics, so EP027's first five hours sit only in live_post, not in these totals",
-      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-28T05:15:00+02:00"
+      "gap": "traffic split, all five channel-level metrics: unread; only the per-video traffic shares on the three live posts were readable, and only two or three sources are printed per video, so the channel-level five-way split is not reconstructable from them",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
     },
     {
       "scope": "gap",
       "window_start": null,
-      "window_end": "2026-12-28",
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "monthly_audience: unread (audience tab blank)",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "new_viewers_pct, casual_viewers_pct, regular_viewers_pct: unread (audience tab blank)",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "top_demographic: unread (audience tab blank)",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "average_percentage_viewed: unread for all three live posts this pass - the engagement tab that carries it did not render, so the field is null in live_post[] rather than filled from memory",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "short[]: the five-or-fewer ranking is by 28-day views and 28-day views were unreadable, so the three entries here carry each film's views as shown on the Shorts content list at 05:07, which are lifetime views, not 28-day views",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-29T05:15:00+02:00",
+      "window_label": "Last 28 days",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
+      "rounded": false,
+      "label_ar": "اللي متقراش في الباس ده",
+      "gap": "EP030: not in the Shorts content list at 05:07, so it is not live and has no row",
+      "tried": "named by the relay's own not_read_this_pass block, read 2026-12-29T05:17:00+02:00"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-29",
       "window_label": "competitor feeds, read on the morning of this file",
-      "read_at": "2026-12-28T05:15:00+02:00",
-      "source": "Closa own-channel relay own-channel-daily-ba6b98fd, read 2026-12-28T05:15:00+02:00",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay own-channel-daily-134260df, read 2026-12-29T05:17:00+02:00",
       "rounded": false,
       "label_ar": "فيدز المنافسين: المسار القديم وقع والمسار الجديد شغال",
       "gap": "فيد Atom بتاع القنوات التلاتة بيرجع 503 على مسار الشبكة اللي الجامع بيستخدمه (تالت صباح على التوالي)، وبيرجع 200 على مسار تاني. النهاردة المنافسين اتقروا من الفيد على المسار التاني ومن صفحة القناة، والـ routes اللي اتجربت ونتيجة كل واحدة مكتوبة في بلوك competitors.",
       "tried": "RSS عبر مسار الجامع: 503؛ RSS عبر مسار تاني: 200؛ صفحة القناة: 200؛ rsshub.app: timeout؛ pipedapi.kavin.rocks: 521؛ yewtu.be: 200 بدون مدخلات - كلها 2026-12-26 05:47-05:48"
+    },
+    {
+      "scope": "gap",
+      "window_start": null,
+      "window_end": "2026-12-29",
+      "window_label": "channel-level analytics",
+      "read_at": "2026-12-29T05:17:00+02:00",
+      "source": "Closa own-channel relay 134260df, not_read_this_pass",
+      "rounded": false,
+      "label_ar": "تحليلات القناة ماقرتش النهاردة",
+      "gap": "كل مسارات تحليلات القناة في Studio رجعت صفحة فاضية، فـ14 حقل قناة مش مقروءين النهاردة: إجمالي المشتركين، المشتركين الجداد ٢٨ يوم، مشاهدات ووقت مشاهدة ٢٨ يوم، المشاهدات المتفاعلة، لايكات القناة، مشاهدات ٤٨ ساعة، تقسيم المصادر الخمسة، الجمهور الشهري، نسب المشاهدين الجدد/العارضين/الدائمين، وأعلى فئة ديموغرافية. بلوك القناة هنا محمول من قراية 28 ديسمبر وكل صف مكتوب عليه not read today مع last_read و age_days؛ مفيش رقم قناة واحد بيتقدم على إنه قراية النهاردة. اللي اتقرا فعلاً النهاردة هو أرقام الأفلام التلاتة، وكل صف منها scoped على الفيديو نفسه.",
+      "tried": "dashboard و analytics/tab-overview و analytics/tab-content - التلاتة رجعوا body فاضي على الكونفيج الوحيد اللي عليه حساب جوجل، 05:07-05:16"
     },
     {
       "scope": "short",
@@ -1034,9 +1526,9 @@
       "title": "فن البيع في مصر: أول ٥ دقايق في الاجتماع بتقفل الصفقة | كلوزا #Shorts",
       "status": "not read today",
       "last_read": "2026-12-21",
-      "age_days": 7,
-      "source": "last read 2026-12-21 in signals/2026-12-21.json (last read 2026-12-21 in signals/2026-12-21.json (last read 2026-12-21 in signals/2026-12-21.json (Studio 28-day content table, read 2026-12-21T05:15:11+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-21, 7 day(s) old, not a reading from today",
+      "age_days": 8,
+      "source": "last read 2026-12-21 in signals/2026-12-21.json (last read 2026-12-21 in signals/2026-12-21.json (last read 2026-12-21 in signals/2026-12-21.json (last read 2026-12-21 in signals/2026-12-21.json (Studio 28-day content table, read 2026-12-21T05:15:11+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-21, 8 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1044,8 +1536,8 @@
       ],
       "views": 73,
       "average_percentage_viewed": 24.1,
-      "views_basis": "as read on 2026-12-21, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-21, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-21, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-21, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
       "apv_note": "73 views at the last read - a sample too small to read retention from"
     },
@@ -1061,9 +1553,9 @@
       "title": "التعامل مع اعتراض \"غالي\" في المبيعات: متنزلش السعر قبل ما تعمل كده | كلوزا #Shorts",
       "status": "not read today",
       "last_read": "2026-12-21",
-      "age_days": 7,
-      "source": "last read 2026-12-21 in signals/2026-12-21.json (last read 2026-12-21 in signals/2026-12-21.json (last read 2026-12-21 in signals/2026-12-21.json (Studio 28-day content table, read 2026-12-21T05:15:11+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-21, 7 day(s) old, not a reading from today",
+      "age_days": 8,
+      "source": "last read 2026-12-21 in signals/2026-12-21.json (last read 2026-12-21 in signals/2026-12-21.json (last read 2026-12-21 in signals/2026-12-21.json (last read 2026-12-21 in signals/2026-12-21.json (Studio 28-day content table, read 2026-12-21T05:15:11+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-21, 8 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1071,8 +1563,8 @@
       ],
       "views": 20,
       "average_percentage_viewed": 59.3,
-      "views_basis": "as read on 2026-12-21, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-21, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-21, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-21, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
       "apv_note": "20 views at the last read - a sample too small to read retention from"
     },
@@ -1088,9 +1580,9 @@
       "title": "اتعلم تقفّل صفقتك في ٤٥ ثانية | كلوزا #Shorts",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1098,8 +1590,8 @@
       ],
       "views": 63,
       "average_percentage_viewed": 40.9,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
       "apv_note": "63 views at the last read - a sample too small to read retention from"
     },
@@ -1115,9 +1607,9 @@
       "title": "العميل قال \"هفكر\"؟ إزاي ترد من غير ما تخسر الصفقة | فن البيع بالمصري #Shorts",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1125,10 +1617,10 @@
       ],
       "views": 110,
       "average_percentage_viewed": 40.6,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1142,9 +1634,9 @@
       "title": "إزاي ترد على «سعرك غالي» من غير ما تنزل السعر | كلوزا #Shorts",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1152,10 +1644,10 @@
       ],
       "views": 439,
       "average_percentage_viewed": 37.4,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1169,9 +1661,9 @@
       "title": "أول ثانية بتقول اسمك؟ العميل بيصنّفك بياع | كلوزا #Shorts",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1179,10 +1671,10 @@
       ],
       "views": 1024,
       "average_percentage_viewed": 38.0,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1196,9 +1688,9 @@
       "title": "إزاي تخلي الزبون يرجعلك بعد ما «يلف لفة»؟ | كلوزا #Shorts",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1206,10 +1698,10 @@
       ],
       "views": 1148,
       "average_percentage_viewed": 34.6,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1223,9 +1715,9 @@
       "title": "العميل قال «سيبني أفكر وأكلمك»؟ ٣ أسئلة تفتح بيها الملف | كلوزا #Shorts",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1233,10 +1725,10 @@
       ],
       "views": 1215,
       "average_percentage_viewed": 35.4,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1250,9 +1742,9 @@
       "title": "إزاي تعرف إن العميل جاهز يشتري من غير ما تسأله؟ | كلوزا #Shorts",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1260,10 +1752,10 @@
       ],
       "views": 178,
       "average_percentage_viewed": 38.6,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1277,9 +1769,9 @@
       "title": "الرد الصح لما العميل يسأل عن السعر على واتساب | كلوزا #Shorts",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1287,10 +1779,10 @@
       ],
       "views": 160,
       "average_percentage_viewed": 38.6,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1304,9 +1796,9 @@
       "title": "أنت بياع بجد ولا مجرد كاشير؟",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1314,8 +1806,8 @@
       ],
       "views": 24,
       "average_percentage_viewed": 47.8,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
       "apv_note": "24 views at the last read - a sample too small to read retention from"
     },
@@ -1331,9 +1823,9 @@
       "title": "سيبلي رقمك وأنا هكلمك: الغلطة اللي بتضيع الصفقة",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1341,10 +1833,10 @@
       ],
       "views": 188,
       "average_percentage_viewed": 41.5,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1358,9 +1850,9 @@
       "title": "الرقم مش موعد: السؤال الواحد اللي بيسيب ميعاد | كلوزا #Shorts",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1368,10 +1860,10 @@
       ],
       "views": 482,
       "average_percentage_viewed": 48.2,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "short",
@@ -1385,9 +1877,9 @@
       "title": "صاحب محل وعندك حد بيشتغل معاك؟ جرّب حاجة واحدة",
       "status": "not read today",
       "last_read": "2026-12-22",
-      "age_days": 6,
-      "source": "last read 2026-12-22 in signals/2026-12-22.json (last read 2026-12-22 in signals/2026-12-22.json (last read 2026-12-22 in signals/2026-12-22.json (Closa own-channel relay)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-22, 6 day(s) old, not a reading from today",
+      "age_days": 7,
+      "source": "last read 2026-12-22 in signals/2026-12-22.json (last read 2026-12-22 in signals/2026-12-22.json (last read 2026-12-22 in signals/2026-12-22.json (last read 2026-12-22 in signals/2026-12-22.json (Closa own-channel relay))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-22, 7 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1396,8 +1888,8 @@
       "views": 5,
       "likes": 0,
       "average_percentage_viewed": 77.0,
-      "views_basis": "as read on 2026-12-22, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-22, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-22, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-22, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
       "apv_note": "5 views at the last read - a sample too small to read retention from"
     },
@@ -1413,9 +1905,9 @@
       "title": null,
       "status": "not read today",
       "last_read": "2026-12-13",
-      "age_days": 15,
-      "source": "last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (https://www.youtube.com/feeds/videos.xml?channel_id=UCtuUG3O3niTJ68vSbeGsErw (15 newest, exact counts))))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-13, 15 day(s) old, not a reading from today",
+      "age_days": 16,
+      "source": "last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (https://www.youtube.com/feeds/videos.xml?channel_id=UCtuUG3O3niTJ68vSbeGsErw (15 newest, exact counts)))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-13, 16 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1435,9 +1927,9 @@
       "title": null,
       "status": "not read today",
       "last_read": "2026-12-13",
-      "age_days": 15,
-      "source": "last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (https://www.youtube.com/feeds/videos.xml?channel_id=UCtuUG3O3niTJ68vSbeGsErw (15 newest, exact counts))))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-13, 15 day(s) old, not a reading from today",
+      "age_days": 16,
+      "source": "last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (https://www.youtube.com/feeds/videos.xml?channel_id=UCtuUG3O3niTJ68vSbeGsErw (15 newest, exact counts)))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-13, 16 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1457,9 +1949,9 @@
       "title": "بلاش تشرح المنتج قبل ما تسأل",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1467,10 +1959,10 @@
       ],
       "views": 314,
       "average_percentage_viewed": 42.7,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1484,9 +1976,9 @@
       "title": "بلاش تقول «كلمني لما تقرر».. العميل مش هيرجع",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1494,10 +1986,10 @@
       ],
       "views": 922,
       "average_percentage_viewed": 55.1,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1511,9 +2003,9 @@
       "title": "بلاش تبيع للشخص الغلط.. وقتك بيروح",
       "status": "not read today",
       "last_read": "2026-12-20",
-      "age_days": 8,
-      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-20, 8 day(s) old, not a reading from today",
+      "age_days": 9,
+      "source": "last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (last read 2026-12-20 in signals/2026-12-20.json (Studio Content list, read 2026-12-20T05:16:09+02:00))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-20, 9 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1521,10 +2013,10 @@
       ],
       "views": 1256,
       "average_percentage_viewed": 41.9,
-      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-20, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-20, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-28: it is evidence for 2026-12-20 only, never for today"
+      "apv_note": "carried from the 2026-12-20 read, not re-read on 2026-12-29: it is evidence for 2026-12-20 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1538,9 +2030,9 @@
       "title": "أول ٤ ثوانٍ في المكالمة: اسمك ولا مشكلته؟",
       "status": "not read today",
       "last_read": "2026-12-24",
-      "age_days": 4,
-      "source": "last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (Studio Content list, views at read time (relay own-channel-daily-4982165c))))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-24, 4 day(s) old, not a reading from today",
+      "age_days": 5,
+      "source": "last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (Studio Content list, views at read time (relay own-channel-daily-4982165c)))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-24, 5 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1548,7 +2040,7 @@
         "video id"
       ],
       "views": 9,
-      "views_basis": "as read on 2026-12-24, not re-read on 2026-12-28"
+      "views_basis": "as read on 2026-12-24, not re-read on 2026-12-29"
     },
     {
       "scope": "live_post",
@@ -1562,9 +2054,9 @@
       "title": "فيه سؤال واحد بس بيخلي العميل يقولك مشكلته؟",
       "status": "not read today",
       "last_read": "2026-12-24",
-      "age_days": 4,
-      "source": "last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (Studio Content list, views at read time (relay own-channel-daily-4982165c))))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-24, 4 day(s) old, not a reading from today",
+      "age_days": 5,
+      "source": "last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (Studio Content list, views at read time (relay own-channel-daily-4982165c)))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-24, 5 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1574,8 +2066,8 @@
       "views": 11,
       "likes": 0,
       "average_percentage_viewed": 44,
-      "views_basis": "as read on 2026-12-24, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-24, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-24, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-24, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
       "apv_note": "11 views at the last read - a sample too small to read retention from"
     },
@@ -1591,9 +2083,9 @@
       "title": "إزاي تتعامل مع عميل بيراوغ في الدفع",
       "status": "not read today",
       "last_read": "2026-12-24",
-      "age_days": 4,
-      "source": "last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (Studio Content list, views at read time (relay own-channel-daily-4982165c))))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-24, 4 day(s) old, not a reading from today",
+      "age_days": 5,
+      "source": "last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (last read 2026-12-24 in signals/2026-12-24.json (Studio Content list, views at read time (relay own-channel-daily-4982165c)))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-24, 5 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1601,7 +2093,7 @@
         "video id"
       ],
       "views": 7,
-      "views_basis": "as read on 2026-12-24, not re-read on 2026-12-28"
+      "views_basis": "as read on 2026-12-24, not re-read on 2026-12-29"
     },
     {
       "scope": "live_post",
@@ -1615,9 +2107,9 @@
       "title": "بتدفع زيادة ليه؟ الفرق بين ريل بـ٢٠٠ وريل بـ٨٠٠",
       "status": "not read today",
       "last_read": "2026-12-25",
-      "age_days": 3,
-      "source": "last read 2026-12-25 in signals/2026-12-25.json (last read 2026-12-25 in signals/2026-12-25.json (last read 2026-12-25 in signals/2026-12-25.json (Studio Content list, views at read time (relay own-channel-daily-821275a0))))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-25, 3 day(s) old, not a reading from today",
+      "age_days": 4,
+      "source": "last read 2026-12-25 in signals/2026-12-25.json (last read 2026-12-25 in signals/2026-12-25.json (last read 2026-12-25 in signals/2026-12-25.json (last read 2026-12-25 in signals/2026-12-25.json (Studio Content list, views at read time (relay own-channel-daily-821275a0)))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-25, 4 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1626,8 +2118,8 @@
       "views": 12,
       "likes": 0,
       "average_percentage_viewed": 57,
-      "views_basis": "as read on 2026-12-25, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-25, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-25, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-25, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
       "apv_note": "12 views at the last read - a sample too small to read retention from"
     },
@@ -1643,9 +2135,9 @@
       "title": "بص على المحل قبل ما تسأل",
       "status": "not read today",
       "last_read": "2026-12-27",
-      "age_days": 1,
-      "source": "last read 2026-12-27 in signals/2026-12-27.json (Closa own-channel relay own-channel-daily-f1ad00e6, read 2026-12-27T05:15:50+02:00)",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-27, 1 day(s) old, not a reading from today",
+      "age_days": 2,
+      "source": "last read 2026-12-27 in signals/2026-12-27.json (last read 2026-12-27 in signals/2026-12-27.json (Closa own-channel relay own-channel-daily-f1ad00e6, read 2026-12-27T05:15:50+02:00))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-27, 2 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1654,8 +2146,8 @@
       "views": 18,
       "likes": 0,
       "average_percentage_viewed": 107.0,
-      "views_basis": "as read on 2026-12-27, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-27, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-27, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-27, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
       "apv_note": "18 views at the last read - a sample too small to read retention from"
     },
@@ -1671,9 +2163,9 @@
       "title": "مش الفرق بينك وبين اللى نجح إنه أذكى منك.",
       "status": "not read today",
       "last_read": "2026-12-13",
-      "age_days": 15,
-      "source": "last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (channel feed (exact counts), not Studio)))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-13, 15 day(s) old, not a reading from today",
+      "age_days": 16,
+      "source": "last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (last read 2026-12-13 in signals/2026-12-13.json (channel feed (exact counts), not Studio))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-13, 16 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
@@ -1682,10 +2174,10 @@
       "views": 233,
       "likes": 2,
       "average_percentage_viewed": 41,
-      "views_basis": "as read on 2026-12-13, not re-read on 2026-12-28",
-      "average_percentage_viewed_basis": "as read on 2026-12-13, not re-read on 2026-12-28; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
+      "views_basis": "as read on 2026-12-13, not re-read on 2026-12-29",
+      "average_percentage_viewed_basis": "as read on 2026-12-13, not re-read on 2026-12-29; APV is per engaged view, excluding loops and co-views (YouTube Analytics help 12220281)",
       "apv_is_evidence": false,
-      "apv_note": "carried from the 2026-12-13 read, not re-read on 2026-12-28: it is evidence for 2026-12-13 only, never for today"
+      "apv_note": "carried from the 2026-12-13 read, not re-read on 2026-12-29: it is evidence for 2026-12-13 only, never for today"
     },
     {
       "scope": "live_post",
@@ -1699,60 +2191,60 @@
       "title": "فيه سؤال واحد بس بيخلي العميل يقولك مشكلته؟",
       "status": "not read today",
       "last_read": "2026-12-25",
-      "age_days": 3,
-      "source": "last read 2026-12-25 in signals/2026-12-25.json (last read 2026-12-25 in signals/2026-12-25.json (last read 2026-12-25 in signals/2026-12-25.json (Studio Content list, views at read time (relay own-channel-daily-821275a0))))",
-      "note": "the per-video table was not opened on 2026-12-28, so this row carries the numbers as they stood on 2026-12-25, 3 day(s) old, not a reading from today",
+      "age_days": 4,
+      "source": "last read 2026-12-25 in signals/2026-12-25.json (last read 2026-12-25 in signals/2026-12-25.json (last read 2026-12-25 in signals/2026-12-25.json (last read 2026-12-25 in signals/2026-12-25.json (Studio Content list, views at read time (relay own-channel-daily-821275a0)))))",
+      "note": "the per-video table was not opened on 2026-12-29, so this row carries the numbers as they stood on 2026-12-25, 4 day(s) old, not a reading from today",
       "partial": true,
       "missing": [
         "today's row",
         "today's average percentage viewed"
       ],
       "views": 11,
-      "views_basis": "as read on 2026-12-25, not re-read on 2026-12-28"
+      "views_basis": "as read on 2026-12-25, not re-read on 2026-12-29"
     }
   ],
   "market_facts": [
     {
-      "claim": "سعر الدولار مقابل الجنيه شبه ثابت لليوم الخامس",
-      "number": "53.881528 EGP لكل دولار (تحديث المزوّد 2026-12-28 00:02 UTC)",
-      "source_url": "https://open.er-api.com/v6/latest/USD?t=2026122806",
-      "read_date": "2026-12-28"
+      "claim": "سعر الدولار مقابل الجنيه لسه في نفس النطاق لليوم السادس",
+      "number": "53.881803 EGP لكل دولار (تحديث المزوّد 2026-12-29 00:02 UTC)",
+      "source_url": "https://open.er-api.com/v6/latest/USD?t=2026122906",
+      "read_date": "2026-12-29"
     },
     {
-      "claim": "دبلومة البيع الاحترافي في MTMS بسعرها المخفض",
-      "number": "7,000 EGP بدل 8,000 EGP",
-      "source_url": "https://mtms.com.eg/index.php/professional-selling-diploma/",
-      "read_date": "2026-12-28"
+      "claim": "عرض MTMS فاضل عليه يومين وبعدها بيرجع 6,000",
+      "number": "4,999 EGP لحد 31/12/2026، السعر العادي 6,000 EGP",
+      "source_url": "https://mtms.com.eg/index.php/professional-sales-course/",
+      "read_date": "2026-12-29"
     },
     {
-      "claim": "كورس B2B أونلاين عند advantedge لسه بسعر مخفض",
-      "number": "3,000 -> 1,999 EGP",
-      "source_url": "https://advantedge-eg.com/product/strategic-b2b-sales-consultative-selling-proposal-writing-and-deal-closing/",
-      "read_date": "2026-12-28"
+      "claim": "نطاقات رواتب المبيعات في مصر اللي بلو أوشن بتنشرها: مندوب من 7 لـ15 ألف، مشرف من 15 لـ30، مدير من 35 لـ80",
+      "number": "مندوب/مستشار مبيعات 7,000-15,000 EGP؛ مشرف أو مدير حسابات 15,000-30,000؛ مدير مبيعات 35,000-80,000؛ خدمة عملاء 7,000-14,000",
+      "source_url": "https://blueoceanacademy.com/ar/sales-and-marketing-courses-egypt/",
+      "read_date": "2026-12-29"
     },
     {
-      "claim": "كورس التفاوض الاستراتيجي في house of management من غير خصم",
-      "number": "2,550 EGP",
-      "source_url": "https://houseofmanagementco.com/course/sales/strategic-sales-negotiations",
-      "read_date": "2026-12-28"
+      "claim": "APEX ماستركلاوس لسه 12,900 جنيه وبيعلن تقسيط",
+      "number": "12,900 EGP مع خطة دفع",
+      "source_url": "https://www.apexbusinessltd.com/masterclass-ar",
+      "read_date": "2026-12-29"
     },
     {
-      "claim": "al-diwan بتعلن خصم 58% على كورسات B2B",
-      "number": "1,200 -> 500 EGP",
-      "source_url": "https://al-diwan.net/courses/b2b/",
-      "read_date": "2026-12-28"
+      "claim": "zmedcoach لسه مسعّر بالدولار: 130 دولار بسعر 39",
+      "number": "130 US$ -> 39 US$",
+      "source_url": "https://www.zmedcoach.com/courses/personal-selling-skills-course/",
+      "read_date": "2026-12-29"
     },
     {
-      "claim": "الاحتفاظ مش هو القيد: الفيلم الجديد جاب نسبة مشاهدة أعلى من اللي قبله وبرضه ١٦ مشاهدة، والقناة بتاخد 96.5% من مشاهداتها من فيد الشورتس",
-      "number": "EP027: 16 مشاهدة في أول 5 ساعات و13 دقيقة بـ60.4% متوسط مشاهدة؛ EP026: 18 مشاهدة في يوم و9 ساعات؛ 28 يوم: 20,800 مشاهدة منها 96.5% من فيد الشورتس",
-      "source_url": "https://www.youtube.com/shorts/O6l4W441fNg",
-      "read_date": "2026-12-28"
+      "claim": "تلاتة أفلام في يوم واحد، والفرق بينهم في نسبة من كمّلوا المشاهدة كبير، ومفيش متوسط مشاهدة مقروء النهاردة",
+      "number": "EP029: 8 مشاهدات، 60.0% كمّلوا؛ EP028: 25 مشاهدة، 31.8%؛ EP027: 17 مشاهدة، 18.8%؛ average_percentage_viewed مش مقروء للتلاتة",
+      "source_url": "https://www.youtube.com/shorts/jB0rHTKPsD4",
+      "read_date": "2026-12-29"
     },
     {
-      "claim": "فيديو التقسيط جاب أسئلة تشغيلية حقيقية أكتر من أي موضوع تاني في الأسبوع",
-      "number": "25 تعليق، منهم 9 أسئلة محددة عن السجل التجاري والمزوّد و3 شكاوى من باي موب",
-      "source_url": "https://www.youtube.com/watch?v=Q7YALDqUEa4",
-      "read_date": "2026-12-28"
+      "claim": "تحليلات القناة في Studio ما قرأتش خالص النهاردة، فالملف مبني على أرقام الأفلام بس وبلوك القناة محمول ومعلَّم",
+      "number": "14 حقل قناة غير مقروء: مشتركين، مشاهدات 28 يوم، وقت مشاهدة، مشاهدات متفاعلة، لايكات، 48 ساعة، تقسيم المصادر، جمهور شهري، نِسب المشاهدين، ديموغرافيا",
+      "source_url": "https://studio.youtube.com/",
+      "read_date": "2026-12-29"
     }
   ]
 }
